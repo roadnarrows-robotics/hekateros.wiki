@@ -1,17 +1,20 @@
 # Quick Start Guide
-If you've just opened a brand new Hekateros robotic manipulator and want to get started fast, or you're trying to take a virtual Hekateros for a test drive in a computer simulation, then this is the page for you!
+If you're here, it's probably because:
+* A) You have just opened a brand new Hekateros robotic manipulator, and you want to learn how to use it!
+* B) You are keen on taking a virtual Hekateros for a test drive in a simulated environment
+* C) You are a robot enthusiast, and like all things related to robotics
+* D) You have unwittingly followed a series of internet links, that have led you here dazed and wondering "How/Why?"
 
 ## Prerequisites:
 ## Baby Steps:
 ## What Next?
 
-
-#Quick Start:
+## Prerequisites:
 The hekateros ROS packages were developed under:
  * _Ubuntu 12.04 64-bit_
  * _ROS Groovy Galapagos_ 
 
-To get started with your robotic manipulator, or to take virtual Hekateros for a test spin:
+### Installing Ubuntu and ROS: 
 * Install Ubuntu 12.04 (Long Term Support LTS) 64-Bit:
   * [ubuntu.com](http://www.ubuntu.com/download/desktop)
 * Install ROS on your system as described here: 
@@ -21,7 +24,8 @@ To get started with your robotic manipulator, or to take virtual Hekateros for a
   * sudo source /opt/ros/groovy/setup.bash
 * It is helpful to understand the basics about ROS before moving on. Follow some of the tutorials here:
   * [http://www.ros.org/wiki/ROS/Tutorials](http://www.ros.org/wiki/ROS/Tutorials)
-* Install required RoadNarrows library dependencies:
+
+### Installing RoadNarrows Libraries:
   * TODO(dhp) - add instructions for roadnarrows apt repo)
 * Create a catkin workspace somewhere on your system (e.g. in your home directory) and add the Hekateros ROS packages to the workspace:
   * mkdir ~/catkin_ws/src
