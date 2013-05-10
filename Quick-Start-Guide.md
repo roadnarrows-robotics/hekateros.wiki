@@ -2,10 +2,18 @@
 If you've found yourself on this page, it's _probably_ because:
 * **A)** You have just opened a brand new Hekateros robotic manipulator, and you want to learn how to use it!
 * **B)** You are keen on taking a virtual Hekateros for a test drive in a simulated environment
-* **C)** You are a robot enthusiast, and like all things related to robotics
-* **D)** You have unwittingly followed a series of unfortunate links, that have led you here dazed and wondering "How?" and/or "Why?"
+* **C)** You are a robot enthusiast, and you just can't get enough robots! Or...
+* **D)** You have unwittingly followed a series of unfortunate links that have led you here dazed and wondering "How?" and/or "Why?" you got here.
 
-Well you're in luck! This page will tell you everything you need to know to get started with a new (or simulated) Hekateros robotic manipulator and [ROS](ros.org).
+Well any way you look at it... You're in luck! This page will tell you everything you need to know to get started with a new (or simulated) Hekateros robotic manipulator and [ROS](ros.org).
+
+Hekateros Robotic Manipulators come in two flavors:
+* 4 Degree of Freedom (DOF) - planar arm with a fixed base
+* 5 DOF - planar arm with a rotating base
+
+And each of those flavors come in two sizes: 
+* Long
+* Short
 
 ## Prerequisites:
 The Hekateros ROS packages were developed under:
