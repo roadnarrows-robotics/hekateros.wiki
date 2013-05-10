@@ -5,7 +5,7 @@ If you've found yourself on this page, it's _probably_ because:
 * **C)** You are a robot enthusiast, and like all things related to robotics
 * **D)** You have unwittingly followed a series of unfortunate links, that have led you here dazed and wondering "How?" and/or "Why?"
 
-Well you're in luck! This page will tell you everything you need to know to work with a new Hekateros robotic manipulator using the Hekateros [ROS](ros.org) packages.
+Well you're in luck! This page will tell you everything you need to know to get started with a new (or simulated) Hekateros robotic manipulator and [ROS](ros.org).
 
 ## Prerequisites:
 The Hekateros ROS packages were developed under:
