@@ -1,23 +1,21 @@
 # Quick Start Guide
-If you're here, it's probably because:
+If you've found yourself on this page, it's _probably_ because:
 * A) You have just opened a brand new Hekateros robotic manipulator, and you want to learn how to use it!
 * B) You are keen on taking a virtual Hekateros for a test drive in a simulated environment
 * C) You are a robot enthusiast, and like all things related to robotics
-* D) You have unwittingly followed a series of internet links, that have led you here dazed and wondering "How/Why?"
-
-## Prerequisites:
-## Baby Steps:
-## What Next?
+* D) You have unwittingly followed a series of internet links, that have led you here dazed and wondering "How?" and/or "Why?"
 
 ## Prerequisites:
 The hekateros ROS packages were developed under:
  * _Ubuntu 12.04 64-bit_
  * _ROS Groovy Galapagos_ 
 
-### Installing Ubuntu and ROS: 
-* Install Ubuntu 12.04 (Long Term Support LTS) 64-Bit:
+### Install Ubuntu: 
+* Instructions for installing Ubuntu 12.04 (Long Term Support LTS) 64-Bit can be found here:
   * [ubuntu.com](http://www.ubuntu.com/download/desktop)
-* Install ROS on your system as described here: 
+
+### Install ROS (Groovy or newer)
+* Instructions for installing ROS on you new Ubuntu:
   * [http://www.ros.org/wiki/groovy/Installation/Ubuntu](http://www.ros.org/wiki/groovy/Installation/Ubuntu)
 * Be sure to install utilities for the new _catkin_ build system, and to source the ROS configuration file:
   * sudo apt-get install python-wstool
@@ -25,9 +23,10 @@ The hekateros ROS packages were developed under:
 * It is helpful to understand the basics about ROS before moving on. Follow some of the tutorials here:
   * [http://www.ros.org/wiki/ROS/Tutorials](http://www.ros.org/wiki/ROS/Tutorials)
 
-### Installing RoadNarrows Libraries:
+### Install RoadNarrows Hekateros Software:
+* Installing RoadNarrows System Libraries:
   * TODO(dhp) - add instructions for roadnarrows apt repo)
-* Create a catkin workspace somewhere on your system (e.g. in your home directory) and add the Hekateros ROS packages to the workspace:
+* Installing the Hekateros ROS Packages:
   * mkdir ~/catkin_ws/src
   * cd ~/catkin_ws/src
   * catkin_init_workspace
@@ -42,5 +41,5 @@ The hekateros ROS packages were developed under:
   * sim
   * minimal launch
   * ??? Chess ??? Dance ???
-* Contribute!
+## Contribute!
   * When developing your own software for Hekateros, we recommend forking the official github repository. If you develop some new application or functionality, we would greatly appreciate notifying RoadNarrows by issuing a "pull request"
