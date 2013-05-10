@@ -1,12 +1,14 @@
 # Quick Start Guide
 If you've found yourself on this page, it's _probably_ because:
-* A) You have just opened a brand new Hekateros robotic manipulator, and you want to learn how to use it!
-* B) You are keen on taking a virtual Hekateros for a test drive in a simulated environment
-* C) You are a robot enthusiast, and like all things related to robotics
-* D) You have unwittingly followed a series of internet links, that have led you here dazed and wondering "How?" and/or "Why?"
+* **A)** You have just opened a brand new Hekateros robotic manipulator, and you want to learn how to use it!
+* **B)** You are keen on taking a virtual Hekateros for a test drive in a simulated environment
+* **C)** You are a robot enthusiast, and like all things related to robotics
+* **D)** You have unwittingly followed a series of unfortunate links, that have led you here dazed and wondering "How?" and/or "Why?"
+
+Well you're in luck! This page will tell you everything you need to know to work with a new Hekateros robotic manipulator using the Hekateros [ROS](ros.org) packages.
 
 ## Prerequisites:
-The hekateros ROS packages were developed under:
+The Hekateros ROS packages were developed under:
  * _Ubuntu 12.04 64-bit_
  * _ROS Groovy Galapagos_ 
 
@@ -40,6 +42,7 @@ The hekateros ROS packages were developed under:
 * Try some of the examples:
   * sim
   * minimal launch
-  * ??? Chess ??? Dance ???
+  * Coming soon - chess, looking at you, defend the goal
+
 ## Contribute!
   * When developing your own software for Hekateros, we recommend forking the official github repository. If you develop some new application or functionality, we would greatly appreciate notifying RoadNarrows by issuing a "pull request"
