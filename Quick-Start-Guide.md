@@ -1,4 +1,3 @@
-# Quick Start Guide
 If you've found yourself on this page, it's _probably_ because:
 * **A)** You have just opened a brand new Hekateros robotic manipulator, and you want to learn how to use it!
 * **B)** You are keen on taking a virtual Hekateros for a test drive in a simulated environment
@@ -7,6 +6,7 @@ If you've found yourself on this page, it's _probably_ because:
 
 Well any way you look at it... You're in luck! This page will tell you everything you need to know to get started with a new (or simulated) Hekateros robotic manipulator and [ROS](ros.org).
 
+## Overview:
 Hekateros Robotic Manipulators come in two flavors:
 * 4 Degree of Freedom (DOF) - planar arm with a fixed base
 * 5 DOF - planar arm with a rotating base
