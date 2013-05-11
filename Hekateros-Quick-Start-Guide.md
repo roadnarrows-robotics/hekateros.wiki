@@ -12,8 +12,8 @@ Hekateros Robotic Manipulators come in two flavors:
 * 5 DOF - planar arm with a rotating base
 
 And each of those flavors come in two sizes: 
-* Long
-* Short
+* Long ~ 1 meter
+* Short ~ 0.75 meters
 
 ## Prerequisites:
 The Hekateros ROS packages were developed under:
