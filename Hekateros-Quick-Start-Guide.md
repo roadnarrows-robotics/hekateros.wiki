@@ -4,16 +4,16 @@ If you've found yourself on this page, it's _probably_ because:
 * **C)** You are a robot enthusiast, and you just can't get enough robots! Or...
 * **D)** You have unwittingly followed a series of unfortunate links that have led you here dazed and wondering "How?" and/or "Why?" you got here.
 
-Well any way you look at it... You're in luck! This page will tell you everything you need to know to get started with a new (or simulated) Hekateros robotic manipulator and [ROS](ros.org).
+Well any way you look at it... You're in luck! This page will tell you the "How" and the "Why", and just about everything else that you need to know to get started with a new (or simulated) Hekateros robotic manipulator and [ROS](ros.org).
 
 ## Overview:
-Hekateros Robotic Manipulators come in two flavors:
-* 4 Degree of Freedom (DOF) - planar arm with a fixed base
-* 5 DOF - planar arm with a rotating base
-
-And each of those flavors come in two sizes: 
-* Long ~ 1 meter
-* Short ~ 0.75 meters
+The Hekateros ROS packages provide a variety of software support for the 4DOF and 5DOF robotic manipulators. A brief map of the packages:
+* **hekateros** - A ROS _meta-package_ that will allow you to install all hekateros-related software in one fell keystroke.
+* **hekateros_control** - This is the hardware interface package. It contains all of the 
+* **hekateros_desc**
+* **hekateros_launch**
+* **hekateros_moveit_4dof**
+* **hekateros_moveit_5dof**
 
 ## Prerequisites:
 The Hekateros ROS packages were developed under:
