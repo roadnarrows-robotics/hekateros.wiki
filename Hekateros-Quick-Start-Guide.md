@@ -20,22 +20,26 @@ The Hekateros ROS packages were developed under:
  * _Ubuntu 12.04 64-bit_
  * _ROS Groovy Galapagos_ 
 
+Therefore, before you can use this software - you must have a machine (real or virtual will do) running Ubuntu 12.04, with ROS and several RoadNarrows libraries installed.
+
 ### Install Ubuntu: 
 * Instructions for installing Ubuntu 12.04 (Long Term Support LTS) 64-Bit can be found here:
-  * [ubuntu.com](http://www.ubuntu.com/download/desktop)
+  * [ubuntu.com/download/desktop](http://www.ubuntu.com/download/desktop)
 
 ### Install ROS (Groovy or newer)
-* Instructions for installing ROS on you new Ubuntu:
-  * [http://www.ros.org/wiki/groovy/Installation/Ubuntu](http://www.ros.org/wiki/groovy/Installation/Ubuntu)
-* Be sure to install utilities for the new _catkin_ build system, and to source the ROS configuration file:
+* Instructions for installing ROS on you new Ubuntu can be found here:
+  * [http://www.ros.org/wiki/groovy/Installation/Ubuntu (http://www.ros.org/wiki/groovy/Installation/Ubuntu)
+* Be sure to install utilities for the brand spankin' new _catkin_ build system, and to source the ROS configuration files:
   * sudo apt-get install python-wstool
   * sudo source /opt/ros/groovy/setup.bash
 * It is helpful to understand the basics about ROS before moving on. Follow some of the tutorials here:
   * [http://www.ros.org/wiki/ROS/Tutorials](http://www.ros.org/wiki/ROS/Tutorials)
 
-### Install RoadNarrows Hekateros Software:
+### Install RoadNarrows Hekateros System Software Libraries:
 * Installing RoadNarrows System Libraries:
   * TODO(dhp) - add instructions for roadnarrows apt repo)
+
+### Finally - You can install the Hekateros ROS packages!!!
 * Installing the Hekateros ROS Packages:
   * mkdir ~/catkin_ws/src
   * cd ~/catkin_ws/src
