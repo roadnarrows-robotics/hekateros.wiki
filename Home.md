@@ -1,7 +1,7 @@
-Welcome wiki pages for the ROS Hekateros packages!
+Welcome the the Hekateros ROS wiki!
 
-You will find more interesting content here: 
-* [**Quick Start Guide**](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Quick-Start-Guide) 
-* Additional content coming soon!
+Check out more detailed info: 
+  * [**Quick Start Guide**](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Quick-Start-Guide) 
+  * Additional content coming soon!
 
 Enjoy!
