@@ -41,9 +41,11 @@ Therefore, before you can use this software - you must have a machine (real or v
 
 ### Step Three: Install RoadNarrows System Dependencies:
 * RoadNarrows maintains an aptitude repository of their core software libraries. The Hekateros ROS packages have several dependencies in this repository that must be installed.
+* TODO - dhp - add instructions for using RN's apt-get repo
 
 ### Finally - You can install the Hekateros ROS packages!!!
-* Overlaying the Hekateros packages on your ROS installation with a catkin workspace (see [Overlaying with Catkin Workspaces](http://www.ros.org/wiki/catkin/Tutorials/) for more details on using catkin):
+* Until the Hekateros package is available via apt-get in the official ROS repositories, the packages must be downloaded and built from source.
+* We recommend overlaying the Hekateros packages on your ROS installation with a catkin workspace (see [Catkin Tutorials](http://www.ros.org/wiki/catkin/Tutorials/) for more details on the official ROS build system):
   * `mkdir -p ~/catkin_hek/src`
   * `cd ~/catkin_hek/src`
   * `catkin_init_workspace`
@@ -51,14 +53,14 @@ Therefore, before you can use this software - you must have a machine (real or v
   * `wstool set hekateros --git http://github.com/roadnarrows-robotics/hekateros`
   * `wstool update hekateros`
 * Build the hekateros ROS packages:
-  * cd ~/catkin_ws
-  * catkin_make
+  * `cd ~/catkin_ws`
+  * `catkin_make`
 * Source devel/setup.bash to add this workspace to your ROS search paths:
-  * source devel/setup.bash
-* Try some of the examples:
+  * `source devel/setup.bash`
+* Try some of the examples (TODO - dhp):
   * sim
   * minimal launch
   * Coming soon - chess, looking at you, defend the goal
 
 ## Contribute!
-  * When developing your own software for Hekateros, we recommend forking the official github repository. If you develop some new application or functionality, we would greatly appreciate notifying RoadNarrows by issuing a "pull request"
+* When developing your own software for Hekateros, we recommend forking the official github repository. If/When you develop some great new application or functionality, we would greatly appreciate your contributions to the main project!
