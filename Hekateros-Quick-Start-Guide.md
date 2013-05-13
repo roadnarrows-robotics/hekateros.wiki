@@ -15,7 +15,7 @@ A brief organizational map of the packages:
 * **hekateros_desc** - This is where the URDF's live, and a set of STL files for visualization.
 * **hekateros_launch** - This provides a set of useful ROS launch files for easily launching complex hekateros-centric ROS applications
 * **hekateros_moveit_4dof** - This provides everything needed to use the 4DOF planar arm with the MoveIt ROS motion planning framework.
-* **hekateros_moveit_5dof** - This provides everything needed to the the 5DOF planar arm with rotating base in the MoveIt ROS motion planning framework.
+* **hekateros_moveit_5dof** - This provides everything needed to use the the 5DOF planar arm with rotating base in the MoveIt ROS motion planning framework.
 
 If you have any requests for additional features or bug-fixes, feel free to use the github issue tracking system, or contact the maintainer via email.
 
@@ -26,11 +26,11 @@ The Hekateros ROS packages were developed under:
 
 Therefore, before you can use this software - you must have a machine (real or virtual will do) running Ubuntu 12.04, with ROS and several RoadNarrows libraries installed.
 
-### Install Ubuntu: 
+### Step One: Install Ubuntu: 
 * Instructions for installing Ubuntu 12.04 (Long Term Support LTS) 64-Bit can be found here:
   * [ubuntu.com/download/desktop](http://www.ubuntu.com/download/desktop)
 
-### Install ROS (Groovy or newer)
+### Step Two: Install ROS (Groovy or newer)
 * Instructions for installing ROS on you new Ubuntu can be found here:
   * [http://www.ros.org/wiki/groovy/Installation/Ubuntu (http://www.ros.org/wiki/groovy/Installation/Ubuntu)
 * Be sure to install utilities for the brand spankin' new _catkin_ build system, and to source the ROS configuration files:
@@ -39,17 +39,17 @@ Therefore, before you can use this software - you must have a machine (real or v
 * It is helpful to understand the basics about ROS before moving on. Follow some of the tutorials here:
   * [http://www.ros.org/wiki/ROS/Tutorials](http://www.ros.org/wiki/ROS/Tutorials)
 
-### Install RoadNarrows Hekateros System Software Libraries:
-* Installing RoadNarrows System Libraries:
-  * TODO(dhp) - add instructions for roadnarrows apt repo)
+### Step Three: Install RoadNarrows System Dependencies:
+* RoadNarrows maintains an aptitude repository of their core software libraries. The Hekateros ROS packages have several dependencies in this repository that must be installed.
 
 ### Finally - You can install the Hekateros ROS packages!!!
-* Installing the Hekateros ROS Packages:
-  * mkdir ~/catkin_ws/src
-  * cd ~/catkin_ws/src
+* Overlaying the Hekateros packages on your ROS installation with a catkin workspace (see [Overlaying with Catkin Workspaces](http://www.ros.org/wiki/catkin/Tutorials/) for more details on using catkin):
+  * mkdir -p ~/catkin_hek/src
+  * cd ~/catkin_hek/src
   * catkin_init_workspace
   * wstool init
-  * wstool set hekateros --git http://github.com/roadnarrows-robotics/hekateros
+  * `wstool set hekateros --git http://github.com/roadnarrows-robotics/hekateros`
+  * `wstool update hekateros`
 * Build the hekateros ROS packages:
   * cd ~/catkin_ws
   * catkin_make
