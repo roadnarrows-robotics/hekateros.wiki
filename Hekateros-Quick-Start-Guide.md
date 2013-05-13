@@ -33,9 +33,9 @@ Therefore, before you can use this software - you must have a machine (real or v
 ### Step Two: Install ROS (Groovy or newer)
 * Instructions for installing ROS on you new Ubuntu can be found here:
   * [http://www.ros.org/wiki/groovy/Installation/Ubuntu (http://www.ros.org/wiki/groovy/Installation/Ubuntu)
-* Be sure to install utilities for the brand spankin' new _catkin_ build system, and to source the ROS configuration files:
-  * sudo apt-get install python-wstool
-  * sudo source /opt/ros/groovy/setup.bash
+* Be sure to install utilities for the brand new _catkin_ build system, and to source the ROS configuration files:
+  * `sudo apt-get install python-wstool`
+  * `sudo source /opt/ros/groovy/setup.bash`
 * It is helpful to understand the basics about ROS before moving on. Follow some of the tutorials here:
   * [http://www.ros.org/wiki/ROS/Tutorials](http://www.ros.org/wiki/ROS/Tutorials)
 
@@ -44,10 +44,10 @@ Therefore, before you can use this software - you must have a machine (real or v
 
 ### Finally - You can install the Hekateros ROS packages!!!
 * Overlaying the Hekateros packages on your ROS installation with a catkin workspace (see [Overlaying with Catkin Workspaces](http://www.ros.org/wiki/catkin/Tutorials/) for more details on using catkin):
-  * mkdir -p ~/catkin_hek/src
-  * cd ~/catkin_hek/src
-  * catkin_init_workspace
-  * wstool init
+  * `mkdir -p ~/catkin_hek/src`
+  * `cd ~/catkin_hek/src`
+  * `catkin_init_workspace`
+  * `wstool init`
   * `wstool set hekateros --git http://github.com/roadnarrows-robotics/hekateros`
   * `wstool update hekateros`
 * Build the hekateros ROS packages:
