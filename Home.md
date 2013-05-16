@@ -7,3 +7,5 @@ Welcome the the Hekateros ROS wiki!
 
 
 Enjoy!
+
+![Hekateros](http://www.roadnarrows.com/r-and-d/Hekateros/img/Hek_Reflect.png)
