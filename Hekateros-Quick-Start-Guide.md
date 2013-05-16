@@ -2,20 +2,20 @@ If you've found yourself on this page, it's _probably_ because:
 * **A)** You have just opened a brand new Hekateros robotic manipulator, and you want to learn how to use it!
 * **B)** You are keen on taking a virtual Hekateros for a test drive in a simulated environment
 * **C)** You are a robot enthusiast, and you just can't get enough robots! Or...
-* **D)** You have unwittingly followed a series of unfortunate links that have led you here dazed and wondering "How?" and/or "Why?" you got here.
+* **D)** You have unwittingly followed a series of unfortunate links that led you here dazed and wondering "How?" and/or "Why?" you got here.
 
 Well any way you look at it... You're in luck! This page will tell you "How" and "Why", and just about everything else that you need to know to get started with a new (or virtual) Hekateros robotic manipulator using [ROS](ros.org).
 
 ## Overview:
-The Hekateros ROS packages provide a variety of software support for the 4DOF and 5DOF robotic manipulators, including: a hardware interface package, universal robot description files ( **URDF** ) for use in simulation, and semantic robot description files ( **SRDF** ) for integration with the "MoveIt!" ROS motion planning suite, as well as a number of example roslaunch (.launch) files to help you get started. 
+The Hekateros ROS packages provide a variety of software support for the 4DOF and 5DOF robotic manipulators, including: a hardware control package, universal robot description files ( **URDF** ) for use in simulation, and semantic robot description files ( **SRDF** ) for integration with the "MoveIt!" ROS motion planning suite, as well as a number of example roslaunch (.launch) files to help you get started. 
 
 A brief map of the package organization:
 * **hekateros** - A ROS _meta-package_ (see []()) that will allow you to install all Hekateros-related software in one fell keystroke.
 * **hekateros_control** - This is the hardware interface package. It provides a transparent ROS interface to low-level functionality that is exposed in the RoadNarrows Dynamixel and Hekateros C/C++ libraries.
-* **hekateros_desc** - This is where the URDF's live, and a set of STL files for visualization.
-* **hekateros_launch** - This provides a set of useful ROS launch files for easily launching complex hekateros-centric ROS applications
-* **hekateros_moveit_4dof** - This provides everything needed to use the 4DOF planar arm with the MoveIt ROS motion planning framework.
-* **hekateros_moveit_5dof** - This provides everything needed to use the the 5DOF planar arm with rotating base in the MoveIt ROS motion planning framework.
+* **hekateros_desc** - This is where the URDF's live, and a set of STL files for visualization and simulation.
+* **hekateros_launch** - This package provides a set of ROS launch files for easily building complex hekateros-centric ROS applications
+* **hekateros_moveit_4dof** - This package provides everything needed to use the 4DOF planar arm with the ROS MoveIt motion planning framework.
+* **hekateros_moveit_5dof** - This package provides everything needed to use the the 5DOF planar arm with rotating base in the ROS MoveIt motion planning framework.
 
 If you have any requests for additional features or bug-fixes, feel free to use the github issue tracking system, or contact the maintainer via email.
 
@@ -24,17 +24,20 @@ The Hekateros ROS packages were developed under:
  * _Ubuntu 12.04 64-bit_
  * _ROS Groovy Galapagos_ 
 
-Therefore, before you can use this software - you must have a machine (real or virtual will do) running Ubuntu 12.04, with ROS and several RoadNarrows libraries installed.
+What I'm saying is - before you can use this software, you must have a machine (real or virtual will do) running Ubuntu 12.04, with ROS and several RoadNarrows libraries installed.
 
 ### Step One: Install Ubuntu: 
 * Instructions for installing Ubuntu 12.04 (Long Term Support LTS) 64-Bit can be found here:
   * [ubuntu.com/download/desktop](http://www.ubuntu.com/download/desktop)
 
 ### Step Two: Install ROS (Groovy or newer)
-* Instructions for installing ROS on you new Ubuntu can be found here:
+* Instructions for installing ROS on you new Ubuntu System can be found here:
   * [http://www.ros.org/wiki/groovy/Installation/Ubuntu (http://www.ros.org/wiki/groovy/Installation/Ubuntu)
-* Be sure to install utilities for the brand new _catkin_ build system, and to source the ROS configuration files:
+* Be sure to install utilities for the brand new _catkin_ build system ... 
   * `sudo apt-get install python-wstool`
+* ... and the ROS MoveIt motion planning framework...
+  * `sudo apt-get install ros-groovy-moveit-full ros-groovy-robot-model-visualization`
+* ... and finally, to source the ROS configuration files:
   * `sudo source /opt/ros/groovy/setup.bash`
 * It is helpful to understand the basics about ROS before moving on. Follow some of the tutorials here:
   * [http://www.ros.org/wiki/ROS/Tutorials](http://www.ros.org/wiki/ROS/Tutorials)
