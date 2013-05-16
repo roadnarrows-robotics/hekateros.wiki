@@ -2,7 +2,7 @@ Welcome the the Hekateros ROS wiki!
 
 ***
 
- * [**Quick Start Guide**](https://github.com/roadnarrows-robotics/hekateros/wiki/ROS-Hekateros-Quick-Start-Guide)
+ * [**Quick Start Guide**](https://github.com/roadnarrows-robotics/hekateros/wiki/ROS:-Hekateros-Quick-Start-Guide)
  * [**ROS Hekateros Examples**](https://github.com/roadnarrows-robotics/hekateros/wiki/ROS-Hekateros-Examples)
  * Additional content coming soon!
 
