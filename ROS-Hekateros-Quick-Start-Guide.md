@@ -11,7 +11,7 @@ Well any way you look at it... You are in _luck_! This page will tell you "How" 
 ## Overview:
 The Hekateros ROS packages provide a variety of software support for the 4DOF and 5DOF robotic manipulators, including: a hardware control package, universal robot description files ( **URDF** ) for use in simulation, and semantic robot description files ( **SRDF** ) for integration with [MoveIt!](http://moveit.ros.org), the ROS motion planning suite, as well as a number of example roslaunch (.launch) files to help you get started. 
 
-A brief map of the package organization:
+A brief map of the heakateros ROS package organization:
 * **hekateros** - A ROS _meta-package_ (see [Metapackages](http://ros.org/wiki/catkin/package.xml#Metapackages)) that will allow you to install all Hekateros-related software in one fell keystroke.
 * **hekateros_control** - This is the hardware interface package. It provides a transparent ROS interface to low-level functionality that is exposed in the RoadNarrows Dynamixel and Hekateros C/C++ libraries.
 * **hekateros_desc** - This is where the URDF's live, and a set of STL files for visualization and simulation.
