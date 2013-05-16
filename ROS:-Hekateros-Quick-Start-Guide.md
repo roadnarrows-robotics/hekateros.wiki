@@ -49,8 +49,8 @@ What I'm saying is - before you can use this software, you must have a machine (
 * TODO - dhp - add instructions for using RN's apt-get repo
 
 ### Finally - You can install the Hekateros ROS packages!!!
-* Until the Hekateros package is available via apt-get in the official ROS repositories, the packages must be downloaded and built from source.
-* We recommend overlaying the Hekateros packages on your ROS installation with a catkin workspace (see [Catkin Tutorials](http://www.ros.org/wiki/catkin/Tutorials/) for more details on the official ROS build system):
+* Until the Hekateros package is available via apt-get, the packages must be downloaded and built from source.
+* We recommend overlaying the Hekateros packages on your ROS installation with a catkin workspace (see [Catkin Tutorials](http://www.ros.org/wiki/catkin/Tutorials/) for more details on the new ROS build system):
   * `mkdir -p ~/catkin_hek/src`
   * `cd ~/catkin_hek/src`
   * `catkin_init_workspace`
@@ -62,10 +62,8 @@ What I'm saying is - before you can use this software, you must have a machine (
   * `catkin_make`
 * Source devel/setup.bash to add this workspace to your ROS search paths:
   * `source devel/setup.bash`
-* Try some of the examples (TODO - dhp):
-  * sim
-  * minimal launch
-  * Coming soon - chess, looking at you, defend the goal
+
+And now, you are ready to go!!! 
 
 ## Contribute!
 * When developing your own software for Hekateros, we recommend forking the official github repository. If/When you develop some great new application or functionality, we would greatly appreciate your contributions to the main project!
