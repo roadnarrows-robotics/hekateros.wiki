@@ -27,7 +27,7 @@ The Hekateros ROS packages were developed under:
  * _ROS Groovy Galapagos_ 
 
 What I'm saying is - before you can use this software, you must have a machine (real or virtual will do) running Ubuntu 12.04, with ROS and several RoadNarrows system libraries installed.
-
+## Installation:
 ### Step One: Install Ubuntu: 
 * Instructions for installing Ubuntu 12.04 (Long Term Support LTS) 64-Bit can be found here:
   * [ubuntu.com/download/desktop](http://www.ubuntu.com/download/desktop)
