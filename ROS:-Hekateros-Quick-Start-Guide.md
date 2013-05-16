@@ -65,5 +65,14 @@ What I'm saying is - before you can use this software, you must have a machine (
 
 And now, you are ready to go!!! 
 
+## Baby Steps:
+As the hekateros software packages continue to develop and grow, more examples will be come available. For now, we recommend starting with a simple motion planning simulation using the MoveIt ROS motion planning framework.
+* Step One - the MoveIt ros package must be re-generated using the moveit_setupassistant
+  * `roslaunch moveit_setup_assistant setup_assistant.launch`
+
+This will launch the MoveIt setup assistant.
+
+![Move It Setup Assistant]()
+
 ## Contribute!
 * When developing your own software for Hekateros, we recommend forking the official github repository. If/When you develop some great new application or functionality, we would greatly appreciate your contributions to the main project!
