@@ -4,7 +4,7 @@ If you've found yourself on this page, it's _probably_ because:
 * **C)** You are a robot enthusiast, and you just can't get enough robots! Or...
 * **D)** You have unwittingly followed a series of unfortunate links that led you here dazed and wondering "How?" and/or "Why?" you got here.
 
-Well any way you look at it... You are in _luck_! This page will tell you "How" and "Why", and just about everything else that you need to know to get started with a new (or virtual) Hekateros robotic manipulator using [ROS](ros.org).
+Well any way you look at it... You are in _luck_! This page will tell you "How" and "Why", and just about everything else that you need to get started with your new (or virtual) Hekateros robotic manipulator using [ROS](ros.org).
 
 ## Overview:
 The Hekateros ROS packages provide a variety of software support for the 4DOF and 5DOF robotic manipulators, including: a hardware control package, universal robot description files ( **URDF** ) for use in simulation, and semantic robot description files ( **SRDF** ) for integration with the "MoveIt!" ROS motion planning suite, as well as a number of example roslaunch (.launch) files to help you get started. 
