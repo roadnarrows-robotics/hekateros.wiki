@@ -4,7 +4,7 @@ If you've found yourself on this page, it's _probably_ because:
 * **C)** You are a robot enthusiast, and you just can't get enough robots! Or...
 * **D)** You have unwittingly followed a series of unfortunate links that led you here dazed and wondering "How?" and/or "Why?" you got here.
 
-Well any way you look at it... You are in _luck_! This page will tell you "How" and "Why", and just about everything else that you need to get started with your new (or virtual) Hekateros robotic manipulator using [ROS](ros.org).
+Well any way you look at it... You are in _luck_! This page will tell you "How" and "Why", and just about everything else that you need to get started with your new (or virtual) Hekateros robotic manipulator and [ROS](ros.org).
 
 ![Hekateros](http://www.roadnarrows.com/r-and-d/Hekateros/img/Hek_Reflect.png)
 
