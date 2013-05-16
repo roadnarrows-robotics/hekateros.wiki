@@ -68,8 +68,8 @@ And now, you are ready to go!!!
 ## What Next???
 How about trying out some of the examples?
 * [Hekateros ROS Examples](https://github.com/roadnarrows-robotics/hekateros/wiki/ROS-Hekateros-Examples)
-  *[MoveIt 5DOF]()
-  *
+  *[MoveIt 5DOF](https://github.com/roadnarrows-robotics/hekateros/wiki/ROS-Hekateros-Examples:-MoveIt-5DOF)
+  * More coming soon!
 
 ## Contribute!
 * When developing your own software for Hekateros, we recommend forking the official github repository. If/When you develop some great new application or functionality, we would greatly appreciate your contributions to the main project!
