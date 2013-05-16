@@ -1,10 +1,10 @@
 If you've found yourself on this page, it's _probably_ because:
-* **A)** You have just opened a brand new Hekateros robotic manipulator, and you want to learn how to use it!
+* **A)** You have just purchased a brand new Hekateros robotic manipulator, and you want to learn how to use it!
 * **B)** You are keen on taking a virtual Hekateros for a test drive in a simulated environment
 * **C)** You are a robot enthusiast, and you just can't get enough robots! Or...
 * **D)** You have unwittingly followed a series of unfortunate links that led you here dazed and wondering "How?" and/or "Why?" you got here.
 
-Well any way you look at it... You're in luck! This page will tell you "How" and "Why", and just about everything else that you need to know to get started with a new (or virtual) Hekateros robotic manipulator using [ROS](ros.org).
+Well any way you look at it... You are in _luck_! This page will tell you "How" and "Why", and just about everything else that you need to know to get started with a new (or virtual) Hekateros robotic manipulator using [ROS](ros.org).
 
 ## Overview:
 The Hekateros ROS packages provide a variety of software support for the 4DOF and 5DOF robotic manipulators, including: a hardware control package, universal robot description files ( **URDF** ) for use in simulation, and semantic robot description files ( **SRDF** ) for integration with the "MoveIt!" ROS motion planning suite, as well as a number of example roslaunch (.launch) files to help you get started. 
@@ -17,7 +17,7 @@ A brief map of the package organization:
 * **hekateros_moveit_4dof** - This package provides everything needed to use the 4DOF planar arm with the ROS MoveIt motion planning framework.
 * **hekateros_moveit_5dof** - This package provides everything needed to use the the 5DOF planar arm with rotating base in the ROS MoveIt motion planning framework.
 
-If you have any requests for additional features or bug-fixes, feel free to use the github issue tracking system, or contact the maintainer via email.
+If you have any requests for additional features or bug-fixes, feel free to use the github issue tracking system, or contact the package maintainer directly.
 
 ## Prerequisites:
 The Hekateros ROS packages were developed under:
