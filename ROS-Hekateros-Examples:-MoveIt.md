@@ -1,5 +1,5 @@
 ## Configuring the MoveIt packages
-Before starting, you must re-configure the hekateros_moveit_5dof package using the MoveIt setup assistant.
+Before starting, you must re-configure the hekateros_moveit package using the MoveIt setup assistant.
 * Step One - the MoveIt ros package must be re-generated using the moveit_setup_assistant
   * `roslaunch moveit_setup_assistant setup_assistant.launch`
 
