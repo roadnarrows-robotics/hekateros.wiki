@@ -36,11 +36,19 @@ What I'm saying is - before you can use this software, you must have a machine (
 * Instructions for installing ROS on you new Ubuntu System can be found here:
   * [http://www.ros.org/wiki/groovy/Installation/Ubuntu (http://www.ros.org/wiki/groovy/Installation/Ubuntu)
 * Be sure to install utilities for the brand new _catkin_ build system ... 
-  * `sudo apt-get install python-wstool`
+```bash 
+sudo apt-get install python-wstool
+```
 * ... and the ROS MoveIt motion planning framework...
-  * `sudo apt-get install ros-groovy-moveit-full ros-groovy-robot-model-visualization`
+```bash 
+sudo apt-get install ros-groovy-moveit-full ros-groovy-robot-model-visualization
+```
 * ... and finally, to source the ROS configuration files:
-  * `sudo source /opt/ros/groovy/setup.bash`
+```bash 
+source /opt/ros/groovy/setup.bash
+```
+* Note: If you want the ROS setup.bash script to be sourced automatically, add the previous command to the end of your .bashrc.
+
 * It is helpful to understand the basics about ROS before moving on. Follow some of the tutorials here:
   * [http://www.ros.org/wiki/ROS/Tutorials](http://www.ros.org/wiki/ROS/Tutorials)
 
@@ -51,17 +59,24 @@ What I'm saying is - before you can use this software, you must have a machine (
 ### Finally - You can install the Hekateros ROS packages!!!
 * Until the Hekateros package is available via apt-get, the packages must be downloaded and built from source.
 * We recommend overlaying the Hekateros packages on your ROS installation with a catkin workspace (see [Catkin Tutorials](http://www.ros.org/wiki/catkin/Tutorials/) for more details on the new ROS build system):
-  * `mkdir -p ~/catkin_hek/src`
-  * `cd ~/catkin_hek/src`
-  * `catkin_init_workspace`
-  * `wstool init`
-  * `wstool set hekateros --git http://github.com/roadnarrows-robotics/hekateros`
-  * `wstool update hekateros`
+```bash
+mkdir -p ~/catkin_rnr/src
+cd ~/catkin_rnr/src
+catkin_init_workspace
+wstool init
+wstool set hekateros --git http://github.com/roadnarrows-robotics/hekateros
+wstool update hekateros
+```
+
 * Build the hekateros ROS packages:
-  * `cd ~/catkin_ws`
-  * `catkin_make`
+```bash
+cd ~/catkin_rnr
+catkin_make
+```
 * Source devel/setup.bash to add this workspace to your ROS search paths:
-  * `source devel/setup.bash`
+```bash
+source devel/setup.bash
+```
 
 And now, you are ready to go!!! 
 
