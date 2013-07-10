@@ -37,11 +37,10 @@ The Hekateros ROS packages provide a variety of features for the 4DOF and 5DOF r
 
 If you have any requests for additional features or bug-fixes, feel free to use the github issue tracking system, or contact the [package maintainer](https://github.com/pack3754/) directly.
 
-
-## Installation:
-
-
-And now, you are ready to go!!! 
+## Basic Demo
+```bash
+    $ echo "hello world" 
+```
 
 ## What Next???
 How about trying out some of the examples?
