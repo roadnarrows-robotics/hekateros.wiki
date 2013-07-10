@@ -22,14 +22,14 @@ The Hekateros ROS package has the following dependenciees:
    * [Dynamixel](http://www.roadnarrows.com/distro/Dynamixel/latest/srcdoc/) - link coming soon
    * [Hekateros](http://www.roadnarrows.com/distro/Hekateros/latest/srcdoc/) - link coming soon
 
-#### For detailed instructions on how to configure your system, see [ROS Hekateros Installation Guide](https://github.com/roadnarrows-robotics/hekateros/wiki/ROS-Hekateros-Installation-Guide).
+#### For detailed instructions on how to configure your system, see the [ROS Hekateros - Installation Guide](https://github.com/roadnarrows-robotics/hekateros/wiki/ROS-Hekateros-Installation-Guide).
 
 ## Packages Overview:
 The Hekateros ROS packages provide a variety of software support for the 4DOF and 5DOF robotic manipulators, including: a hardware control package, universal robot description files ( **URDF** ) for use in simulation, and semantic robot description files ( **SRDF** ) for integration with [MoveIt!](http://moveit.ros.org), the ROS motion planning suite, as well as a number of example roslaunch (.launch) files to help you get started. 
 
-A brief map of the heakateros ROS package organization:
-* **hekateros** - a meta-package that ties all the Hekateros ROS packages together.
-* **hekateros_control** - The hardware control package provides a [ROS Industrial]() compliant interface to the Hekatero Manipulator.
+A brief map of the hekateros ROS packages:
+* **hekateros** - meta-package to tie all the Hekateros ROS packages together.
+* **hekateros_control** - The hardware control package provides a [ROS Industrial](http://www.ros.org/wiki/Industrial/Industrial_Robot_Driver_Spec) compliant interface to the Hekatero Manipulator.
 * **hekateros_desc** - This is where the URDF's live, and a set of STL files for visualization and simulation.
 * **hekateros_launch** - This package provides a set of ROS launch files for easily building complex hekateros-centric ROS applications
 * **hekateros_moveit_4dof** - This package provides everything needed to use the 4DOF planar arm with the ROS MoveIt motion planning framework.
