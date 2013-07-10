@@ -1,8 +1,4 @@
-### Installing your Hekateros ROS software packages.
-
-Coming soon! :D
-
-### Step One: Install Ubuntu: 
+### Step One: Install Ubuntu 12.04 (64Bit): 
 * Instructions for installing Ubuntu 12.04 (Long Term Support LTS) 64-Bit can be found here:
   * [ubuntu.com/download/desktop](http://www.ubuntu.com/download/desktop)
 
