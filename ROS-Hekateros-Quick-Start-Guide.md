@@ -35,7 +35,7 @@ The Hekateros ROS packages provide a variety of software support for the 4DOF an
 * **hekateros_moveit_4dof** - This package provides everything needed to use the 4DOF planar arm with the ROS MoveIt motion planning framework.
 * **hekateros_moveit_5dof** - This package provides everything needed to use the the 5DOF planar arm with rotating base in the ROS MoveIt motion planning framework.
 
-If you have any requests for additional features or bug-fixes, feel free to use the github issue tracking system, or contact the package maintainer ([daniel](https://github.com/pack3754/)) directly.
+If you have any requests for additional features or bug-fixes, feel free to use the github issue tracking system, or contact the [package maintainer](https://github.com/pack3754/) directly.
 
 
 ## Installation:
