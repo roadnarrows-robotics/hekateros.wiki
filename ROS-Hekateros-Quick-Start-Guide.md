@@ -27,7 +27,7 @@ The Hekateros ROS package has the following dependenciees:
 ## Packages Overview:
 The Hekateros ROS packages provide a variety of software support for the 4DOF and 5DOF robotic manipulators, including: a hardware control package, universal robot description files ( **URDF** ) for use in simulation, and semantic robot description files ( **SRDF** ) for integration with [MoveIt!](http://moveit.ros.org) (the ROS motion planning suite), as well as a number of example roslaunch (.launch) files to help you get started. 
 
-A brief map of the hekateros ROS packages:
+#### A brief map of the hekateros ROS packages:
 * **hekateros** - meta-package to tie all the Hekateros ROS packages together.
 * **hekateros_control** - The hardware control package provides a [ROS Industrial](http://www.ros.org/wiki/Industrial/Industrial_Robot_Driver_Spec) compliant interface to the Hekatero Manipulator.
 * **hekateros_desc** - This is where the URDF's live, and a set of STL files for visualization and simulation.
