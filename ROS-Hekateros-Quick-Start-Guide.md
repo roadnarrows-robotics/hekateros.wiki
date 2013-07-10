@@ -19,8 +19,8 @@ The Hekateros ROS package has the following dependenciees:
    * [peripherals](http://www.roadnarrows.com/distro/peripherals/latest/srcdoc/)
    * [netmsgs](http://www.roadnarrows.com/distro/netmsgs/latest/srcdoc/)
    * [botsense](http://www.roadnarrows.com/distro/botsense/latest/srcdoc/)
-   * [Dynamixel]() - coming soon
-   * [Hekateros]() - coming soon
+   * [Dynamixel] - coming soon
+   * [Hekateros] - coming soon
 
 #### For detailed instructions on how to configure your system, see the [ROS Hekateros - Installation Guide](https://github.com/roadnarrows-robotics/hekateros/wiki/ROS-Hekateros-Installation-Guide).
 
