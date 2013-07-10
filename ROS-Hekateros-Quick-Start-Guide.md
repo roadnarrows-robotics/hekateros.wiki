@@ -1,5 +1,5 @@
 If you've found yourself on this page, it's _probably_ because:
-* **A)** You have just purchased a brand new Hekateros robotic manipulator, and you want to learn how to use it!
+* **A)** You've just purchased a Hekateros robotic manipulator, and you want to learn about using the  ROS interface software.
 * **B)** You are keen on taking a virtual Hekateros for a test drive in a simulated environment
 * **C)** You are a robot enthusiast, and you just can't get enough robots! Or...
 * **D)** You have unwittingly followed a series of unfortunate links that led you here dazed and wondering "How?" and/or "Why?" you got here.
