@@ -8,7 +8,7 @@ Well any way you look at it... you're in _luck_! This page will tell you everyth
 ![Hekateros](http://www.roadnarrows.com/r-and-d/Hekateros/img/hek_git.png)
 
 ## Prerequisites:
-The Hekateros ROS software packages have the following requirements:
+The Hekateros ROS package has the following dependenciees:
  * **Ubuntu 12.04 64-bit**
  * **ROS Groovy Galapagos**
    * [MoveIt!](http://moveit.ros.org/wiki/MoveIt!) - ROS's motion planning library
