@@ -7,7 +7,7 @@
   * [http://www.ros.org/wiki/groovy/Installation/Ubuntu (http://www.ros.org/wiki/groovy/Installation/Ubuntu)
 * Be sure to install utilities for the brand new _catkin_ build system ... 
 ```bash 
-sudo apt-get install python-wstool
+    $ sudo apt-get install python-wstool
 ```
 * ... and the ROS MoveIt motion planning framework...
 ```bash 
