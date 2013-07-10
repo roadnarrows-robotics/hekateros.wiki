@@ -26,7 +26,7 @@ The Hekateros ROS software has the following requirements:
  * _ROS Groovy Galapagos_ 
  * _RoadNarrows System Libraries_
 
-For detailed instructions on how to setup your computer correctly, see [Heka](https://github.com/roadnarrows-robotics/hekateros/wiki/Installation-Guide)
+For detailed instructions on how to setup your computer correctly, see [Heka](https://github.com/roadnarrows-robotics/hekateros/wiki/ROS-Hekateros-Installation-Guide)
 
 ## Installation:
 ### Step One: Install Ubuntu: 
