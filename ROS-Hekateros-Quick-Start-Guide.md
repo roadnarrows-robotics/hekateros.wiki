@@ -29,11 +29,11 @@ The Hekateros ROS packages provide a variety of software support for the 4DOF an
 
 #### A brief map of the hekateros ROS packages:
 * **hekateros** - meta-package to tie all the Hekateros ROS packages together.
-* **hekateros_control** - The hardware control package provides a [ROS Industrial](http://www.ros.org/wiki/Industrial/Industrial_Robot_Driver_Spec) compliant interface to the Hekatero Manipulator.
-* **hekateros_desc** - This is where the URDF's live, and a set of STL files for visualization and simulation.
-* **hekateros_launch** - This package provides a set of ROS launch files for easily building complex hekateros-centric ROS applications
-* **hekateros_moveit_4dof** - This package provides everything needed to use the 4DOF planar arm with the ROS MoveIt motion planning framework.
-* **hekateros_moveit_5dof** - This package provides everything needed to use the the 5DOF planar arm with rotating base in the ROS MoveIt motion planning framework.
+* **hekateros_control** - The hardware control package provides a [ROS Industrial](http://www.ros.org/wiki/Industrial/Industrial_Robot_Driver_Spec) compliant interface to the Hekateros Manipulator.
+* **hekateros_desc** - This is where the robot description files live.
+* **hekateros_launch** - A collection of ROS launch files to make building hekateros ROS applications easy!
+* **hekateros_moveit_4dof** - (under development) a hekateros MoveIt! configuration package for 4DOF models.
+* **hekateros_moveit_5dof** - (under development) a hekateros MoveIt! configuration package for 5DOF models.
 
 If you have any requests for additional features or bug-fixes, feel free to use the github issue tracking system, or contact the [package maintainer](https://github.com/pack3754/) directly.
 
