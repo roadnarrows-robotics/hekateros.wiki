@@ -5,7 +5,7 @@ If you've found yourself on this page, it's _probably_ because:
 
 Well any way you look at it... you're in _luck_! This page will tell you everything you need to get started with your new (or virtual) Hekateros robotic manipulator.
 
-![Hekateros](http://www.roadnarrows.com/r-and-d/Hekateros/img/hek_git.png)
+![Hekateros](http://www.roadndarrows.com/r-and-d/Hekateros/img/hek_git.png)
 
 ## Prerequisites:
 The Hekateros ROS package has the following dependenciees:
@@ -37,13 +37,13 @@ The Hekateros ROS packages provide a variety of features for the 4DOF and 5DOF r
 
 If you have any requests for additional features or bug-fixes, feel free to use the github issue tracking system, or contact the [package maintainer](https://github.com/pack3754/) directly.
 
-## Basic Demo
+## Basic Demo (broken - fixes coming soon)
 ```bash
     $ echo "hello world" 
 ```
 
 ## What Next???
-How about trying out some of the examples?
+How about trying out some of the more advanced examples?
 * [Hekateros ROS Examples](https://github.com/roadnarrows-robotics/hekateros/wiki/ROS-Hekateros-Examples)
   * [MoveIt - Motion Planning](https://github.com/roadnarrows-robotics/hekateros/wiki/ROS-Hekateros-Examples:-MoveIt)
   * More coming soon!
