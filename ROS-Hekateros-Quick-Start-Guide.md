@@ -19,8 +19,8 @@ The Hekateros ROS software packages have the following requirements:
    * [peripherals](http://www.roadnarrows.com/distro/peripherals/latest/srcdoc/)
    * [netmsgs](http://www.roadnarrows.com/distro/netmsgs/latest/srcdoc/)
    * [botsense](http://www.roadnarrows.com/distro/botsense/latest/srcdoc/)
-   * [Dynamixel](http://www.roadnarrows.com/distro/Dynamixel/latest/srcdoc/)
-   * [Hekateros](http://www.roadnarrows.com/distro/Hekateros/latest/srcdoc/)
+   * [Dynamixel](http://www.roadnarrows.com/distro/Dynamixel/latest/srcdoc/) - link coming soon
+   * [Hekateros](http://www.roadnarrows.com/distro/Hekateros/latest/srcdoc/) - link coming soon
 
 For detailed instructions on how to setup your computer correctly, see [ROS Hekateros Installation Guide](https://github.com/roadnarrows-robotics/hekateros/wiki/ROS-Hekateros-Installation-Guide).
 
