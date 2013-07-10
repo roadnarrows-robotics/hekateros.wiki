@@ -1,6 +1,6 @@
 If you've found yourself on this page, it's _probably_ because:
 * **A)** You've just purchased a Hekateros robotic manipulator, and you want to learn about using the ROS interface.
-* **B)** You'd like to take a virtual Hekateros for a test drive in an rviz/gazebo simulation 
+* **B)** You'd like to take Hekateros for a test drive in a virtual rviz/gazebo simulation 
 * **C)** You are a robot enthusiast, and you just can't get enough robots!
 
 Well any way you look at it... you're in _luck_! This page will tell you everything you need to get started with your new (or virtual) Hekateros robotic manipulator.
