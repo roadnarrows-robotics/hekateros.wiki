@@ -21,11 +21,13 @@ A brief map of the heakateros ROS package organization:
 If you have any requests for additional features or bug-fixes, feel free to use the github issue tracking system, or contact the package maintainer directly.
 
 ## Prerequisites:
-The Hekateros ROS packages were developed under:
+The Hekateros ROS software has the following requirements:
  * _Ubuntu 12.04 64-bit_
  * _ROS Groovy Galapagos_ 
+ * _RoadNarrows System Libraries_
 
-What I'm saying is - before you can use this software, you must have a machine (real or virtual will do) running Ubuntu 12.04, with ROS and several RoadNarrows system libraries installed.
+For detailed instructions on how to setup your computer correctly, see [Heka](https://github.com/roadnarrows-robotics/hekateros/wiki/Installation-Guide)
+
 ## Installation:
 ### Step One: Install Ubuntu: 
 * Instructions for installing Ubuntu 12.04 (Long Term Support LTS) 64-Bit can be found here:
