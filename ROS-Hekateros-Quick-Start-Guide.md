@@ -7,6 +7,15 @@ Well any way you look at it... You're in _luck_! This page will tell you everyth
 
 ![Hekateros](http://www.roadnarrows.com/r-and-d/Hekateros/img/hek_git.png)
 
+## Prerequisites:
+The Hekateros ROS software packages have the following requirements:
+ * _Ubuntu 12.04 64-bit_
+ * _ROS Groovy Galapagos_ 
+   * [MoveIt!](http://moveit.ros.org/wiki/MoveIt!) - ROS's motion planning library
+   * [ROS Industrial](https://github.com/ros-industrial/industrial_core)
+ * _RoadNarrows System Libraries_
+
+For detailed instructions on how to setup your computer correctly, see [ROS Hekateros Installation Guide](https://github.com/roadnarrows-robotics/hekateros/wiki/ROS-Hekateros-Installation-Guide).
 ## Overview:
 The Hekateros ROS packages provide a variety of software support for the 4DOF and 5DOF robotic manipulators, including: a hardware control package, universal robot description files ( **URDF** ) for use in simulation, and semantic robot description files ( **SRDF** ) for integration with [MoveIt!](http://moveit.ros.org), the ROS motion planning suite, as well as a number of example roslaunch (.launch) files to help you get started. 
 
@@ -20,13 +29,6 @@ A brief map of the heakateros ROS package organization:
 
 If you have any requests for additional features or bug-fixes, feel free to use the github issue tracking system, or contact the package maintainer directly.
 
-## Prerequisites:
-The Hekateros ROS software has the following requirements:
- * _Ubuntu 12.04 64-bit_
- * _ROS Groovy Galapagos_ 
- * _RoadNarrows System Libraries_
-
-For detailed instructions on how to setup your computer correctly, see [Heka](https://github.com/roadnarrows-robotics/hekateros/wiki/ROS-Hekateros-Installation-Guide)
 
 ## Installation:
 ### Step One: Install Ubuntu: 
