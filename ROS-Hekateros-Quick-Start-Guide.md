@@ -5,8 +5,6 @@ If you've found yourself on this page, it's _probably_ because:
 
 Well any way you look at it... you're in _luck_! This page will tell you everything you need to get started with your new (or virtual) Hekateros robotic manipulator.
 
----
-
 ![Hekateros](http://www.roadnarrows.com/r-and-d/Hekateros/img/hek_git.png)
 
 ## Prerequisites:
@@ -21,8 +19,8 @@ The Hekateros ROS package has the following dependenciees:
    * [peripherals](http://www.roadnarrows.com/distro/peripherals/latest/srcdoc/)
    * [netmsgs](http://www.roadnarrows.com/distro/netmsgs/latest/srcdoc/)
    * [botsense](http://www.roadnarrows.com/distro/botsense/latest/srcdoc/)
-   * [Dynamixel](http://www.roadnarrows.com/distro/Dynamixel/latest/srcdoc/) - link coming soon
-   * [Hekateros](http://www.roadnarrows.com/distro/Hekateros/latest/srcdoc/) - link coming soon
+   * [Dynamixel]() - coming soon
+   * [Hekateros]() - coming soon
 
 #### For detailed instructions on how to configure your system, see the [ROS Hekateros - Installation Guide](https://github.com/roadnarrows-robotics/hekateros/wiki/ROS-Hekateros-Installation-Guide).
 
