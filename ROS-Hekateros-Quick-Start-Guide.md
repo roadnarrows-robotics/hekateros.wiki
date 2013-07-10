@@ -22,7 +22,7 @@ The Hekateros ROS software packages have the following requirements:
    * [Dynamixel](http://www.roadnarrows.com/distro/Dynamixel/latest/srcdoc/) - link coming soon
    * [Hekateros](http://www.roadnarrows.com/distro/Hekateros/latest/srcdoc/) - link coming soon
 
-For detailed instructions on how to setup your computer correctly, see [ROS Hekateros Installation Guide](https://github.com/roadnarrows-robotics/hekateros/wiki/ROS-Hekateros-Installation-Guide).
+##### For detailed instructions on how to configure your system, see [ROS Hekateros Installation Guide](https://github.com/roadnarrows-robotics/hekateros/wiki/ROS-Hekateros-Installation-Guide).
 
 ## Packages Overview:
 The Hekateros ROS packages provide a variety of software support for the 4DOF and 5DOF robotic manipulators, including: a hardware control package, universal robot description files ( **URDF** ) for use in simulation, and semantic robot description files ( **SRDF** ) for integration with [MoveIt!](http://moveit.ros.org), the ROS motion planning suite, as well as a number of example roslaunch (.launch) files to help you get started. 
