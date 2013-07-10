@@ -1,19 +1,19 @@
 If you've found yourself on this page, it's _probably_ because:
-* **A)** You've just purchased a Hekateros robotic manipulator, and you want to learn about using the  ROS interface software.
+* **A)** You've just purchased a Hekateros robotic manipulator, and you want to learn about using the ROS interface.
 * **B)** You'd like to take a virtual Hekateros for a test drive in an rviz/gazebo simulation 
 * **C)** You are a robot enthusiast, and you just can't get enough robots!
 
-Well any way you look at it... You're in _luck_! This page will tell you everything you need to get started with your new (or virtual) Hekateros robotic manipulator.
+Well any way you look at it... you're in _luck_! This page will tell you everything you need to get started with your new (or virtual) Hekateros robotic manipulator.
 
 ![Hekateros](http://www.roadnarrows.com/r-and-d/Hekateros/img/hek_git.png)
 
 ## Prerequisites:
 The Hekateros ROS software packages have the following requirements:
- * _Ubuntu 12.04 64-bit_
- * _ROS Groovy Galapagos_ 
+ * **Ubuntu 12.04 64-bit**
+ * **ROS Groovy Galapagos**
    * [MoveIt!](http://moveit.ros.org/wiki/MoveIt!) - ROS's motion planning library
    * [ROS Industrial](https://github.com/ros-industrial/industrial_core)
- * _RoadNarrows System Libraries_
+ * **RoadNarrows System Libraries**
    * [librnr](http://www.roadnarrows.com/distro/librnr/latest/srcdoc/)
    * [libserial](http://www.roadnarrows.com/distro/libserial/latest/srcdoc/) 
    * [peripherals](http://www.roadnarrows.com/distro/peripherals/latest/srcdoc/)
@@ -28,8 +28,8 @@ The Hekateros ROS software packages have the following requirements:
 The Hekateros ROS packages provide a variety of software support for the 4DOF and 5DOF robotic manipulators, including: a hardware control package, universal robot description files ( **URDF** ) for use in simulation, and semantic robot description files ( **SRDF** ) for integration with [MoveIt!](http://moveit.ros.org), the ROS motion planning suite, as well as a number of example roslaunch (.launch) files to help you get started. 
 
 A brief map of the heakateros ROS package organization:
-* **hekateros** - A ROS _meta-package_ (see [Metapackages](http://ros.org/wiki/catkin/package.xml#Metapackages)) that will allow you to install all Hekateros-related software in one fell keystroke.
-* **hekateros_control** - This is the hardware interface package. It provides a transparent ROS interface to low-level functionality that is exposed in the RoadNarrows Dynamixel and Hekateros C/C++ libraries.
+* **hekateros** - a meta-package that ties all the Hekateros ROS packages together.
+* **hekateros_control** - The hardware interface package. It provides a ROS interface to low-level functionality that is provided in the RoadNarrows Dynamixel and Hekateros C/C++ libraries.
 * **hekateros_desc** - This is where the URDF's live, and a set of STL files for visualization and simulation.
 * **hekateros_launch** - This package provides a set of ROS launch files for easily building complex hekateros-centric ROS applications
 * **hekateros_moveit_4dof** - This package provides everything needed to use the 4DOF planar arm with the ROS MoveIt motion planning framework.
