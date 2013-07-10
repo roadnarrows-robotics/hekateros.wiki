@@ -5,6 +5,8 @@ If you've found yourself on this page, it's _probably_ because:
 
 Well any way you look at it... you're in _luck_! This page will tell you everything you need to get started with your new (or virtual) Hekateros robotic manipulator.
 
+---
+
 ![Hekateros](http://www.roadnarrows.com/r-and-d/Hekateros/img/hek_git.png)
 
 ## Prerequisites:
