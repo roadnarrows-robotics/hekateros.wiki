@@ -1,10 +1,9 @@
 If you've found yourself on this page, it's _probably_ because:
 * **A)** You've just purchased a Hekateros robotic manipulator, and you want to learn about using the  ROS interface software.
-* **B)** You are keen on taking a virtual Hekateros for a test drive in a simulated environment
-* **C)** You are a robot enthusiast, and you just can't get enough robots! Or...
-* **D)** You have unwittingly followed a series of unfortunate links that led you here dazed and wondering "How?" and/or "Why?" you got here.
+* **B)** You'd like to take a virtual Hekateros for a test drive in an rviz/gazebo simulation 
+* **C)** You are a robot enthusiast, and you just can't get enough robots!
 
-Well any way you look at it... You are in _luck_! This page will tell you "How" and "Why", and just about everything else that you need to get started with your new (or virtual) Hekateros robotic manipulator and [ROS](ros.org).
+Well any way you look at it... You're in _luck_! This page will tell you everything you need to get started with your new (or virtual) Hekateros robotic manipulator.
 
 ![Hekateros](http://www.roadnarrows.com/r-and-d/Hekateros/img/hek_git.png)
 
