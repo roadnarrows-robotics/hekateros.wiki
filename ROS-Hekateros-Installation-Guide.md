@@ -6,7 +6,7 @@
 * **Instructions for installing ROS on you new Ubuntu System can be found here:**
   * [http://www.ros.org/wiki/groovy/Installation/Ubuntu](http://www.ros.org/wiki/groovy/Installation/Ubuntu)
 
-* Be sure to install some additional utilities for the new _catkin_ build system...
+* Be sure to install additional utilities for the new _catkin_ build system...
 ```bash 
     $ sudo apt-get install python-wstool
 ```
