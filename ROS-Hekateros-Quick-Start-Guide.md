@@ -37,7 +37,7 @@ The Hekateros ROS packages provide a variety of features for the 4DOF and 5DOF r
 
 If you have any requests for additional features or bug-fixes, feel free to use the github issue tracking system, or contact the [package maintainer](https://github.com/pack3754/) directly.
 
-## Basic Demo (broken - fixes coming soon)
+## Basic Test 
 * Plugin your Hekateros
 * Open a bash console (add instructions for ssh, or serial with picocom) 
 * start roscore
@@ -47,6 +47,10 @@ If you have any requests for additional features or bug-fixes, feel free to use 
 * start the hekateros_control node
 ```bash
     $ rosrun hekateros_control hekateros_control
+```
+* run the calibration sequence
+```bash
+    $ rosrun hekateros_control calibrate
 ```
 * run the demo program
 ```bash
