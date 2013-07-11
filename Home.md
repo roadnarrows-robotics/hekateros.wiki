@@ -6,8 +6,6 @@ Here are some links to help you get started:
  * [**ROS Hekateros Examples**](https://github.com/roadnarrows-robotics/hekateros/wiki/ROS-Hekateros-Examples)
    * [**ROS Hekateros Examples - MoveIt!**](https://github.com/roadnarrows-robotics/hekateros/wiki/ROS-Hekateros-Examples:-MoveIt)
 
-Additional content coming soon!
-
 Enjoy!
 
 ![Hekateros](http://www.roadnarrows.com/r-and-d/Hekateros/img/hek_git.png)
