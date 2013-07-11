@@ -32,17 +32,17 @@
 ### Step Three: Install RoadNarrows System Dependencies:
 RoadNarrows maintains a debian package repository for their core software libraries. 
 
-* add the RoadNarrows repository to your list of apt-get sources
+* Add the RoadNarrows repository to your list of apt-get sources
 ```bash
     $ sudo sh -c "echo 'deb [arch=amd64] http://roadnarrows.com/legal/mire-support/apt precise main' > /etc/apt/sources.list.d/rnr.sources.list" 
 ```
 
-* update the apt cache
+* Update the apt cache
 ```bash
     $ sudo apt-get update
 ```
 
-* install the required rnr packge (**broken, but coming soon!**)
+* Install the required RoadNarrows packges (**broken, but coming soon!**)
 ```bash
     $ sudo apt-get install rnr-hekateros-dev rnr-peripherals-dev
 ```
