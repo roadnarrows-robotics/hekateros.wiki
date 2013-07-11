@@ -30,9 +30,15 @@
   * [http://www.ros.org/wiki/ROS/Tutorials](http://www.ros.org/wiki/ROS/Tutorials)
 
 ### Step Three: Install RoadNarrows System Dependencies:
-RoadNarrows maintains a debian package repository for their core software libraries. For access to this repository, you must add the repository to your list of apt sources, and then update your apt cache.
+RoadNarrows maintains a debian package repository for their core software libraries. 
+
+* add the RoadNarrows repository to your list of apt-get sources
 ```bash
     $ sudo sh -c "echo 'deb [arch=amd64] http://roadnarrows.com/legal/mire-support/apt precise main' > /etc/apt/sources.list.d/rnr.sources.list" 
+```
+
+* update the apt cache
+```bash
     $ sudo apt-get update
 ```
 
