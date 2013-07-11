@@ -26,7 +26,7 @@
     $ echo "source /opt/ros/groovy/setup.bash" >> ~/.bashrc
 ```
 
-#### Before moving on, it is helpful to understand the basics about ROS before moving on. Follow some of the tutorials here to learn more:
+##### Before moving on, it is helpful to understand the basics about ROS before moving on. Follow some of the tutorials here to learn more:
 * [http://www.ros.org/wiki/ROS/Tutorials](http://www.ros.org/wiki/ROS/Tutorials)
 
 ### Step Three: Install RoadNarrows System Dependencies:
