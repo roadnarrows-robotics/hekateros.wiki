@@ -7,6 +7,8 @@ Well any way you look at it... you're in _luck_! This page will tell you everyth
 
 #### You may want to visit the [ROS Hekateros - Installation Guide](https://github.com/roadnarrows-robotics/hekateros/wiki/ROS-Hekateros-Installation-Guide) first.
 
+Have fun!
+
 ![Hekateros](http://www.roadnarrows.com/r-and-d/Hekateros/img/hek_git.png)
 
 ## Prerequisites:
