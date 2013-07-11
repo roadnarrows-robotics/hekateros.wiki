@@ -1,5 +1,5 @@
 ### Step One: Install Ubuntu 12.04 (64Bit): 
-* **Instructions for installing Ubuntu 12.04 (Long Term Support LTS) 64-Bit can be found here:**
+**Instructions for installing Ubuntu 12.04 (Long Term Support LTS) 64-Bit can be found here:**
   * [http://www.ubuntu.com/download/desktop](http://www.ubuntu.com/download/desktop)
 
 ### Step Two: Install ROS (Groovy or newer)
