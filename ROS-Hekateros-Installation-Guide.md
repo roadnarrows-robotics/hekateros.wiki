@@ -10,15 +10,18 @@
 ```bash 
     $ sudo apt-get install python-wstool
 ```
+
 * ... and the ROS MoveIt motion planning framework...
 ```bash 
     $ sudo apt-get install ros-groovy-moveit-full ros-groovy-robot-model-visualization
 ```
+
 * ... and finally, source the ROS configuration files:
 ```bash 
     $ source /opt/ros/groovy/setup.bash
 ```
-* **Note:** If you want the ROS setup.bash script to be sourced automatically, add the previous command to the end of your .bashrc.
+
+* **Note:** If you want the ROS setup.bash script to be sourced automatically whenever a new terrminal is opened, add the previous command to the end of your .bashrc.
 ```bash
     $ echo "source /opt/ros/groovy/setup.bash" >> ~/.bashrc
 ```
