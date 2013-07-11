@@ -3,8 +3,9 @@
   * [ubuntu.com/download/desktop](http://www.ubuntu.com/download/desktop)
 
 ### Step Two: Install ROS (Groovy or newer)
-* Instructions for installing ROS on you new Ubuntu System can be found here:
+* Detailed instructions for installing ROS on you new Ubuntu System can be found here:
   * [http://www.ros.org/wiki/groovy/Installation/Ubuntu (http://www.ros.org/wiki/groovy/Installation/Ubuntu)
+
 * Be sure to install utilities for the brand new _catkin_ build system ... 
 ```bash 
     $ sudo apt-get install python-wstool
