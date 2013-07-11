@@ -30,7 +30,7 @@
   * [http://www.ros.org/wiki/ROS/Tutorials](http://www.ros.org/wiki/ROS/Tutorials)
 
 ### Step Three: Install RoadNarrows System Dependencies:
-* RoadNarrows maintains an aptitude repository of their core software libraries. The Hekateros ROS packages have several dependencies in this repository that must be installed.
+RoadNarrows maintains an aptitude repository of their core software libraries. The Hekateros ROS packages have several dependencies in this repository that must be installed.
 * TODO - dhp - add instructions for using RN's apt-get repo
 
 ### Finally - You can install the Hekateros ROS packages!!!
