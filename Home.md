@@ -1,4 +1,4 @@
-##### Welcome the the Hekateros ROS wiki
+#### Welcome the the Hekateros ROS wiki
 
 Here are some links to help you get started: 
  * [**Installation Guide**](https://github.com/roadnarrows-robotics/hekateros/wiki/ROS-Hekateros-Installation-Guide)
