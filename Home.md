@@ -9,4 +9,4 @@ Here are some links to help you get started with your new Hekateros:
 
 Enjoy!
 
-![Hekateros](http://www.roadnarrows.com/r-and-d/Hekateros/img/Hek_Reflect.png)
+![Hekateros](http://www.roadnarrows.com/r-and-d/Hekateros/img/hek_git.png)
