@@ -5,6 +5,8 @@ If you've found yourself on this page, it's _probably_ because:
 
 Well any way you look at it... you're in _luck_! This page will tell you everything you need to get started with your new (or virtual) Hekateros robotic manipulator.
 
+#### You may want to visit the [ROS Hekateros - Installation Guide](https://github.com/roadnarrows-robotics/hekateros/wiki/ROS-Hekateros-Installation-Guide) first.
+
 ![Hekateros](http://www.roadnarrows.com/r-and-d/Hekateros/img/hek_git.png)
 
 ## Prerequisites:
@@ -22,7 +24,7 @@ The Hekateros ROS package has the following dependenciees:
    * [Dynamixel] - coming soon
    * [Hekateros] - coming soon
 
-#### For detailed instructions on how to configure your system, see the [ROS Hekateros - Installation Guide](https://github.com/roadnarrows-robotics/hekateros/wiki/ROS-Hekateros-Installation-Guide).
+
 
 ## Packages Overview:
 The Hekateros ROS packages provide a variety of features for the 4DOF and 5DOF robotic manipulators, including: a hardware control package, universal robot description files ( **URDF** ) for use in simulation, and semantic robot description files ( **SRDF** ) for integration with [MoveIt!](http://moveit.ros.org) (the ROS motion planning suite), as well as a number of example roslaunch (.launch) files to help you get started. 
