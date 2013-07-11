@@ -42,16 +42,28 @@ RoadNarrows maintains a debian package repository for their core software librar
     $ sudo apt-get update
 ```
 
-### Finally - You can install the Hekateros ROS packages!!!
-* Until the Hekateros package is available via apt-get, the packages must be downloaded and built from source.
-* We recommend overlaying the Hekateros packages on your ROS installation with a catkin workspace (see [Catkin Tutorials](http://www.ros.org/wiki/catkin/Tutorials/) for more details on the new ROS build system):
+* install the required rnr packge (**broken, but coming soon!**)
 ```bash
-mkdir -p ~/catkin_rnr/src
+    $ sudo apt-get install rnr-hekateros-dev rnr-peripherals-dev
+```
+
+### Finally - You can install the Hekateros ROS packages!!!
+For now, there are no binary packages available for the Hekateros ROS packages. The recommended method for installation is to overlay the Hekateros ROS packages on your system with a catkin workspace (see [Catkin Tutorials](http://www.ros.org/wiki/catkin/Tutorials/) for more details on the new ROS build system):
+
+* Create a directory for your catkin workspace
+```bash
+    $ mkdir -p ~/catkin_rnr/src
+```
+
+* Initialize the catkin workspace
+```bash
 cd ~/catkin_rnr/src
-catkin_init_workspace
-wstool init
-wstool set hekateros --git http://github.com/roadnarrows-robotics/hekateros
-wstool update hekateros
+    $ catkin_init_workspace
+```
+
+* Clone the required ROS packages
+```bash
+ 
 ```
 
 * Build the hekateros ROS packages:
