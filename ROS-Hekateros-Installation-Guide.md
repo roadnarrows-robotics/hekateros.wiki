@@ -9,12 +9,12 @@ Installing Ubuntu, ROS, and the supporting Hekateros packages may be intimidatin
   * [http://www.ros.org/wiki/groovy/Installation/Ubuntu](http://www.ros.org/wiki/groovy/Installation/Ubuntu)
 
 Be sure to install additional utilities for the new _catkin_ build system...
-```bash 
+``` bash 
     $ sudo apt-get install python-wstool
 ```
 
 ... and the ROS [_MoveIt!_](http://moveit.ros.org/wiki/MoveIt!) motion planning framework...
-```bash 
+``` bash 
     $ sudo apt-get install ros-groovy-moveit-full ros-groovy-robot-model-visualization
 ```
 
