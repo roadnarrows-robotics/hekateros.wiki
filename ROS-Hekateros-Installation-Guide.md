@@ -64,7 +64,7 @@ cd ~/catkin_rnr/src
 
 * Clone the required ROS packages
 ```bash
- 
+    $ echo "instructions coming soon!"
 ```
 
 * Build the hekateros ROS packages:
