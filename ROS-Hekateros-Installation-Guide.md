@@ -1,10 +1,10 @@
 ### Step One: Install Ubuntu 12.04 (64Bit): 
 * **Instructions for installing Ubuntu 12.04 (Long Term Support LTS) 64-Bit can be found here:**
-  * [ubuntu.com/download/desktop](http://www.ubuntu.com/download/desktop)
+  * [http://www.ubuntu.com/download/desktop](http://www.ubuntu.com/download/desktop)
 
 ### Step Two: Install ROS (Groovy or newer)
 * **Instructions for installing ROS on you new Ubuntu System can be found here:**
-  * [http://www.ros.org/wiki/groovy/Installation/Ubuntu (http://www.ros.org/wiki/groovy/Installation/Ubuntu)
+  * [http://www.ros.org/wiki/groovy/Installation/Ubuntu](http://www.ros.org/wiki/groovy/Installation/Ubuntu)
 
 * Be sure to install utilities for the brand new _catkin_ build system ... 
 ```bash 
