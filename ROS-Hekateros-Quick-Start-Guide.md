@@ -46,15 +46,15 @@ If you have any requests for additional features or bug-fixes, feel free to use 
 ```
 * start the hekateros_control node
 ```bash
-    $ rosrun hekateros_control hekateros_control
+    $ rosrun hekateros_control hekateros_control &
 ```
 * run the calibration sequence
 ```bash
-    $ rosrun hekateros_control calibrate
+    $ rosrun hekateros_control calibrate &
 ```
 * run the demo program
 ```bash
-    $ rosrun hekateros_control test
+    $ rosrun hekateros_control test &
 ```
 
 
