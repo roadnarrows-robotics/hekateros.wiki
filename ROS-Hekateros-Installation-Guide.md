@@ -26,8 +26,7 @@
     $ echo "source /opt/ros/groovy/setup.bash" >> ~/.bashrc
 ```
 
-##### Before moving on, please follow some of the tutorials here to learn more about ROS:
-* [http://www.ros.org/wiki/ROS/Tutorials](http://www.ros.org/wiki/ROS/Tutorials)
+##### Before moving on, please follow some of the tutorials, [here](http://www.ros.org/wiki/ROS/Tutorials), to learn more about ROS:
 
 ### Step Three: Install RoadNarrows System Dependencies:
 RoadNarrows maintains a debian package repository for their core software libraries. 
