@@ -1,2 +1,1 @@
-As the hekateros software packages continue to develop and grow, more examples will be come available. For now, we recommend starting with a simple motion planning simulation using the MoveIt ROS motion planning framework.
-* [ROS Hekateros Examples: MoveIt](https://github.com/roadnarrows-robotics/hekateros/wiki/ROS-Hekateros-Examples:-MoveIt)
+**UNDER CONSTRUCTION!**
