@@ -2,7 +2,7 @@ Installing Ubuntu, ROS, and the supporting Hekateros packages may be intimidatin
 
 ### Step One: Install Ubuntu 12.04 (64Bit): 
 **Instructions for installing Ubuntu 12.04 (Long Term Support LTS) 64-Bit can be found here:**
-  * [http://www.ubuntu.com/download/desktop](http://www.ubuntu.com/download/desktop)
+  * [http://www.ubuntu.com/download/desktop](http://www.ubuntu.com/download/desktop) - (be sure to install the 64 bit version!)
 
 ### Step Two: Install ROS (Groovy or newer)
 **Instructions for installing ROS on you new Ubuntu System can be found here:**
