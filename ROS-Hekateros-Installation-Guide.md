@@ -11,7 +11,7 @@
     $ sudo apt-get install python-wstool
 ```
 
-* ... and the ROS MoveIt motion planning framework...
+* ... and the ROS MoveIt! motion planning framework...
 ```bash 
     $ sudo apt-get install ros-groovy-moveit-full ros-groovy-robot-model-visualization
 ```
