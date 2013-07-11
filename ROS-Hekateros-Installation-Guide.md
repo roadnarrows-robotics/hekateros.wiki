@@ -1,4 +1,4 @@
-Installing ROS and the supporting Hekateros packagees amy be intimidating, but follow this step-by-step guide and you'll do just fine!
+Installing ROS and the supporting Hekateros packages may be intimidating for a first-timer, but follow this step-by-step guide and you'll do just fine!
 
 ### Step One: Install Ubuntu 12.04 (64Bit): 
 **Instructions for installing Ubuntu 12.04 (Long Term Support LTS) 64-Bit can be found here:**
