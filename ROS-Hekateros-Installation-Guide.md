@@ -3,25 +3,25 @@
   * [http://www.ubuntu.com/download/desktop](http://www.ubuntu.com/download/desktop)
 
 ### Step Two: Install ROS (Groovy or newer)
-* **Instructions for installing ROS on you new Ubuntu System can be found here:**
+**Instructions for installing ROS on you new Ubuntu System can be found here:**
   * [http://www.ros.org/wiki/groovy/Installation/Ubuntu](http://www.ros.org/wiki/groovy/Installation/Ubuntu)
 
-* Be sure to install additional utilities for the new _catkin_ build system...
+Be sure to install additional utilities for the new _catkin_ build system...
 ```bash 
     $ sudo apt-get install python-wstool
 ```
 
-* ... and the ROS MoveIt! motion planning framework...
+... and the ROS MoveIt! motion planning framework...
 ```bash 
     $ sudo apt-get install ros-groovy-moveit-full ros-groovy-robot-model-visualization
 ```
 
-* ... and finally, source the ROS configuration files:
+... and finally, source the ROS configuration files:
 ```bash 
     $ source /opt/ros/groovy/setup.bash
 ```
 
-* **Note:** If you want the ROS setup.bash script to be sourced automatically whenever a new terrminal is opened, add the previous command to the end of your .bashrc.
+**Note:** If you want the ROS setup.bash script to be sourced automatically whenever a new terrminal is opened, add the previous command to the end of your .bashrc.
 ```bash
     $ echo "source /opt/ros/groovy/setup.bash" >> ~/.bashrc
 ```
@@ -31,17 +31,17 @@
 ### Step Three: Install RoadNarrows System Dependencies:
 RoadNarrows maintains a debian package repository for their core software libraries. 
 
-* Add the RoadNarrows repository to your list of apt-get sources
+Add the RoadNarrows repository to your list of apt-get sources
 ```bash
     $ sudo sh -c "echo 'deb [arch=amd64] http://roadnarrows.com/legal/mire-support/apt precise main' > /etc/apt/sources.list.d/rnr.sources.list" 
 ```
 
-* Update the apt cache
+Update the apt cache
 ```bash
     $ sudo apt-get update
 ```
 
-* Install the required RoadNarrows packges (**broken, but coming soon!**)
+Install the required RoadNarrows packges (**broken, but coming soon!**)
 ```bash
     $ sudo apt-get install rnr-hekateros-dev rnr-peripherals-dev
 ```
