@@ -5,7 +5,7 @@ If you've found yourself on this page, it's _probably_ because:
 
 Well any way you look at it... you're in _luck_! This page will tell you everything you need to get started with your new (or virtual) Hekateros robotic manipulator.
 
-You may want to visit the [**ROS Hekateros - Installation Guide**](https://github.com/roadnarrows-robotics/hekateros/wiki/ROS-Hekateros-Installation-Guide) first.
+You may want to visit the [ROS Hekateros - **Installation Guide**](https://github.com/roadnarrows-robotics/hekateros/wiki/ROS-Hekateros-Installation-Guide) first.
 
 Have fun!
 
