@@ -58,7 +58,7 @@ For now, there are no binary packages available for the Hekateros ROS packages. 
 
 * Initialize the catkin workspace
 ```bash
-cd ~/catkin_rnr/src
+    $ cd ~/catkin_rnr/src
     $ catkin_init_workspace
 ```
 
@@ -69,10 +69,10 @@ cd ~/catkin_rnr/src
 
 * Build the hekateros ROS packages:
 ```bash
-cd ~/catkin_rnr
-catkin_make
+    $ cd ~/catkin_rnr
+    $ catkin_make
 ```
 * Source devel/setup.bash to add this workspace to your ROS search paths:
 ```bash
-source devel/setup.bash
+    $ source devel/setup.bash
 ```
