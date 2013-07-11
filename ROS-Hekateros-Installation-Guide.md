@@ -19,12 +19,12 @@ Be sure to install additional utilities for the new _catkin_ build system...
 ```
 
 ... and finally, source the ROS configuration files:
-```bash 
+``` bash 
     $ source /opt/ros/groovy/setup.bash
 ```
 
 **Note:** If you want the ROS setup.bash script to be sourced automatically whenever a new terrminal is opened, add the previous command to the end of your .bashrc.
-```bash
+``` bash
     $ echo "source /opt/ros/groovy/setup.bash" >> ~/.bashrc
 ```
 
@@ -34,17 +34,17 @@ Be sure to install additional utilities for the new _catkin_ build system...
 RoadNarrows maintains a debian package repository for their core software libraries. 
 
 Add the RoadNarrows repository to your list of apt-get sources
-```bash
+``` bash
     $ sudo sh -c "echo 'deb [arch=amd64] http://roadnarrows.com/legal/mire-support/apt precise main' > /etc/apt/sources.list.d/rnr.sources.list" 
 ```
 
 Update the apt cache
-```bash
+``` bash
     $ sudo apt-get update
 ```
 
 Install the required RoadNarrows packges (**broken, but coming soon!**)
-```bash
+``` bash
     $ sudo apt-get install rnr-hekateros-dev rnr-peripherals-dev
 ```
 
@@ -52,12 +52,12 @@ Install the required RoadNarrows packges (**broken, but coming soon!**)
 For now, there are no binary packages available for the Hekateros ROS packages. The recommended method for installation is to overlay the Hekateros ROS packages on your system with a catkin workspace (see [Catkin Tutorials](http://www.ros.org/wiki/catkin/Tutorials/) for more details on the new ROS build system):
 
 * Create a directory for your catkin workspace
-```bash
+``` bash
     $ mkdir -p ~/catkin_rnr/src
 ```
 
 * Initialize the catkin workspace
-```bash
+``` bash
     $ cd ~/catkin_rnr/src
     $ catkin_init_workspace
 ```
@@ -69,11 +69,11 @@ For now, there are no binary packages available for the Hekateros ROS packages. 
 ```
 
 * Build the hekateros ROS packages:
-```bash
+``` bash
     $ cd ~/catkin_rnr
     $ catkin_make
 ```
 * Source devel/setup.bash to add this workspace to your ROS search paths:
-```bash
+``` bash
     $ source devel/setup.bash
 ```
