@@ -52,11 +52,13 @@ Install the required RoadNarrows packges (**broken, but coming soon!**)
 For now, there are no binary packages available for the Hekateros ROS packages. The recommended method for installation is to overlay the Hekateros ROS packages on your system with a catkin workspace (see [Catkin Tutorials](http://www.ros.org/wiki/catkin/Tutorials/) for more details on the new ROS build system):
 
 * Create a directory for your catkin workspace
+
 ``` bash
     $ mkdir -p ~/catkin_rnr/src
 ```
 
 * Initialize the catkin workspace
+
 ``` bash
     $ cd ~/catkin_rnr/src
     $ catkin_init_workspace
@@ -65,15 +67,17 @@ For now, there are no binary packages available for the Hekateros ROS packages. 
 * Clone the required ROS packages
 
 ``` bash
-    $ echo "instructions coming soon!"
+    echo "instructions coming soon!"
 ```
 
 * Build the hekateros ROS packages:
+
 ``` bash
     $ cd ~/catkin_rnr
     $ catkin_make
 ```
 * Source devel/setup.bash to add this workspace to your ROS search paths:
+
 ``` bash
     $ source devel/setup.bash
 ```
