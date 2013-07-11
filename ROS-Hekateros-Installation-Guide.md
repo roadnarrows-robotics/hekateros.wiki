@@ -18,7 +18,7 @@
 ```bash 
     $ source /opt/ros/groovy/setup.bash
 ```
-* Note: If you want the ROS setup.bash script to be sourced automatically, add the previous command to the end of your .bashrc.
+* **Note:** If you want the ROS setup.bash script to be sourced automatically, add the previous command to the end of your .bashrc.
 ```bash
     $ echo "source /opt/ros/groovy/setup.bash" >> ~/.bashrc
 ```
