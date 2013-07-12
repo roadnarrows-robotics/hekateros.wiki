@@ -34,7 +34,9 @@ Be sure to install additional utilities for the new _catkin_ build system...
 
 ##### Before moving on, please follow some of the tutorials, [here](http://www.ros.org/wiki/ROS/Tutorials), to learn more about ROS:
 
-### Step Three: Install RoadNarrows System Dependencies:
+### Step Three: Install RoadNarrows System Dependencies: 
+##### BROKEN - RoadNarrows Core libraries will be deployed soon.
+
 RoadNarrows maintains a debian package repository for their core software libraries. 
 
 Add the RoadNarrows repository to your list of apt-get sources
