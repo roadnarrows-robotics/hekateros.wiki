@@ -55,7 +55,7 @@ Install the required RoadNarrows packges (**broken, but coming soon!**)
 ```
 
 ### Finally - You can install the Hekateros ROS packages!!!
-For now, there are no binary packages available for the Hekateros ROS packages. The recommended method for installation is to overlay the Hekateros ROS packages on your system with a catkin workspace (see [Catkin Tutorials](http://www.ros.org/wiki/catkin/Tutorials/) for more details on the new ROS build system):
+The recommended installation is to overlay the Hekateros ROS packages on your existing ROS system with a catkin workspace (see [Catkin Tutorials](http://www.ros.org/wiki/catkin/Tutorials/)):
 
 * Create a directory for your catkin workspace
 
