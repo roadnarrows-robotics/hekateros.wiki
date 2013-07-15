@@ -40,7 +40,7 @@ RoadNarrows maintains a debian package repository for their core software librar
 
 Add the RoadNarrows repository to your list of apt-get sources
 ``` bash
-    $ sudo sh -c "echo 'deb [arch=amd64] http://roadnarrows.com/legal/mire-support/apt precise main' > /etc/apt/sources.list.d/rnr.sources.list" 
+    $ sudo sh -c "echo 'deb [arch=amd64] http://roadnarrows.com/distro/apt precise main' > /etc/apt/sources.list.d/rnr.sources.list" 
 ```
 
 Update the apt cache
