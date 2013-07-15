@@ -1,7 +1,7 @@
 #### Welcome to the Hekateros ROS wiki!
 If you've found yourself on this page:
 
-* **A)** You've just purchased a Hekateros robotic manipulator, and you want to learn about using the Hekateros ROS interface.
+* **A)** You've just purchased a Hekateros robotic manipulator, and you want to learn how to use the Hekateros ROS interface.
 * **B)** You'd like to take Hekateros for a test drive in a virtual rviz/gazebo simulation
 * **C)** You are a robot enthusiast, and you just can't get enough robots!
 
