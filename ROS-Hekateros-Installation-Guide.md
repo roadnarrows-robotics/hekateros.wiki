@@ -7,7 +7,6 @@ The Hekateros ROS packages are fully supported under Ubuntu Linux 12.04 (64 bit 
   * [http://www.ubuntu.com/download/desktop](http://www.ubuntu.com/download/desktop) - (be sure to install the 64 bit version!)
 
 ### Step Two: Install ROS (Groovy or newer)
-Robot Operating System - (ROS) 
 **Instructions for installing ROS on you new Ubuntu System can be found here:**
   * [http://www.ros.org/wiki/groovy/Installation/Ubuntu](http://www.ros.org/wiki/groovy/Installation/Ubuntu)
 
