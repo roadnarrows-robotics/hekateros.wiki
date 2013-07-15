@@ -7,6 +7,7 @@ The Hekateros ROS packages are fully supported under Ubuntu Linux 12.04 (64 bit 
   * [http://www.ubuntu.com/download/desktop](http://www.ubuntu.com/download/desktop) - (be sure to install the 64 bit version!)
 
 ### Step Two: Install ROS (Groovy or newer)
+Robot Operating System - (ROS) 
 **Instructions for installing ROS on you new Ubuntu System can be found here:**
   * [http://www.ros.org/wiki/groovy/Installation/Ubuntu](http://www.ros.org/wiki/groovy/Installation/Ubuntu)
 
@@ -25,12 +26,12 @@ Be sure to install additional utilities for the new _catkin_ build system...
     $ source /opt/ros/groovy/setup.bash
 ```
 
-**Note:** If you want the ROS setup.bash script to be sourced automatically whenever a new terrminal is opened, add the previous command to the end of your .bashrc - __recommended__
+**Recommended**: If you want the ROS setup.bash script to be sourced automatically whenever a new terrminal is opened, add the previous command to the end of your .bashrc.
 ``` bash
     $ echo "source /opt/ros/groovy/setup.bash" >> ~/.bashrc
 ```
 
-##### Before moving on, please follow some of the tutorials, [here](http://www.ros.org/wiki/ROS/Tutorials), to learn more about ROS:
+##### Before moving on, please follow some of the [ROS Tutorials](http://www.ros.org/wiki/ROS/Tutorials), to learn more about the ROS:
 
 ### Step Three: Install RoadNarrows System Dependencies: 
 ##### BROKEN - RoadNarrows Core libraries will be deployed soon.
