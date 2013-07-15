@@ -1,4 +1,4 @@
-The Hekateros ROS packages are fully supported under Ubuntu Linux 12.04 (64 bit version). If you're new to Linux, git/github, or the BASH command line - visit these places first to help you get your bearings: 
+The Hekateros ROS packages are supported under Ubuntu Linux 12.04 (64 bit version). If you're new to Linux, git/github, or the BASH command line - visit these places first to help you get your bearings: 
 
 * [Setup Git](https://help.github.com/articles/set-up-git)
 * [linuxcommand.org](http://www.linuxcommand.org/)
