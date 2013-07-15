@@ -3,7 +3,7 @@ The Hekateros ROS packages are fully supported under Ubuntu Linux 12.04 (64 bit 
 * [Setup Git](https://help.github.com/articles/set-up-git)
 * [linuxcommand.org](http://www.linuxcommand.org/)
 
-### Step One: Install Ubuntu 12.04 (64Bit): 
+### Step One: Install Ubuntu 12.04 (64Bit)
 **Instructions for installing Ubuntu 12.04 (Long Term Support LTS) 64-Bit can be found here:**
   * [http://www.ubuntu.com/download/desktop](http://www.ubuntu.com/download/desktop) - (be sure to install the 64 bit version!)
 
@@ -33,7 +33,7 @@ Be sure to install additional utilities for the new _catkin_ build system...
 
 ##### Before moving on, please follow some of the [ROS Tutorials](http://www.ros.org/wiki/ROS/Tutorials), to learn more about the ROS:
 
-### Step Three: Install RoadNarrows System Dependencies: 
+### Step Three: Install RoadNarrows System Dependencies
 ##### BROKEN (for now) - RoadNarrows Core libraries will be deployed soon.
 
 RoadNarrows maintains a debian package repository for their core software libraries. 
@@ -58,7 +58,9 @@ Install the required RoadNarrows packges (**broken, but coming soon!**)
     $ sudo apt-get install rnr-hekateros-dev rnr-peripherals-dev
 ```
 
-### Finally - You are ready to install the Hekateros ROS packages!!!
+Finally - You are ready to install the Hekateros ROS packages!!!
+
+### Step Four: Installing the Hekateros ROS packages
 We recommend overlaying the Hekateros ROS packages on your existing ROS installation using a catkin workspace(see [Catkin Tutorials](http://www.ros.org/wiki/catkin/Tutorials/)).
 
 * Create a directory for your catkin workspace
