@@ -73,14 +73,14 @@ Initialize the catkin workspace
     $ catkin_init_workspace
 ```
 
-Clone the required ROS packages
+Clone the required ROS packages inside the catkin_rnr/src directory
 ``` bash
     $ git clone http://github.com/roadnarrows-robotics/hekateros
     $ git clone http://github.com/roadnarrows-robotics/peripherals
     $ git clone https://github.com/ros-industrial/industrial_core
 ```
 
-Build the hekateros ROS packages:
+Build the Hekateros ROS packages:
 ``` bash
     $ cd ~/catkin_rnr
     $ catkin_make
