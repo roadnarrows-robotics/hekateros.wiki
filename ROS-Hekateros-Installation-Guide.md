@@ -31,7 +31,7 @@ Be sure to install additional utilities for the new _catkin_ build system...
     $ echo "source /opt/ros/groovy/setup.bash" >> ~/.bashrc
 ```
 
-##### Before moving on, please follow some of the [ROS Tutorials](http://www.ros.org/wiki/ROS/Tutorials), to learn more about the ROS:
+##### Before moving on, please follow some of the [ROS Tutorials](http://www.ros.org/wiki/ROS/Tutorials).
 
 ### Step Three: Install RoadNarrows System Dependencies
 ##### BROKEN (for now) - RoadNarrows Core libraries will be deployed soon.
