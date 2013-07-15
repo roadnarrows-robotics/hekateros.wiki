@@ -61,35 +61,31 @@ Install the required RoadNarrows packges (**broken, but coming soon!**)
 Finally - You are ready to install the Hekateros ROS packages!!!
 
 ### Step Four: Installing the Hekateros ROS packages
-We recommend overlaying the Hekateros ROS packages on your existing ROS installation using a catkin workspace(see [Catkin Tutorials](http://www.ros.org/wiki/catkin/Tutorials/)).
+We recommend overlaying the Hekateros ROS packages on your existing ROS installation using a catkin workspace (see [Catkin Tutorials](http://www.ros.org/wiki/catkin/Tutorials/)).
 
-* Create a directory for your catkin workspace
-
+Create a directory for your catkin workspace (for example in your home directory)
 ``` bash
     $ mkdir -p ~/catkin_rnr/src
 ```
 
-* Initialize the catkin workspace
-
+Initialize the catkin workspace
 ``` bash
     $ cd ~/catkin_rnr/src
     $ catkin_init_workspace
 ```
 
-* Clone the required ROS packages
-
+Clone the required ROS packages
 ``` bash
     $ echo "instructions coming soon!"
 ```
 
-* Build the hekateros ROS packages:
-
+Build the hekateros ROS packages:
 ``` bash
     $ cd ~/catkin_rnr
     $ catkin_make
 ```
-* Source devel/setup.bash to add this workspace to your ROS search paths:
 
+Source devel/setup.bash to add this workspace to your ROS search paths:
 ``` bash
     $ source devel/setup.bash
 ```
