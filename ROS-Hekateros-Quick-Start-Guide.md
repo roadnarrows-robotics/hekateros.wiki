@@ -5,20 +5,6 @@ Enjoy!
 ![Hekateros](http://www.roadnarrows.com/r-and-d/Hekateros/img/hek_git.png)
 
 ## Prerequisites:
-The Hekateros ROS package has the following dependenciees:
- * **Ubuntu 12.04 64-bit**
- * **ROS Groovy Galapagos** (or newer)
-   * [MoveIt!](http://moveit.ros.org/wiki/MoveIt!) - ROS's motion planning library
-   * [ROS Industrial](https://github.com/ros-industrial/industrial_core)
- * **RoadNarrows System Libraries**
-   * [librnr](http://www.roadnarrows.com/distro/librnr/latest/srcdoc/)
-   * [libserial](http://www.roadnarrows.com/distro/libserial/latest/srcdoc/) 
-   * [peripherals](http://www.roadnarrows.com/distro/peripherals/latest/srcdoc/)
-   * [netmsgs](http://www.roadnarrows.com/distro/netmsgs/latest/srcdoc/)
-   * [botsense](http://www.roadnarrows.com/distro/botsense/latest/srcdoc/)
-   * [Dynamixel] - coming soon
-   * [Hekateros] - coming soon
-
 Visit the [ROS Hekateros - Installation Guide](https://github.com/roadnarrows-robotics/hekateros/wiki/ROS-Hekateros-Installation-Guide) for detailed system configuration instructions.
 
 ## Packages Overview:
