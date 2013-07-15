@@ -2,7 +2,7 @@ This page provides a brief introduction to the Hekateros ROS interface - usage, 
 
 It is assumed that Ubuntu, ROS and the Hekateros sw packages are already installed and configured as described in the ROS Hekateros [**Installation Guide**](https://github.com/roadnarrows-robotics/hekateros/wiki/ROS-Hekateros-Installation-Guide).
 
-Have fun!
+Enjoy!
 
 ![Hekateros](http://www.roadnarrows.com/r-and-d/Hekateros/img/hek_git.png)
 
