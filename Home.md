@@ -5,9 +5,9 @@ If you've found yourself on this page:
 * **C)** You are a robot enthusiast, and you just can't get enough robots!
 Well any way you look at it... you're in luck! This wiki will help you learn everything you need to know to get started with your new (or virtual (or even imaginary)) Hekateros robotic manipulator.
 
- * [**Installation Guide**](https://github.com/roadnarrows-robotics/hekateros/wiki/ROS-Hekateros-Installation-Guide)
- * [**Quick Start Guide**](https://github.com/roadnarrows-robotics/hekateros/wiki/ROS-Hekateros-Quick-Start-Guide)
- * [**ROS Hekateros Examples**](https://github.com/roadnarrows-robotics/hekateros/wiki/ROS-Hekateros-Examples)
+* [**Installation Guide**](https://github.com/roadnarrows-robotics/hekateros/wiki/ROS-Hekateros-Installation-Guide)
+* [**Quick Start Guide**](https://github.com/roadnarrows-robotics/hekateros/wiki/ROS-Hekateros-Quick-Start-Guide)
+* [**ROS Hekateros Examples**](https://github.com/roadnarrows-robotics/hekateros/wiki/ROS-Hekateros-Examples)
    * [**ROS Hekateros Examples - MoveIt!**](https://github.com/roadnarrows-robotics/hekateros/wiki/ROS-Hekateros-Examples:-MoveIt)
 
 Enjoy!
