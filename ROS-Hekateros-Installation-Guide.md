@@ -34,7 +34,7 @@ Be sure to install additional utilities for the new _catkin_ build system...
 ##### Before moving on, please follow some of the [ROS Tutorials](http://www.ros.org/wiki/ROS/Tutorials), to learn more about the ROS:
 
 ### Step Three: Install RoadNarrows System Dependencies: 
-##### BROKEN - RoadNarrows Core libraries will be deployed soon.
+##### BROKEN (for now) - RoadNarrows Core libraries will be deployed soon.
 
 RoadNarrows maintains a debian package repository for their core software libraries. 
 
@@ -58,8 +58,8 @@ Install the required RoadNarrows packges (**broken, but coming soon!**)
     $ sudo apt-get install rnr-hekateros-dev rnr-peripherals-dev
 ```
 
-### Finally - You can install the Hekateros ROS packages!!!
-The recommended installation is to overlay the Hekateros ROS packages on your existing ROS system with a catkin workspace (see [Catkin Tutorials](http://www.ros.org/wiki/catkin/Tutorials/)):
+### Finally - You are ready to install the Hekateros ROS packages!!!
+We recommend overlaying the Hekateros ROS packages on your existing ROS installation using a catkin workspace(see [Catkin Tutorials](http://www.ros.org/wiki/catkin/Tutorials/)).
 
 * Create a directory for your catkin workspace
 
