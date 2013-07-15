@@ -1,4 +1,4 @@
-The Hekateros ROS packages are supported under Ubuntu Linux 12.04 (64 bit version). If you're new to Linux, git/github, or the BASH command line - visit these places first to help you get your bearings: 
+The Hekateros ROS packages are supported under Ubuntu Linux 12.04 (64 bit). Effective use of the Hekateros Software will require a working knowledge of Linux, and especially the BASH command line. If you're new to Linux, git/github, or the BASH command line - visit these pages first to get your bearings: 
 
 * [Setup Git](https://help.github.com/articles/set-up-git)
 * [linuxcommand.org](http://www.linuxcommand.org/)
@@ -75,7 +75,9 @@ Initialize the catkin workspace
 
 Clone the required ROS packages
 ``` bash
-    $ echo "instructions coming soon!"
+    $ git clone http://github.com/roadnarrows-robotics/hekateros
+    $ git clone http://github.com/roadnarrows-robotics/peripherals
+    $ git clone https://github.com/ros-industrial/industrial_core
 ```
 
 Build the hekateros ROS packages:
@@ -86,5 +88,10 @@ Build the hekateros ROS packages:
 
 Source devel/setup.bash to add this workspace to your ROS search paths:
 ``` bash
-    $ source devel/setup.bash
+    $ source ~/catkin_rnr/devel/setup.bash
+```
+
+**Recommended:** If you want the RoadNarrows setup.bash script to be sourced automatically whenever a new terrminal is opened, add the previous command to the end of your .bashrc.
+``` bash
+    $ echo "source ~/catkin_rnr/devel/setup.bash" >> ~/.bashrc
 ```
