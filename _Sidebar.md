@@ -1,1 +1,1 @@
-** Hekateros Wiki-Nav: **
+**Hekateros Wiki-Nav:**
