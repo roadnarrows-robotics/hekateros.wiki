@@ -38,6 +38,11 @@ Be sure to install additional utilities for the new _catkin_ build system...
 
 RoadNarrows maintains a debian package repository for their core software libraries. 
 
+Add the RoadNarrows GPG public key using "apt-key add"
+```bash
+    $ wget -O - http://roadnarrows.com/packages.roadnarrows.key | sudo apt-key add -
+```
+
 Add the RoadNarrows repository to your list of apt-get sources
 ``` bash
     $ sudo sh -c "echo 'deb [arch=amd64] http://roadnarrows.com/distro/apt precise main' > /etc/apt/sources.list.d/rnr.sources.list" 
