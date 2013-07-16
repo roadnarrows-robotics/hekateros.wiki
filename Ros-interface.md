@@ -15,7 +15,7 @@ In a second terminal, start the hekateros_control node
 rosrun hekateros_control hekateros_control
 ```
 
-The _rosrun_ command starts the hekateros_control node, which will attempt to establish a connection with the robot. A successful connection will produce output similar to:
+The _rosrun_ command starts the hekateros_control node, which will attempt to establish a connection with the robot and initialise any services, publishers or subscribers provided by the robot. A successful connection will look something like this:
 ```bash
 daniel@sharetheroad:Desktop $ rosrun hekateros_control hekateros_control 
 librnr: Diag1: log.c[106] Logging level set to 2
