@@ -3,10 +3,33 @@ The core Hekateros ROS interface is provided by a single ROS node - **hekateros_
 This node provides an extensive set of services, published state data, and subscribed topics that allow the user to interact easily with Hekateros via standard ROS mechanisms (such as `rosservice call [...]`, `rostopic pub [...]` and `rostopic echo [...]`). 
 
 ### Starting the hekateros_control node
-After following the instructions laid out in the [Installation Guide](https://github.com/roadnarrows-robotics/hekateros/wiki/ROS-Hekateros-Installation-Guide), starting the hekateros_control node is a simple matter - the simplest form is:
+After following the instructions laid out in the [Installation Guide](https://github.com/roadnarrows-robotics/hekateros/wiki/ROS-Hekateros-Installation-Guide), starting the hekateros_control node is a simple matter. 
 
+First start roscore:
+```bash
+roscore
+```
+
+In a second terminal, start the hekateros_control node
 ```bash
 rosrun hekateros_control hekateros_control
 ```
 
-**Note**: The basic syntax for _rosrun_ is `rosrun <package_name> <node_name>`
+The _rosrun_ command starts the hekateros_control node, which will attempt to establish a connection with the robot. A successful connection will produce output similar to:
+```bash
+daniel@sharetheroad:Desktop $ rosrun hekateros_control hekateros_control 
+librnr: Diag1: log.c[106] Logging level set to 2
+[ INFO] [1374017210.613025935]: Hekateros description loaded:
+	 RoadNarrows Hekateros 5DOF long beta robotic manipulator with RoadNarrows Graboid 1DOF simple end effector
+libhekateros: Diag1: hekRobot.cxx[267] Connected to Hekateros.
+[ INFO] [1374017212.409179467]:  -- Robot connected!
+[ INFO] [1374017212.417759128]:  -- Services registered!
+[ INFO] [1374017212.419816929]:  -- Published topics registered!
+[ INFO] [1374017212.420295864]:  -- Subscribed topics registered!
+[ INFO] [1374017212.426452612]:  -- Action servers registered!
+[ INFO] [1374017212.426479108]:  -- Ready to calibrate Hekateros
+[ WARN] [1374017212.426494989]:  -- Please put Hekateros in a safe position before calibrating.
+[ WARN] [1374017212.426508894]:  -- See user manual: "Calibrating Hekateros" for guidance.
+
+```
+
