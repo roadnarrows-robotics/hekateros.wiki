@@ -26,6 +26,12 @@ Be sure to install additional utilities for the new _catkin_ build system...
     $ sudo apt-get install ros-groovy-control-msgs
 ```
 
+... don't forget to run rosdep...
+```bash
+    $ sudo rosdep init
+    $rosdep update
+```
+
 ... and finally, source the ROS configuration files:
 ``` bash 
     $ source /opt/ros/groovy/setup.bash
