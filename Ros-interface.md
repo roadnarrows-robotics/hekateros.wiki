@@ -9,4 +9,4 @@ After following the instructions laid out in the [Installation Guide](https://gi
 rosrun hekateros_control hekateros_control
 ```
 
-The basic syntax for _rosrun_ is `rosrun <package_name> <node_name>`
+**Note**: the basic syntax for _rosrun_ is `rosrun <package_name> <node_name>`
