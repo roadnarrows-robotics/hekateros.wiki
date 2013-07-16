@@ -21,6 +21,11 @@ Be sure to install additional utilities for the new _catkin_ build system...
     $ sudo apt-get install ros-groovy-moveit-full ros-groovy-robot-model-visualization
 ```
 
+... _and_ the control-msgs package
+``` bash 
+    $ sudo apt-get install ros-groovy-control-msgs
+```
+
 ... and finally, source the ROS configuration files:
 ``` bash 
     $ source /opt/ros/groovy/setup.bash
