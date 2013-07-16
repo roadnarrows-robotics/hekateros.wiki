@@ -1,2 +1,1 @@
-The Hekateros ROS interface is provided by a single integrated ROS node (hekateros_control). This node provides a set of Subscriptions, Published Topics, and Services that allow users to interact with the Hekateros Manipulator via standard ROS mechanisms.
-
+The Hekateros ROS interface consists of a single ROS node, hekateros_control. This node provides an extensive set of services, published state data, and subscribed topics that all the user to interact easily with Hekateros via standard ROS mechanisms (such as `rosservice call [...]`, `rostopic pub [...]` and `rostopic echo [...]). 
