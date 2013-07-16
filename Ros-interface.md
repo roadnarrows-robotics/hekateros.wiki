@@ -1,8 +1,8 @@
 The core Hekateros ROS interface is provided by a single ROS node - **hekateros_control**. 
 
-This node provides an extensive set of services, published state data, and subscribed topics that allow the user to interact easily with Hekateros via standard ROS mechanisms (such as `rosservice call [...]`, `rostopic pub [...]` and `rostopic echo [...]`). The ROS messaging interface also allows users to write advanced applications in C++ and python.
+The hekateros_control node provides an extensive set of services, published state data, and subscribed topics that allow users to interact with Hekateros via standard ROS mechanisms (e.g. `rosservice call [...]`, `rostopic pub [...]` and `rostopic echo [...]`). The ROS messaging interface also allows users to write advanced applications in C++ and python.
 
-Users are also provided with a graphical control panel - **hekateros_panel**. This GUI allows users access to all basic functionality, and  
+Users are also provided with a graphical control panel for the hekateros manipulators - **hekateros_panel**. This GUI allows users access to all basic functionality, and  
 
 ### Starting the hekateros_control node
 After following the instructions laid out in the [Installation Guide](https://github.com/roadnarrows-robotics/hekateros/wiki/ROS-Hekateros-Installation-Guide), starting the hekateros_control node is a simple matter. 
