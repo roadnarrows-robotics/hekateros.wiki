@@ -4,6 +4,7 @@ This node provides an extensive set of services, published state data, and subsc
 
 ### Starting the hekateros_control node
 After following the instructions laid out in the [Installation Guide](https://github.com/roadnarrows-robotics/hekateros/wiki/ROS-Hekateros-Installation-Guide), starting the hekateros_control node is a simple matter:
+
 ```bash
 echo "hello"
 ```
