@@ -7,5 +7,6 @@ After following the instructions laid out in the [Installation Guide](https://gi
 
 ```bash
 rosrun hekateros_control hekateros_control
+echo "hello"
 ```
 
