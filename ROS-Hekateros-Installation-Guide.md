@@ -18,28 +18,28 @@ sudo apt-get install python-wstool
 
 ... and the ROS [_MoveIt!_](http://moveit.ros.org/wiki/MoveIt!) motion planning framework...
 ``` bash 
-    $ sudo apt-get install ros-groovy-moveit-full ros-groovy-robot-model-visualization
+sudo apt-get install ros-groovy-moveit-full ros-groovy-robot-model-visualization
 ```
 
 ... _and_ the control-msgs package
 ``` bash 
-    $ sudo apt-get install ros-groovy-control-msgs
+sudo apt-get install ros-groovy-control-msgs
 ```
 
 ... don't forget to run rosdep...
 ```bash
-    $ sudo rosdep init
-    $rosdep update
+sudo rosdep init
+rosdep update
 ```
 
 ... and finally, source the ROS configuration files:
 ``` bash 
-    $ source /opt/ros/groovy/setup.bash
+source /opt/ros/groovy/setup.bash
 ```
 
 **Recommended**: If you want the ROS setup.bash script to be sourced automatically whenever a new terrminal is opened, add the previous command to the end of your .bashrc.
 ``` bash
-    $ echo "source /opt/ros/groovy/setup.bash" >> ~/.bashrc
+echo "source /opt/ros/groovy/setup.bash" >> ~/.bashrc
 ```
 **Before moving on, please follow some of the [ROS Tutorials](http://www.ros.org/wiki/ROS/Tutorials).**
 
@@ -50,22 +50,22 @@ RoadNarrows maintains a debian package repository for their core software librar
 
 Add the RoadNarrows GPG public key using "apt-key add"
 ```bash
-    $ wget -O - http://roadnarrows.com/packages.roadnarrows.key | sudo apt-key add -
+wget -O - http://roadnarrows.com/packages.roadnarrows.key | sudo apt-key add -
 ```
 
 Add the RoadNarrows repository to your list of apt-get sources
 ``` bash
-    $ sudo sh -c "echo 'deb [arch=amd64] http://roadnarrows.com/distro/apt precise main' > /etc/apt/sources.list.d/rnr.sources.list" 
+sudo sh -c "echo 'deb [arch=amd64] http://roadnarrows.com/distro/apt precise main' > /etc/apt/sources.list.d/rnr.sources.list" 
 ```
 
 Update the apt cache
 ``` bash
-    $ sudo apt-get update
+sudo apt-get update
 ```
 
 Install the required RoadNarrows packges (**broken, but coming soon!**)
 ``` bash
-    $ sudo apt-get install rnr-hekateros-dev rnr-peripherals-dev
+sudo apt-get install rnr-hekateros-dev rnr-peripherals-dev
 ```
 
 Finally - You are ready to install the Hekateros ROS packages!!!
@@ -75,40 +75,40 @@ We recommend overlaying the Hekateros ROS packages on your existing ROS installa
 
 Create a directory for your catkin workspace (for example in your home directory)
 ``` bash
-    $ mkdir -p ~/catkin_rnr/src
+mkdir -p ~/catkin_rnr/src
 ```
 
 Initialize the catkin workspace
 ``` bash
-    $ cd ~/catkin_rnr/src
-    $ catkin_init_workspace
+cd ~/catkin_rnr/src
+catkin_init_workspace
 ```
 
 Clone the required ROS packages inside the catkin_rnr/src directory
 ``` bash
-    $ git clone http://github.com/roadnarrows-robotics/hekateros
-    $ git clone http://github.com/roadnarrows-robotics/peripherals
-    $ git clone https://github.com/ros-industrial/industrial_core
+git clone http://github.com/roadnarrows-robotics/hekateros
+git clone http://github.com/roadnarrows-robotics/peripherals
+git clone https://github.com/ros-industrial/industrial_core
 ```
 
 Build the Hekateros ROS packages:
 ``` bash
-    $ cd ~/catkin_rnr
-    $ catkin_make
+cd ~/catkin_rnr
+catkin_make
 ```
 
 Source devel/setup.bash to add this workspace to your ROS search paths:
 ``` bash
-    $ source ~/catkin_rnr/devel/setup.bash
+source ~/catkin_rnr/devel/setup.bash
 ```
 
 **Recommended:** If you want the RoadNarrows setup.bash script to be sourced automatically whenever a new terrminal is opened, add the previous command to the end of your .bashrc.
 ``` bash
-    $ echo "source ~/catkin_rnr/devel/setup.bash" >> ~/.bashrc
+echo "source ~/catkin_rnr/devel/setup.bash" >> ~/.bashrc
 ```
 
 ### Step Five: Perform an Installation Sanity Check
 At this point, the Hekateros ROS packages should be installed, and your system should be configured. To verify, please run the hekateros_control sanity_check_installation script.
 ```bash
-    $ rosrun hekateros_control sanity_check_installation
+rosrun hekateros_control sanity_check_installation
 ```
