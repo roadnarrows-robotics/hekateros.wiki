@@ -13,7 +13,7 @@ The Hekateros ROS packages are supported under Ubuntu Linux 12.04 (64 bit). Effe
 
 Be sure to install additional utilities for the new _catkin_ build system...
 ``` bash 
-    $ sudo apt-get install python-wstool
+sudo apt-get install python-wstool
 ```
 
 ... and the ROS [_MoveIt!_](http://moveit.ros.org/wiki/MoveIt!) motion planning framework...
