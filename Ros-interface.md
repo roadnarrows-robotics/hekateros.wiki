@@ -57,3 +57,55 @@ rosrun hekateros_control hekateros_panel
 This launches the hekateros_panel GUI. At this point, the calibration sequence can be initiated by the click of a button! Behind the scenes, this initiates the same request to the calibrate action server. Feedback from the calibration sequence is displayed in the GUI, and after the sequence has finished, the GUI may be used to initiate other actions.
 
 TODO DHP - add images of hekateros_panel
+
+### Next Steps
+Once the Hekateros arm has been calibrated, users may interact with any of the features provided by the hekateros_control node. The best way to learn about the available features is to use the `rosnode info [...]` command.
+```bash
+rosnode info /hekateros_control
+```
+
+If the hekateros_control node is running, this will list all of the services, subscriptions, and published data that are provided. At the time of this writing that is:
+
+```bash
+daniel@sharetheroad:Desktop $ rosnode info /hekateros_control 
+--------------------------------------------------------------------------------
+Node [/hekateros_control]
+Publications: 
+ * /hekateros_control/follow_joint_traj_as/feedback [control_msgs/FollowJointTrajectoryActionFeedback]
+ * /hekateros_control/calibrate_as/result [hekateros_control/CalibrateActionResult]
+ * /hekateros_control/robot_status_ex [hekateros_control/HekRobotStatusExtended]
+ * /hekateros_control/follow_joint_traj_as/status [actionlib_msgs/GoalStatusArray]
+ * /hekateros_control/calibrate_as/status [actionlib_msgs/GoalStatusArray]
+ * /rosout [rosgraph_msgs/Log]
+ * /hekateros_control/joint_states_ex [hekateros_control/HekJointStateExtended]
+ * /hekateros_control/calibrate_as/feedback [hekateros_control/CalibrateActionFeedback]
+ * /hekateros_control/robot_status [industrial_msgs/RobotStatus]
+ * /hekateros_control/follow_joint_traj_as/result [control_msgs/FollowJointTrajectoryActionResult]
+ * /hekateros_control/joint_states [sensor_msgs/JointState]
+
+Subscriptions: 
+ * /hekateros_control/calibrate_as/cancel [unknown type]
+ * /hekateros_control/follow_joint_traj_as/cancel [unknown type]
+ * /hekateros_control/follow_joint_traj_as/goal [unknown type]
+ * /hekateros_control/joint_command [unknown type]
+ * /hekateros_control/calibrate_as/goal [unknown type]
+
+Services: 
+ * /hekateros_control/release
+ * /hekateros_control/freeze
+ * /hekateros_control/estop
+ * /hekateros_control/goto_balanced
+ * /hekateros_control/open_gripper
+ * /hekateros_control/goto_parked
+ * /hekateros_control/close_gripper
+ * /hekateros_control/is_desc_loaded
+ * /hekateros_control/is_alarmed
+ * /hekateros_control/get_product_info
+ * /hekateros_control/goto_zero
+ * /hekateros_control/set_robot_mode
+ * /hekateros_control/calibrate
+ * /hekateros_control/clear_alarms
+ * /hekateros_control/get_loggers
+ * /hekateros_control/is_calibrated
+ * /hekateros_control/set_logger_level
+```
