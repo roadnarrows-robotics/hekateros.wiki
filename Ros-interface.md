@@ -36,4 +36,24 @@ libhekateros: Diag1: hekRobot.cxx[267] Connected to Hekateros.
 
 ```
 
-The last two log messages prompt you to ready the arm for calibration. Before the arm will accept any control commands, it must be calibrated.
+The last three log messages prompt you to ready the arm for calibration. Before the arm will accept any other control commands, it must successfully complete the calibration sequence. To calibrate the arm, first place it in a position that will be free of collisions (straight up is a good position). Next, you may initiate the calibration sequence in one of three ways - 
+
+**intiate calibration by making a service call**
+```bash
+rosservice call /hekateros_control/calibrate "{}"
+```
+This simple command initiates the calibration sequence, but it does not provide any feedback on the progress or state of the arm.
+
+**initiate calibration via an action server client request**
+```bash
+rosrun hekateros_control calibrate_arm
+```
+This command runs a python application (i.e. calibrate_arm) from the heakteros_control package. The application makes a calibrate request to the hekateros calibrate action server (this action server is provided by the hekateros_control node), which initiates a mechanism that publishes calibration feedback on the /hekateros_control/calibrate_as/feedback topic. This allows users to monitor the calibration state of the arm while the action is completed.
+
+**initiate calibration via the hekateros_panel GUI**
+```bash
+rosrun hekateros_control hekateros_panel
+```
+This launches the hekateros_panel GUI. At this point, the calibration sequence can be initiated by the click of a button! Behind the scenes, this initiates the same request to the calibrate action server. Feedback from the calibration sequence is displayed in the GUI, and after the sequence has finished, the GUI may be used to initiate other actions.
+
+TODO DHP - add images of hekateros_panel
