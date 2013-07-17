@@ -2,12 +2,12 @@ The core Hekateros ROS interface is provided by a single ROS node - **hekateros_
 
 The hekateros_control node provides an extensive set of services, subscribed topics, and published state data that allow users to interact with Hekateros Manipulators via standard ROS mechanisms (e.g. `rosservice call [...]`, `rostopic pub [...]` and `rostopic echo [...]`). The ROS messaging interface also allows users to write advanced applications in C++ and python.
 
-Users are also provided with a graphical control panel for controlling the arm - **hekateros_panel**. This GUI allows users access to all basic functionality, and  
+Users are also provided with a graphical control panel for controlling the arm - **hekateros_panel**. This GUI allows users access to all basic functionality, and state data.
 
 ### Starting the hekateros_control node
-After following the instructions laid out in the [Installation Guide](https://github.com/roadnarrows-robotics/hekateros/wiki/ROS-Hekateros-Installation-Guide), starting the hekateros_control node is a simple matter. 
+After following the instructions laid out in the [Installation Guide](https://github.com/roadnarrows-robotics/hekateros/wiki/ROS-Hekateros-Installation-Guide), starting the hekateros_control node is a piece of cake! 
 
-First start roscore:
+First start roscore in one terminal:
 ```bash
 roscore
 ```
@@ -17,7 +17,8 @@ In a second terminal, start the hekateros_control node
 rosrun hekateros_control hekateros_control
 ```
 
-The _rosrun_ command starts the hekateros_control node, which will attempt to establish a connection with the robot and initialise any services, publishers or subscribers provided by the robot. A successful connection will look something like this:
+This _rosrun_ command starts the hekateros_control node, which performs several actions to establish a connection with the robot and initialize services, publishers or subscribers provided by the robot. A successful connection will look something like this:
+
 ```bash
 daniel@sharetheroad:Desktop $ rosrun hekateros_control hekateros_control 
 librnr: Diag1: log.c[106] Logging level set to 2
@@ -35,3 +36,4 @@ libhekateros: Diag1: hekRobot.cxx[267] Connected to Hekateros.
 
 ```
 
+The last two log messages prompt you to ready the arm for calibration. Before the arm will accept any control commands, it must be calibrated.
