@@ -1,8 +1,6 @@
-This page provides a brief introduction to the Hekateros ROS interface - usage, features, etc.
-
-Enjoy!
-
 ![Hekateros](http://www.roadnarrows.com/r-and-d/Hekateros/img/hek_git.png)
+
+This page provides a brief introduction to the Hekateros ROS interface - usage, features, etc.
 
 ## Prerequisites:
 Visit the [ROS Hekateros - Installation Guide](https://github.com/roadnarrows-robotics/hekateros/wiki/ROS-Hekateros-Installation-Guide) for detailed system configuration instructions.
