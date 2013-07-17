@@ -42,10 +42,10 @@ If you have any requests for additional features or bug-fixes, feel free to use 
 
 
 ## What Next???
-How about trying out some of the more advanced examples?
-* [Hekateros ROS Examples](https://github.com/roadnarrows-robotics/hekateros/wiki/ROS-Hekateros-Examples)
-  * [MoveIt - Motion Planning](https://github.com/roadnarrows-robotics/hekateros/wiki/ROS-Hekateros-Examples:-MoveIt)
-  * More coming soon!
+Learn more about the hekateros_control node on the [Intro to the hekateros_control node](Introduction-to-the-hekateros_control-node) page.
+
+Try some of the examples: 
+* [MoveIt!](https://github.com/roadnarrows-robotics/hekateros/wiki/ROS-Hekateros-Examples:-MoveIt)
 
 ## Contribute!
 * When developing your own software for Hekateros, we recommend forking the official github repository. If/When you develop some great new application or functionality, we would greatly appreciate your contributions to the main project!
