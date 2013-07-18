@@ -5,19 +5,19 @@ The _hekateros_control_ node provides an extensive set of services, subscribed t
 Users are also provided with a graphical control panel for controlling the arm - **hekateros_panel**. This GUI allows users access to all basic functionality, and state data.
 
 ### Starting the hekateros_control node
-After following the instructions laid out in the [Installation Guide](https://github.com/roadnarrows-robotics/hekateros/wiki/ROS-Hekateros-Installation-Guide), starting the hekateros_control node is a piece of cake! 
+After following the instructions laid out in the [Installation Guide](https://github.com/roadnarrows-robotics/hekateros/wiki/ROS-Hekateros-Installation-Guide), starting the _hekateros_control_ node is a piece of cake! 
 
 First start roscore in one terminal:
 ```bash
 roscore
 ```
 
-In a second terminal, start the hekateros_control node
+In a second terminal, start the _hekateros_control_ node
 ```bash
 rosrun hekateros_control hekateros_control
 ```
 
-This _rosrun_ command starts the hekateros_control node, which performs several actions to establish a connection with the robot and initialize services, publishers or subscribers provided by the robot. A successful connection will look something like this:
+This _rosrun_ command starts the _hekateros_control_ node, which performs several actions to establish a connection with the robot and initialize services, publishers or subscribers provided by the robot. A successful connection will look something like this:
 
 ```bash
 daniel@sharetheroad:Desktop $ rosrun hekateros_control hekateros_control 
