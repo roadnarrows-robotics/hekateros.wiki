@@ -68,6 +68,11 @@ Install the required RoadNarrows packges (**broken, but coming soon!**)
 sudo apt-get install rnr-hekateros-dev rnr-peripherals-dev
 ```
 
+Also install the python-imaging libraries for GUI support.
+```bash
+sudo apt-get install python-imaging python-imaging-tk
+```
+
 Finally - You are ready to install the Hekateros ROS packages!!!
 
 ### Step Four: Installing the Hekateros ROS packages
