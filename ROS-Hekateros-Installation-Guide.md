@@ -44,8 +44,6 @@ echo "source /opt/ros/groovy/setup.bash" >> ~/.bashrc
 **Before moving on, please follow some of the [ROS Tutorials](http://www.ros.org/wiki/ROS/Tutorials).**
 
 ### Step Three: Install RoadNarrows System Dependencies
-##### BROKEN (for now) - RoadNarrows Core libraries will be deployed soon.
-
 RoadNarrows maintains a debian package repository for their core software libraries. 
 
 Add the RoadNarrows GPG public key using "apt-key add"
