@@ -1,4 +1,4 @@
-While the Hekateros software may be executed entirely on the embedded COM in the Hekateros platform, it is strongly recommended that users interface with the arm through a Host Computer. The host computer requires that ROS and Ubuntu are installed and configured for correct operation. These instructions provide detailed configuration and installation instructions for the Hekateros ROS interface.
+While the Hekateros software may be executed entirely on the embedded COM in the Hekateros platform, it is strongly recommended that users interface with the arm through a Host Computer. This page provides detailed configuration and installation instructions for the Hekateros ROS interface on a development host machine.
 
 The Hekateros ROS packages are supported under Ubuntu Linux 12.04 (64 bit). Effective use of the Hekateros software requires a working knowledge of Linux and the BASH command line. If you're new to Linux, git/github, or the BASH command line - visit these pages first to get your bearings: 
 
