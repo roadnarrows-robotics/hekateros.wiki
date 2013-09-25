@@ -2,7 +2,9 @@ The core Hekateros ROS interface is provided by a single ROS node - **hekateros_
 
 The _hekateros_control_ node provides an extensive set of services, subscribed topics, and published state data that allow users to interact with Hekateros Manipulators via standard ROS mechanisms (e.g. `rosservice call [...]`, `rostopic pub [...]` and `rostopic echo [...]`). The hekateros ROS messaging, service and actionlib client libraries also allow users to write advanced applications in C++ and python.
 
-Users are also provided with a graphical control panel for controlling the arm - **hekateros_panel**. This GUI allows users access to all basic functionality, and state data.
+Users are also provided with two default client applications: 
+ * **hek_panel**  - a graphical control panel for controlling the arm 
+ * **hek_teleop** - a user interface using the xbox360 gamepad controller 
 
 ### Starting the hekateros_control node
 After following the instructions laid out in the [Installation Guide](https://github.com/roadnarrows-robotics/hekateros/wiki/ROS-Hekateros-Installation-Guide), starting the _hekateros_control_ node is a piece of cake! 
