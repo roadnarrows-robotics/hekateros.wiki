@@ -63,7 +63,7 @@ Update the apt cache
 sudo apt-get update
 ```
 
-Install the required RoadNarrows packges (**broken, but coming soon!**)
+Install the required RoadNarrows packages
 ``` bash
 sudo apt-get install rnr-hekateros-dev rnr-peripherals-dev
 ```
