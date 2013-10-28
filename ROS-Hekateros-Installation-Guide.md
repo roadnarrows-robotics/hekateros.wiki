@@ -115,5 +115,5 @@ echo "source ~/catkin_rnr/devel/setup.bash" >> ~/.bashrc
 ### Step Five: Perform an Installation Sanity Check
 At this point, the Hekateros ROS packages should be installed, and your system should be configured. To verify, please run the hekateros_control sanity_check_installation script.
 ```bash
-rosrun hekateros_control sanity_check_installation
+rosrun hekateros_control hek_panel
 ```
