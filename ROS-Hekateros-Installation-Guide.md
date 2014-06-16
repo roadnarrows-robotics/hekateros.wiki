@@ -73,6 +73,11 @@ Also install the python-imaging libraries for GUI support.
 sudo apt-get install python-imaging python-imaging-tk
 ```
 
+Download and install the rnr-config.cmake file
+```bash
+sudo wget -P /usr/local/lib/cmake/rnr http://roadnarrows.com/distro/rnr-config.cmake
+```
+
 Finally - You are ready to install the Hekateros ROS packages!!!
 
 ### Step Four: Installing the Hekateros ROS packages
