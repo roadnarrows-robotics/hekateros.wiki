@@ -98,7 +98,7 @@ Clone the required ROS packages inside the catkin_rnr/src directory
 ``` bash
 git clone http://github.com/roadnarrows-robotics/hekateros
 git clone http://github.com/roadnarrows-robotics/peripherals
-git clone https://github.com/ros-industrial/industrial_core
+git clone https://github.com/ros-industrial/industrial_core --branch groovy-devel
 ```
 
 Build the Hekateros ROS packages:
@@ -117,8 +117,39 @@ source ~/catkin_rnr/devel/setup.bash
 echo "source ~/catkin_rnr/devel/setup.bash" >> ~/.bashrc
 ```
 
+Or copy-paste the following shell snippet to the bottom of your .bashrc:
+``` bash
+# ROS environment
+ros_base=/opt/ros/groovy
+ros_ws=~/catkin_rnr
+if [[ -f ${ros_ws}/devel/setup.bash ]]
+then
+  source ${ros_ws}/devel/setup.bash
+elif [[ -f ${ros_base}/setup.bash ]]
+then
+  source ${ros_base}/setup.bash
+fi
+unset ros_base ros_ws
+```
+
 ### Step Five: Perform an Installation Sanity Check
 At this point, the Hekateros ROS packages should be installed, and your system should be configured. To verify, please run the hekateros_control sanity_check_installation script.
+
+Start the ROS master in a separate window:
+``` bash
+roscore
+```
+
+Now run the following script. A graphical interface should pop-up. It will not connect to the Hekateros, so no state information is displayed.
+```bash
+rosrun hekateros_control hek_panel
+```
+
+For any ROS node to run, the ROS master must be running. Each Hekateros is its own ROS master. The environmental variable ROS_MASTER_URI points to where the ROS master is executing. Note the Hekateros is assumed to be connected to the LAN/WAN and has host name hekateros.
+``` bash
+export ROS_MASTER_URI="http://hekateros:11311"
+```
+Now rerun the hek_panel and it should automatically connect to the Hekateros provide state data and control.
 ```bash
 rosrun hekateros_control hek_panel
 ```
