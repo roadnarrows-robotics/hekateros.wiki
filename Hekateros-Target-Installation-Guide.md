@@ -34,7 +34,10 @@ Install the required RoadNarrows packages
 ``` bash
 sudo apt-get install rnr-hekateros-dev rnr-peripherals-dev
 ```
+
+Download and install the dynamic linker configuration file and update the system cache. This will replace the existing files.
 ```bash
+sudo rm /etc/ld.so.conf.d/00local.conf
 sudo rm /etc/ld.so.conf.d/rnr.conf  # may or may not exist
 sudo wget -P /etc/ld.so.conf.d http://roadnarrows.com/distro/extras/rnr.conf
 sudo ldconfig
