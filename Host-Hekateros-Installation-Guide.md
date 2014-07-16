@@ -1,3 +1,5 @@
+<b>Per each Hekateros host platform, the following installation instructions must be performed once.</b>
+
 While the Hekateros software may be executed entirely on the embedded computer module (COM) in the Hekateros platform, it is  recommended that users interface with the arm through a Host Computer. This page provides detailed configuration and installation instructions for the Hekateros ROS interface on a development host machine.
 
 The Hekateros ROS packages are supported under Ubuntu Linux 12.04 (64 bit). Effective use of the Hekateros software requires a working knowledge of Linux and the BASH command line. If you're new to Linux, git/github, or the BASH command line - visit these pages first to get your bearings: 
@@ -45,7 +47,7 @@ echo "source /opt/ros/groovy/setup.bash" >> ~/.bashrc
 ```
 **Before moving on, please follow some of the [ROS Tutorials](http://www.ros.org/wiki/ROS/Tutorials).**
 
-### Step Three: Install RoadNarrows System Dependencies
+### Step Three: Install RoadNarrows System SDK Dependencies
 RoadNarrows maintains a debian package repository for their core software libraries. 
 
 Add the RoadNarrows GPG public key using "apt-key add"
