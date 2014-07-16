@@ -70,7 +70,6 @@ catkin_make
 sudo hek_service start
 ```
 After about a minute the red Alarm LED should turn off and the blue Status LED should be solid on.
-Source devel/setup.bash to add this workspace to your ROS search paths:
 
 If this does not work, try to to power cycle the system:
 ``` bash
