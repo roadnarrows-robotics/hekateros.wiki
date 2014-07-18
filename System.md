@@ -2,14 +2,14 @@
 The Hekateros comes configured with two user accounts
 ### robot
 * user name:  robot
-* password:   tobor
 * group name: hekateros
+* password:   tobor
 
 The user account <b>robot</b> is the preferred and safest way to login into the Hekateros. This account has <em>sudo</em> privileges.
 ### root
 * user name: root
-* password: toor
 * group name: root
+* password: toor
 
 ## Utilites
 ### service
@@ -17,7 +17,7 @@ Where: target
 
 The _service_ utility manages init.d scripts. There are five init.d scripts specific to providing full Hekateros services. These services are automatically started during boot-up.
 
-The Hekateros specific services:
+The Hekateros specific service scripts:
 * hek_bsproxy - provides resource proxy services.
 * hek_roscore - provides ROS master services
 * hek_control - provides ROS hekateros_control services
@@ -26,28 +26,29 @@ The Hekateros specific services:
 
 To check the status of a Hekateros service:
 ```bash
-service <hek_script> status
+$ service <hek_script> status
 ```
 
 To stop a Hekateros service:
 ```bash
-service <hek_script> stop
+$ service <hek_script> stop
 ```
 
 To start a Hekateros service:
 ```bash
-service <hek_script> start
+$ service <hek_script> start
 ```
 
 To restart a Hekateros service (stop if necessary, then start):
 ```bash
-service <hek_script> restart
+$ service <hek_script> restart
 ```
-**Note:**
+#### Note:
 All ROS services depend on _hek_roscore_. The _hek_teleop_ depends on _hek_xbox_ and _hek_control_. So bring up or down any of these services in a logical order to prevent system errors.
 
 ### hek_service
 Where: target
+
 The _hek_service_ bash script is a convenience utility to check, stop, start, or restart all of the Hekateros specific init.d scripts.
 
 Usage:
@@ -56,16 +57,85 @@ hek_serivce {status|stop|start|restart}
 ```
 ### xbox360diag
 Where: target, host
-The _xbox360diag_ utility is a low-level diagnostic tool that interfaces with a connected Xbox360 controller. It is not a ROS node.
+
+The _xbox360diag_ utility is a low-level diagnostic tool to diagnose problems with a connected Xbox360 controller. It is not a ROS node.
 
 To use:
-* Plug-in the Xbox360 controller.
-* If necessary, on the machine where the controller is plugged-in
+**1.** Plug-in the Xbox360 controller.
+
+**2.** If necessary, on the machine where the game controller is plugged-in
 ```bash
-service hek_teleop stop
-service hek_xbox stop
+$ service hek_teleop stop
+$ service hek_xbox stop
 ```
-* Run the diagnostic
+**3.** Run the diagnostic
 ```bash
-xbox360diag
+$ xbox360diag
 ```
+Screen shot:
+```bash
+  left trigger -> left rumble;  right trigger -> right rumble;  B button -> next LED pattern;  right bumper -> refresh;  X button -> exit
+                            Xbox360 Wired Controller (Product Id 0x028e)
+ DPad     Bump  Bk Cx St  A B X Y    Trigger   LeftJoyStick     RightJoytStick    LED  Rumble   Link Status Batt  ERTO  ER  ES  ETOT
+0 0 0 0   0 0   0  0  0   0 0 0 0     0   0   0      0      0   0      0      0    14   0   0   true   0x00    0     0   0   0     0
+
+```
+### dynashell
+Where: target,host
+
+The _dynashell_ utility provides a feature-rich set of commands to directly control and monitor a chain of Dynamixel servos.
+Although _dynashell_ can be used while the Hekateros ROS services are running, best results occur when these services are stop.
+#### Warning
+Using _dynashell_ bypasses all safety checks and limits that the _hekateros_control_ ROS node performs. **Damage** to the Hekateros may occur if care is not taken.
+#### Examples
+
+Example shell session on a host:
+```bash
+$ dynashell --uri=botsense://hekateros:/dev/ttyUSB0 --baudrate=1000000
+  Dynamixel Simple Shell
+(enter 'help' for list of commands; partial command matching supported)
+
+dynashell> scan
+Added 7 servos to chain.
+dynashell> list
+Servo   1:   MX-64, model 0x0136, fwver 0x21, continuous mode
+Servo   2:  MX-106, model 0x0140, fwver 0x21, continuous mode
+Servo   3:  MX-106, model 0x0140, fwver 0x21, continuous mode
+Servo   4:  MX-106, model 0x0140, fwver 0x21, continuous mode
+Servo   5:   MX-28, model 0x001d, fwver 0x21, continuous mode
+Servo   6:   MX-28, model 0x001d, fwver 0x21, continuous mode
+Servo  10:   MX-28, model 0x001d, fwver 0x21, continuous mode
+dynashell> read health chain
+Servo   1: load    80, voltage 120, temperature  51, alarms(0x00) OK
+Servo   2: load    -8, voltage 119, temperature  49, alarms(0x00) OK
+Servo   3: load     0, voltage 124, temperature  42, alarms(0x00) OK
+Servo   4: load   -32, voltage 120, temperature  38, alarms(0x00) OK
+Servo   5: load   168, voltage 121, temperature  51, alarms(0x00) OK
+Servo   6: load   -32, voltage 122, temperature  44, alarms(0x00) OK
+Servo  10: load   -40, voltage 121, temperature  43, alarms(0x00) OK
+
+...
+
+dynashell> quit
+$ 
+```
+
+Example shell session on target:
+```bash
+$ dynashell --uri=/dev/ttyUSB0 --baudrate=1000000
+  Dynamixel Simple Shell
+(enter 'help' for list of commands; partial command matching supported)
+
+dynashell>
+
+...
+
+dynashell> quit
+$ 
+```
+#### Notes:
+* The Dynamix bus device is connected to the serial USB device /dev/ttyUSBn, where _n_ is typically 0 (zero). This is not always guaranteed though. To determine the connected device, on Hekateros:
+```bash
+$ ls -l /dev/dynabus
+```
+This symbolic link points to the connected device.
