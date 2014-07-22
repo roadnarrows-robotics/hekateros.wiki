@@ -11,7 +11,7 @@ Well any way you look at it... you're in luck! This wiki will help you learn eve
 * [**Quick Start Guide**](https://github.com/roadnarrows-robotics/hekateros/wiki/ROS-Hekateros-Quick-Start-Guide)
 * [**Teleoperation**](https://github.com/roadnarrows-robotics/hekateros/wiki/Teleoperation)
 * [**Intro to the hekateros_control ROS node**](https://github.com/roadnarrows-robotics/hekateros/wiki/Introduction-to-the-hekateros_control-node)
-* [**Hekateros Standard**](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Standard-Configuration_and_Software)
+* [**Hekateros Standard**](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Standard-Configuration-and-Software)
 
 Enjoy!
 
