@@ -1,5 +1,10 @@
+## Introduction
+The Hekateros processing system is built around the gumstix&reg; Overo&reg; FireSTORM Comuter-On-Module (COM). The processor is a Texas Instruments DaVinci DM3730 OMAP running at 800Mhz. The processor architecture is a single core, 32-bit ARM Cortex-A8. Pre-installed is the Linaro (embedded Unbuntu) operating system.
+
+An Arduino Pro Mini with an ATmega168 16MHz processor provides interfaces to slow, low-level hardware and performs system health monitoring.
+
 ## User Accounts
-The Hekateros comes configured with two user accounts
+The Hekateros comes configured with two user accounts:
 ### robot
 * user name:  robot
 * group name: hekateros
@@ -11,7 +16,50 @@ The user account <b>robot</b> is the preferred and safest way to login into the 
 * group name: root
 * password: toor
 
-## Utilites
+## Linaro Packages
+Many Linaro packages come per-installed on the Hekateros. Notable packages are listed below. To get a full list:
+```bash
+$ dpkg-query --show
+```
+Use the _apt_ Advance Package Tool management system to manage the Linaro _apt-get_ installed packages.
+
+#### Note
+Documentation about ROS packages are described in x.
+
+### Programming
+* The GNU C/C++ 4.6.3 tool chain.
+* Python 2.7.3
+* VIM 7.3 editor
+* Bash/sh shell
+
+### SDKs
+* Boost C++ libraries
+* Eigen3 library
+* GDK libraries
+* GLib libraries
+* GStreamer libraries
+* GTK libraries
+* OpenCV libraries
+* QT4 libraries
+* USB library
+
+## RoadNarrows System Packages
+The RoadNarrows packages come pre-installed on the Hekateros. They are Debian packages that are managed though the _apt_ tools.
+
+### SDKs
+The RoadNarrows 
+* rnr-appkit-dev
+* rnr-botsense-dev
+* rnr-dynamixel-dev
+* rnr-hekateros-dev
+* rnr-i2c-dev
+* rnr-librnr-dev
+* rnr-libserial-dev
+* rnr-netmsgs-dev
+* rnr-peripherals-dev
+
+
+## Hekateros Specific Utilities
 ### service
 Where: target
 
