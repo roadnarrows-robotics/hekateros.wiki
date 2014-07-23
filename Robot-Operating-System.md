@@ -10,5 +10,5 @@ The Hekateros comes pre-installed with ROS Groovy packages along with Hekateros 
 
 ### Hekateros Nodes
 * [**Intro to the hekateros_control ROS node**](https://github.com/roadnarrows-robotics/hekateros/wiki/Introduction-to-the-hekateros_control-node)
-* [**Control Panel**](https://github.com/roadnarrows-robotics/hekateros/wiki/Panel)
-* [**Teleoperation**](https://github.com/roadnarrows-robotics/hekateros/wiki/Teleoperation)
+* [**hek_panel**](https://github.com/roadnarrows-robotics/hekateros/wiki/Panel)
+* [**hek_teleop**](https://github.com/roadnarrows-robotics/hekateros/wiki/Teleoperation)
