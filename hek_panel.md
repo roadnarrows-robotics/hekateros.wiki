@@ -8,6 +8,57 @@ $ export ROS_MASTER_URI=http://hekateros:11311
 $ rosrun hekateros_control hek_panel
 ```
 
+## Description
+### Robot Status
+The Hekateros Robot Status is an extension of the ROS Industrial Robot Status.
+<table>
+<tr><td>Mode:</td><td>Auto or Manual</td></tr>
+<tr><td>State:</td><td>Uncalibrated, Calibrating, or Calibrated</td></tr>
+<tr><td>Motors</td><td>The motors are [not] being driven.</td></tr>
+<tr><td>Moving</td><td>The Hekateros is [not] moving.</td></tr>
+<tr><td>Alarms</td><td>The Hekateros is [not] alarmed. The LED icon matches the state of the Hekateros red Alarm LED.</td></tr>
+<tr><td>EStop</td><td>The Hekateros has [not] been emergency stopped.</td></tr>
+</table>
+
+### Joint State
+The Hekateros Joint State is an extension of the ROS Industrial Joint State.
+<table>
+<tr><td>Joint</td><td>The joint name.</td></tr>
+<tr><td>Servo Id</td><td>The Dynamixel servo id.</td></tr>
+<tr><td>State</td><td>uncalibrated, calibrating, or calibrated</td></tr>
+<tr><td>Position</td><td>Joint position in degrees.</td></tr>
+<tr><td>Odometer</td><td>Servo odometer ticks.</td></tr>
+<tr><td>Encoder</td><td>Servo encoder ticks.</td></tr>
+<tr><td>Velocity</td><td>Joint velocity in percent of maximum.</td></tr>
+<tr><td>Speed</td><td>Raw servo speed [-1023, 1023]</td></tr>
+<tr><td>Effort</td><td>Raw effort [-1023, 1023]. Effort roughly approximates motor torque.</td></tr>
+<tr><td>Temp</td><td>Servo temperature in Celsius.</td></tr>
+<tr><td>Voltage</td><td>Servo input voltage.</td></tr>
+<tr><td>Alarms</td><td>Servo alarms: ok (no alarms), V (voltage out-of-range), T (temperature out-of-range), pos (position out-of-range), load (torque out-of-range).</td></tr>
+</table>
+
+### Left Buttons
+<table>
+<tr><td>Calibrate/Cancel</td><td>Initiate Hekateros calibration or cancel calibration.</td></tr>
+<tr><td>Park</td><td>Canned trajectory to move to the Hekateros parked position. The robot can be safely released from this position.</td></tr>
+<tr><td>Balance</td><td>Canned trajectory to move to the balanced position.</td></tr>
+<tr><td>Zero Point</td><td>Canned trajectory to move to the zero point. From here, recalibration can be safely performed.</td></tr>
+<tr><td>Open Gripper</td><td>Canned trajectory to open the gripper.</td></tr>
+<tr><td>Close Gripper</td><td>Canned trajectoy to close the gripper.</td></tr>
+<tr><td>Specify Move</td><td>Open the Specify Move Dialog to specify a move.</td></tr>
+</table>
+
+### Right Buttons
+<table>
+<tr><td>x</td><td>y</td></tr>
+<tr><td>x</td><td>y</td></tr>
+<tr><td>x</td><td>y</td></tr>
+<tr><td>x</td><td>y</td></tr>
+<tr><td>x</td><td>y</td></tr>
+<tr><td>x</td><td>y</td></tr>
+<tr><td>x</td><td>y</td></tr>
+</table>
+
 ## Screen Shots
 ### Hekateros Calibrating
 A hek_panel screen shot of Hekateros as it is being calibrated.
