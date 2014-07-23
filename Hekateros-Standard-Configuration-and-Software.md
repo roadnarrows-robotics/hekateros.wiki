@@ -27,7 +27,10 @@ Use the _apt_ Advance Package Tool management system to manage the Linaro _apt-g
 Documentation about ROS packages are described in [**Hekateros ROS**](https://github.com/roadnarrows-robotics/hekateros/wiki/Robot-Operating-System).
 
 ### Programming
-* The GNU C/C++ 4.6.3 tool chain.
+* The GNU C/C++ 4.6.3 tool chain
+* GNU make 3.81
+* cmake 2.8.7
+* catkin_make
 * Python 2.7.3
 * VIM 7.3 editor
 * Bash/sh shell
@@ -42,6 +45,7 @@ Documentation about ROS packages are described in [**Hekateros ROS**](https://gi
 * OpenCV libraries
 * QT4 libraries
 * USB library
+* ROS libraries
 
 ## RoadNarrows System Packages
 The RoadNarrows packages come pre-installed on the Hekateros. They are Debian packages that are managed though the _apt_ tools.
