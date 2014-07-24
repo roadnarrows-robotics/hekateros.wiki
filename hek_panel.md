@@ -8,7 +8,7 @@
 * **License:** MIT
 
 ## Introduction
-The hek_panel ROS node presents a graphical user interface to the user of the connected Hekateros. The user can:
+The **_hek_panel_** ROS node presents a graphical user interface to the user of the connected Hekateros. The user can:
 * monitor the Hekateros status, state and health
 * initiate Hekateros calibration
 * quickly emergency stop the Hekateros
@@ -16,10 +16,11 @@ The hek_panel ROS node presents a graphical user interface to the user of the co
 * safely freeze, park, and release the Hekateros
 * clear alarms
 
-The hek_panel node should only be started on a connected host.
+#### Note
+The **_hek_panel_** node should only be started on a client host.
 
 ## Usage
-Assuming the Hekateros has the default network hostname of _hekateros_,
+Assuming the Hekateros has the default network hostname of _hekateros_, to manually start:
 ```base
 $ export ROS_MASTER_URI=http://hekateros:11311
 $ rosrun hekateros_control hek_panel
@@ -78,12 +79,12 @@ The Hekateros Joint State is an extension of the ROS Industrial Joint State.
 
 ## Screen Shots
 ### Hekateros Calibrating
-A hek_panel screen shot of Hekateros as it is being calibrated.
+A **_hek_panel_** screen shot of Hekateros as it is being calibrated.
 
 ![Calibrating](http://roadnarrows.com/distro/_res/images/hekateros/hek_panel_calibrating.png)
 
 ### Hekateros Calibrated
-A hek_panel screen shot after the Hekateros has been calibrated. The arm is ready for action.
+A **_hek_panel_** screen shot after the Hekateros has been calibrated. The arm is ready for action.
 
 ![Calibrated](http://roadnarrows.com/distro/_res/images/hekateros/hek_panel_calibrated.png)
 
