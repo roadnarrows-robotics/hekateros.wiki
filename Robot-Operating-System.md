@@ -1,5 +1,5 @@
 ## Introduction
-Hekateros is a ROS operated robot. It conforms to ROS Industrial as much as possible and supports the MoveIt! ROS packages. ROS is a feature-rich, actively developed project with many contributors. It is expected that the researchers, developers, and users of packages for the Hekateros become very familiar with ROS.
+Hekateros is a ROS operated robot. It conforms to ROS Industrial as much as possible and supports the MoveIt! and image_pipeline ROS package stacks. ROS is a feature-rich, actively developed project with many contributors. It is expected that the researchers, developers, and users of packages for the Hekateros become very familiar with ROS.
 
 See [**ros.org**](http://www.ros.org/) for complete ROS documentation and list of available resources.
 
@@ -30,5 +30,5 @@ The Hekateros is optimized for educators to teach robotic fundamentals and for r
 ### Node Graph: hekateros_control
 ![Node Graph of hekateros_control](http://roadnarrows.com/distro/_res/images/hekateros/rqt_graph_hek_control.png)
 
-### Node Graph of hekateros_control, hek_panel, xbox_360, hek_teleop
+### Node Graph: hekateros_control, hek_panel, xbox_360, hek_teleop
 ![Node Graph: hekateros_control, hek_panel, xbox_360, hek_teleop](http://roadnarrows.com/distro/_res/images/hekateros/rqt_graph_hek_control_panel_teleop.png)
