@@ -8,12 +8,12 @@
 * **License:** MIT
 
 ## Introduction
-The _hek_teleop_ ROS node provides teleoperation of the Hekateros. The node sits between the Human Interface Device (HID) node and the _hekateros_control_ node. It interprets HID actions into Hekateros movements and operations. 
+The **_hek_teleop_** ROS node provides teleoperation of the Hekateros. The node sits between the Human Interface Device (HID) node and the **_hekateros_control_** node. It interprets HID actions into Hekateros movements and operations. 
 
 See [**Teleoperation**](https://github.com/roadnarrows-robotics/) for teleoperation specifics.
 
 #### Note
-On target, the _hek_teleop_ node is automatically started by _init_ with the `/etc/init.d/hek_teleop` script.
+On target, the **_hek_teleop_** node is automatically started by _init_ with the `/etc/init.d/hek_teleop` script.
 
 ## Usage
 Assuming the Hekateros has the default network hostname of _hekateros_, to manually start the node on a host:
@@ -23,8 +23,8 @@ $ rosrun hekateros_control hek_teleop
 ```
 
 ## Description
-The _hek_teleop_ node subscribes to _hekateros_control_ status and state published data to keep a coherent state of the robot. It also subscribes to the status and state of the HID node. Between these two sets of data, the appropriate user requests are translated into Hekateros actions and user feedback.
+The **_hek_teleop_** node subscribes to **_hekateros_control_** status and state published data to keep a coherent state of the robot. It also subscribes to the status and state of the HID node. Between these two sets of data, the appropriate user requests are translated into Hekateros actions and user feedback.
 
-Depending on HID capabilities, _hek_teleop_ supports:
+Depending on HID capabilities, **_hek_teleop_** supports:
 * haptic feedback related to motor torque
 * various HID LED patterns
