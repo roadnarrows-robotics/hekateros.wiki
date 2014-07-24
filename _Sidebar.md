@@ -7,7 +7,7 @@
  * [**Intro to the hekateros_control node**](https://github.com/roadnarrows-robotics/hekateros/wiki/Introduction-to-the-hekateros_control-node)
  * [**hek_panel**](https://github.com/roadnarrows-robotics/hekateros/wiki/hek_panel)
  * [**Teleoperation**](https://github.com/roadnarrows-robotics/hekateros/wiki/Teleoperation)
-* [**Hekateros Standard**](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Standard-Configuration-and-Software)
+* [**Hekateros Standard Image**](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Standard-Configuration-and-Software)
 * [**Examples**](https://github.com/roadnarrows-robotics/hekateros/wiki/ROS-Hekateros-Examples)
    * [**Using MoveIt!**](https://github.com/roadnarrows-robotics/hekateros/wiki/ROS-Hekateros-Examples:-MoveIt)
 
