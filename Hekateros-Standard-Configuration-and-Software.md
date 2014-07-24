@@ -65,7 +65,7 @@ The RoadNarrows
 
 ## Hekateros Specific Utilities
 ### service
-Where: target
+**Platforms:** target
 
 The _service_ utility manages init.d scripts. There are five init.d scripts specific to providing full Hekateros services. These services are automatically started during boot-up.
 
@@ -99,7 +99,7 @@ $ service <hek_script> restart
 All ROS services depend on _hek_roscore_. The _hek_teleop_ depends on _hek_xbox_ and _hek_control_. So bring up or down any of these services in a logical order to prevent system errors.
 
 ### hek_service
-Where: target
+**Platforms:** target
 
 The _hek_service_ bash script is a convenience utility to check, stop, start, or restart all of the Hekateros specific init.d scripts.
 
@@ -108,7 +108,7 @@ Usage:
 hek_serivce {status|stop|start|restart}
 ```
 ### xbox360diag
-Where: target, host
+**Platforms:** target, host
 
 The _xbox360diag_ utility is a low-level diagnostic tool to diagnose problems with a connected Xbox360 controller. It is not a ROS node.
 
@@ -133,7 +133,7 @@ Screen shot:
 
 ```
 ### dynashell
-Where: target,host
+**Platforms:** target,host
 
 The _dynashell_ utility provides a feature-rich set of commands to directly control and monitor a chain of Dynamixel servos.
 Although _dynashell_ can be used while the Hekateros ROS services are running, best results occur when these services are stop.
