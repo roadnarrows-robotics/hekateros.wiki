@@ -8,7 +8,7 @@
 * **Author:** Robin Knight
 * **License:** MIT
 
-## Introduction
+## Overview
 The **_hek_teleop_** ROS node provides teleoperation of the Hekateros. The node sits between the Human Interface Device (HID) node and the **_hekateros_control_** node. It interprets HID actions into Hekateros movements and operations. 
 
 See [**Teleoperation**](https://github.com/roadnarrows-robotics/) for teleoperation specifics.
