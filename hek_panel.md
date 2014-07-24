@@ -1,5 +1,22 @@
+## Node Summary
+* **Package:** hekateros_control
+* **Node:** hek_panel
+* **Platforms:** Host
+* **Maintainer status:** maintained
+* **Maintainer:** RoadNarrows
+* **Author:** Robin Knight
+* **License:** MIT
+
 ## Introduction
-The hek_panel ROS node presents a graphical user interface to the user to display, monitor, and perform simple tasks. The hek_panel node should only be started on a connected host computer.
+The hek_panel ROS node presents a graphical user interface to the user of the connected Hekateros. The user can:
+* monitor the Hekateros status, state and health
+* initiate Hekateros calibration
+* quickly emergency stop the Hekateros
+* perform canned movement trajectories
+* safely freeze, park, and release the Hekateros
+* clear alarms
+
+The hek_panel node should only be started on a connected host.
 
 ## Usage
 Assuming the Hekateros has the default network hostname of _hekateros_,
@@ -39,7 +56,7 @@ The Hekateros Joint State is an extension of the ROS Industrial Joint State.
 
 ### Left Buttons
 <table>
-<tr><td>Calibrate/Cancel</td><td>Initiate Hekateros calibration or cancel calibration.</td></tr>
+<tr><td>Calibrate/Cancel</td><td>Initiate Hekateros calibration/Cancel calibration.</td></tr>
 <tr><td>Park</td><td>Canned trajectory to move to the Hekateros parked position. The robot can be safely released from this position.</td></tr>
 <tr><td>Balance</td><td>Canned trajectory to move to the balanced position.</td></tr>
 <tr><td>Zero Point</td><td>Canned trajectory to move to the zero point. From here, recalibration can be safely performed.</td></tr>
@@ -50,13 +67,13 @@ The Hekateros Joint State is an extension of the ROS Industrial Joint State.
 
 ### Right Buttons
 <table>
-<tr><td>x</td><td>y</td></tr>
-<tr><td>x</td><td>y</td></tr>
-<tr><td>x</td><td>y</td></tr>
-<tr><td>x</td><td>y</td></tr>
-<tr><td>x</td><td>y</td></tr>
-<tr><td>x</td><td>y</td></tr>
-<tr><td>x</td><td>y</td></tr>
+<tr><td>EStop/Reset</td><td>Emergency stop the Hekaters/Reset EStop. <b>Warning:</b> The Hekateros may fall when EStop is pushed.</td></tr>
+<tr><td>Freeze</td><td>Freeze the arm at the current position. All motors remain driven.</td></tr>
+<tr><td>Release</td><td>Release the arm. All motors cease to be driven. <b>Warning:</b> The Hekateros may fall when Released is pushed.</td></tr>
+<tr><td>Clear Alarms</td><td>Clear any servo alarms. Note: Alarms may reassert if the alarm condition persists.</td></tr>
+<tr><td>Settings</td><td>Dialog to set user preferences.</td></tr>
+<tr><td>About</td><td>Dialog to display Hekateros information.</td></tr>
+<tr><td>Quit</td><td>Quit this hek_panel application.</td></tr>
 </table>
 
 ## Screen Shots
