@@ -20,7 +20,7 @@ On target, the **_hek_teleop_** node is automatically started by _init_ with the
 Assuming the Hekateros has the default network hostname of _hekateros_, to manually start the node on a host:
 ```base
 $ export ROS_MASTER_URI=http://hekateros:11311
-$ rosrun hekateros_control hek_teleop [--log=level] [--logfile=file]
+$ rosrun hekateros_control hek_teleop [--log=<level>] [--logfile=<file>]
 ```
 
 ## Description
