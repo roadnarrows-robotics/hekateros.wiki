@@ -18,9 +18,17 @@ The RoadNarrows developed ROS packages specific to Hekateros are open source. Us
     peripherals/          # RN peripheral packages
 ```
 ### Philosophy
-The Hekateros is optimized for education to teach robotic fundamental and for researchers and developers to  build customize applications. Therefore, the Hekateros ROS packages are open source. However, system updates require more manual steps. See [**xyx]()
+The Hekateros is optimized for educators to teach robotic fundamentals and for researchers and developers to  build customize applications. Therefore, the Hekateros ROS packages are open source. However, this does require more manual steps for system updates and a good understanding of build systems. See [**Installation Guide**](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Installation-Guide) for more details.
 
-## Hekateros Nodes
-* [**Intro to the hekateros_control ROS node**](https://github.com/roadnarrows-robotics/hekateros/wiki/Introduction-to-the-hekateros_control-node)
+## Hekateros ROS Nodes
+* [**hekateros_control**](https://github.com/roadnarrows-robotics/hekateros/wiki/hekateros_control)
 * [**hek_panel**](https://github.com/roadnarrows-robotics/hekateros/wiki/hek_panel)
-* [**hek_teleop**](https://github.com/roadnarrows-robotics/hekateros/wiki/Teleoperation)
+* [**hek_teleop**](https://github.com/roadnarrows-robotics/hekateros/wiki/hek_teleop)
+* [**xbox_360**](https://github.com/roadnarrows-robotics/hekateros/wiki/xbox_360)
+
+## Screen Shots
+### Node Graph: hekateros_control
+![Node Graph of hekateros_control](http://roadnarrows.com/distro/_res/images/hekateros/rqt_graph_hek_control.png)
+
+### Node Graph of hekateros_control, hek_panel, xbox_360, hek_teleop
+![Node Graph: hekateros_control, hek_panel, xbox_360, hek_teleop](http://roadnarrows.com/distro/_res/images/hekateros/rqt_graph_hek_control_panel_teleop.png)
