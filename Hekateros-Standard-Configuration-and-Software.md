@@ -71,11 +71,11 @@ See the documentation about these ROS packages at [**Hekateros ROS**](https://gi
 The _service_ utility manages init.d scripts. There are five init.d scripts specific to providing full Hekateros services. These services are automatically started during boot-up.
 
 The Hekateros specific service scripts:
-* hek_bsproxy - provides resource proxy services.
-* hek_roscore - provides ROS master services
-* hek_control - provides ROS hekateros_control services
-* hek_xbox    - provides ROS Xbox360 services
-* hek_teleop  - provides ROS hek_teleop services
+* hek_bsproxy - provides BotSense resource proxy _init_ services.
+* hek_roscore - provides ROS master _init_ services
+* hek_control - provides ROS **_hekateros_control_** node _init_ services
+* hek_xbox    - provides ROS **_xbox_360_** node _init_ services
+* hek_teleop  - provides ROS **_hek_teleop_** node _init_ services
 
 To check the status of a Hekateros service:
 ```bash
