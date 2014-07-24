@@ -2,15 +2,25 @@
 * **Stack:** hekateros
 * **Package:** hekateros_control
 * **Node:** hekateros_control
-* **Platforms:** Host
+* **Platforms:** Target
 * **Maintainer status:** maintained
 * **Maintainer:** RoadNarrows
 * **Author:** Robin Knight
 * **License:** MIT
 
+## Overview
+The core Hekateros ROS interface is provided by a single ROS node - **_hekateros_control_**. It is the Main Man. All things robotic flow from here.
 
-The core Hekateros ROS interface is provided by a single ROS node - **hekateros_control**. 
+#### Note
+On target, the **_hekateros_control_** node is automatically started by _init_ with the `/etc/init.d/hek_control` script.
 
+## Usage
+To manually start the node on target:
+```base
+$ rosrun hekateros_control hek_teleop [--log=<level>] [--logfile=<file>]
+```
+
+## Description
 The _hekateros_control_ node provides an extensive set of services, subscribed topics, and published state data that allow users to interact with Hekateros Manipulators via standard ROS mechanisms (e.g. `rosservice call [...]`, `rostopic pub [...]` and `rostopic echo [...]`). The hekateros ROS messaging, service and actionlib client libraries also allow users to write advanced applications in C++ and python.
 
 Users are also provided with two default client applications: 
