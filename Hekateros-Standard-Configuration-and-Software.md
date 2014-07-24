@@ -23,9 +23,6 @@ $ dpkg-query --show
 ```
 Use the _apt_ Advance Package Tool management system to manage the Linaro _apt-get_ installed packages.
 
-#### Note
-Documentation about ROS packages are described in [**Hekateros ROS**](https://github.com/roadnarrows-robotics/hekateros/wiki/Robot-Operating-System).
-
 ### Programming
 * The GNU C/C++ 4.6.3 tool chain
 * GNU make 3.81
@@ -62,6 +59,10 @@ The RoadNarrows
 * rnr-netmsgs-dev
 * rnr-peripherals-dev
 
+## Hekateros ROS
+Many core ROS packages, along with Hekateros specific ROS packages, come pre-installed.
+
+See the documentation about these ROS packages at [**Hekateros ROS**](https://github.com/roadnarrows-robotics/hekateros/wiki/Robot-Operating-System).
 
 ## Hekateros Specific Utilities
 ### service
