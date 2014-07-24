@@ -12,38 +12,20 @@
 The core Hekateros ROS interface is provided by a single ROS node - **_hekateros_control_**. It is the Main Man. All things robotic flow from here.
 
 #### Note
-On target, the **_hekateros_control_** node is automatically started by _init_ with the `/etc/init.d/hek_control` script.
+The **_hekateros_control_** node must run on target.
+
+#### Note
+The **_hekateros_control_** node is automatically started by _init_ with the `/etc/init.d/hek_control` script.
 
 ## Usage
 To manually start the node on target:
 ```base
-$ rosrun hekateros_control hek_teleop [--log=<level>] [--logfile=<file>]
+$ rosrun hekateros_control hekateros_control [--log=<level>] [--logfile=<file>]
 ```
-
-## Description
-The _hekateros_control_ node provides an extensive set of services, subscribed topics, and published state data that allow users to interact with Hekateros Manipulators via standard ROS mechanisms (e.g. `rosservice call [...]`, `rostopic pub [...]` and `rostopic echo [...]`). The hekateros ROS messaging, service and actionlib client libraries also allow users to write advanced applications in C++ and python.
-
-Users are also provided with two default client applications: 
- * **hek_panel**  - a graphical control panel for controlling the arm 
- * **hek_teleop** - a user interface using the xbox360 gamepad controller 
-
-### Starting the hekateros_control node
-After following the instructions laid out in the [Installation Guide](https://github.com/roadnarrows-robotics/hekateros/wiki/ROS-Hekateros-Installation-Guide), starting the _hekateros_control_ node is a piece of cake! 
-
-First start roscore in one terminal:
+### Example
+This _rosrun_ command starts the **_hekateros_control_** node, which performs several actions to establish a connection with the robot and initialize services, publishers or subscribers provided by the robot. A successful connection will look something like this:
 ```bash
-roscore
-```
-
-In a second terminal, start the _hekateros_control_ node
-```bash
-rosrun hekateros_control hekateros_control
-```
-
-This _rosrun_ command starts the _hekateros_control_ node, which performs several actions to establish a connection with the robot and initialize services, publishers or subscribers provided by the robot. A successful connection will look something like this:
-
-```bash
-daniel@sharetheroad:Desktop $ rosrun hekateros_control hekateros_control 
+$ rosrun hekateros_control hekateros_control --log=diag1
 librnr: Diag1: log.c[106] Logging level set to 2
 [ INFO] [1374017210.613025935]: Hekateros description loaded:
 	 RoadNarrows Hekateros 5DOF long beta robotic manipulator with RoadNarrows Graboid 1DOF simple end effector
@@ -59,7 +41,18 @@ libhekateros: Diag1: hekRobot.cxx[267] Connected to Hekateros.
 
 ```
 
-The last three log messages prompt you to ready the arm for calibration. Before the arm will accept any other control commands, it must successfully complete the calibration sequence. To calibrate the arm, first place it in a position that will be free of collisions (straight up is a good position). Next, you may initiate the calibration sequence in one of three ways - 
+## Description
+The **_hekateros_control_** node provides an extensive set of services, subscribed topics, and published state data that allow users to interact with Hekateros Manipulators via standard ROS mechanisms (e.g. `rosservice call [...]`, `rostopic pub [...]` and `rostopic echo [...]`). The hekateros ROS messaging, service and actionlib client libraries also allow users to write advanced applications in C++ and python.
+
+Users are also provided with two default Hekateros client applications: 
+ * [**_hek_panel_**](https://github.com/roadnarrows-robotics/hekateros/wiki/hek_panel)  - a graphical control panel for controlling the arm 
+ * [**_hek_teleop_**](https://github.com/roadnarrows-robotics/hekateros/wiki/hek_teleop) - a user interface using a Human Interface Device (HID) for teleoperation 
+
+In addition, one default peripheral client application is provided:
+ * [**_xbox_360_**](https://github.com/roadnarrows-robotics/hekateros/wiki/xbox_360) - a Xbox360&reg; ROS node.
+
+### Calibration
+Before the arm will accept any movement commands, it must successfully complete the calibration sequence. To calibrate the arm, first place it in a position that will be free of collisions (straight up Zero Point is a good position). Next, you may initiate the calibration sequence in one of three ways - 
 
 **intiate calibration by making a service call**
 ```bash
@@ -73,13 +66,11 @@ rosrun hekateros_control calibrate_arm
 ```
 This command runs a python application (i.e. calibrate_arm) from the heakteros_control package. The application makes a calibrate request to the hekateros calibrate action server (this action server is provided by the hekateros_control node), which initiates a mechanism that publishes calibration feedback on the /hekateros_control/calibrate_as/feedback topic. This allows users to monitor the calibration state of the arm while the action is completed.
 
-**initiate calibration via the hekateros_panel GUI**
+**initiate calibration via the _hek_panel_ GUI**
 ```bash
-rosrun hekateros_control hekateros_panel
+rosrun hekateros_control hek_panel
 ```
-This launches the hekateros_panel GUI. At this point, the calibration sequence can be initiated by the click of a button! Behind the scenes, this initiates the same request to the calibrate action server. Feedback from the calibration sequence is displayed in the GUI, and after the sequence has finished, the GUI may be used to initiate other actions.
-
-TODO DHP - add images of hekateros_panel
+This launches the **_hek_panel_** GUI. At this point, the calibration sequence can be initiated by the click of a button! Behind the scenes, this initiates the same request to the calibrate action server. Feedback from the calibration sequence is displayed in the GUI, and after the sequence has finished, the GUI may be used to initiate other actions.
 
 ### Next Steps
 Once the Hekateros arm has been calibrated, users may interact with any of the features provided by the hekateros_control node. The best way to learn about the available features is to use the `rosnode info [...]` command.
