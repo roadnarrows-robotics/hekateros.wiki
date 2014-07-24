@@ -1,4 +1,5 @@
 ## Node Summary
+* **Stack:** hekateros
 * **Package:** hekateros_control
 * **Node:** hek_panel
 * **Platforms:** Host
