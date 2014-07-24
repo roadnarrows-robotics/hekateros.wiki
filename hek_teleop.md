@@ -29,3 +29,10 @@ The **_hek_teleop_** node subscribes to **_hekateros_control_** status and state
 Depending on HID capabilities, **_hek_teleop_** supports:
 * haptic feedback related to motor torque
 * various HID LED patterns
+
+## Options
+<table>
+<tr><td>--log=<em>level</em></td><td>Set RoadNarrows logging level. One of: off error diag1 diag2 diag3. <b>TODO:</b> integrate with ROS logging.</td></tr>
+<tr><td>--logfile=<em>file</em></td><td>Log RoadNarrows logging to file. <b>TODO:</b> integrate with ROS logging.</td></tr>
+<tr><td>--help</td><td>Print help.</td></tr>
+</table>
