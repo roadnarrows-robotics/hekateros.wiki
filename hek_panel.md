@@ -8,7 +8,7 @@
 * **Author:** Robin Knight
 * **License:** MIT
 
-## Introduction
+## Overview
 The **_hek_panel_** ROS node presents a graphical user interface to the user of the connected Hekateros. The user can:
 * monitor the Hekateros status, state and health
 * initiate Hekateros calibration
