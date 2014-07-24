@@ -8,7 +8,7 @@
 * **Author:** Robin Knight
 * **License:** MIT
 
-## Introduction
+## Overview
 The **_xbox_360_** ROS node provides ROS interfaces to Xbox360 game controllers.
 
 See [**Teleoperation**](https://github.com/roadnarrows-robotics/) for teleoperation specifics.
