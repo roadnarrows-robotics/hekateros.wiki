@@ -3,7 +3,7 @@ Hekateros is a ROS operated robot. It conforms to ROS Industrial as much as poss
 
 See [**ros.org**](http://www.ros.org/) for complete ROS documentation and list of available resources.
 
-The Hekateros comes pre-installed with ROS Groovy packages along with Hekateros specific ROS nodes.
+The Hekateros comes pre-installed with many ROS packages along with Hekateros specific ROS nodes.
 
 #### ROS Releases Supported
 * Groovy Galapagos
