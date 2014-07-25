@@ -17,11 +17,11 @@ The user account <b>robot</b> is the preferred and safest way to login into the 
 * password: toor
 
 ## Linaro Packages
-Many Linaro packages come per-installed on the Hekateros. Notable packages are listed below. To get a full list:
+Many Linaro packages come pre-installed on the Hekateros. Notable packages are listed below. To get a full list:
 ```bash
 $ dpkg-query --show
 ```
-Use the _apt_ Advance Package Tool management system to manage the Linaro _apt-get_ installed packages.
+Use the _apt_ Advance Package Tool management system to manage the Linaro packages.
 
 ### Programming
 * The GNU C/C++ 4.6.3 tool chain
@@ -73,9 +73,9 @@ The _service_ utility manages init.d scripts. There are five init.d scripts spec
 The Hekateros specific service scripts:
 * hek_bsproxy - provides BotSense resource proxy _init_ services.
 * hek_roscore - provides ROS master _init_ services
-* hek_control - provides ROS **_hekateros_control_** node _init_ services
-* hek_xbox    - provides ROS **_xbox_360_** node _init_ services
-* hek_teleop  - provides ROS **_hek_teleop_** node _init_ services
+* hek_control - provides ROS [**hekateros_control**](https://github.com/roadnarrows-robotics/hekateros/wiki/hekateros_control) node _init_ services
+* hek_xbox    - provides ROS [**xbox_360**](https://github.com/roadnarrows-robotics/hekateros/wiki/xbox_360) node _init_ services
+* hek_teleop  - provides ROS [**hek_teleop**](https://github.com/roadnarrows-robotics/hekateros/wiki/hek_teleop) node _init_ services
 
 To check the status of a Hekateros service:
 ```bash
