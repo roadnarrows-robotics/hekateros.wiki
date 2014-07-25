@@ -1,8 +1,8 @@
 ## Overview
-Hekateros is designed to be networked connected. ROS requires some networking functions, even if the network is and internal, stand-alone network. Moreover, like all modern computing devices, software updates and new applications require Internet connection downloading.
+Hekateros is designed to be networked. ROS requires some networking functions, even if the network is an internal, stand-alone network. Moreover, like all modern computing devices, software updates and new applications require Internet connection downloading.
 
 Hekateros comes equipped with two network-ready interfaces:
-* 100Mbps Ethernet. The RJ-45 Ethernet receptacle located at the base of the Hekateros.
+* 100Mbps Ethernet. The RJ-45 Ethernet receptacle is located at the base of the Hekateros.
 * 54Mbps WiFi 802.11bg. The antenna is located on the Hekateros equipment deck.
 
 Hekateros also has Bluetooth and USB. Both can be configured, with work, as a network interface. Pero ¿por qué?
@@ -31,9 +31,22 @@ Although networks have many, often complex, configurations, components, as depic
 Now you are an network expert. Become that sysadmin you always wanted to be.
 
 ## Configure Hekateros Network
-files
+Relevant configuration files:
+<table>
+<tr><td>/etc/hostname</td><td>The computer network host name.</td></tr>
+<tr><td>/etc/dhclient/dhclient.conf</td><td>X</td></tr>
+<tr><td>/etc/hosts</td><td>The hosts file contains host name to address mappings. Usually these mapping preempt DNS look up.</td></tr>
+<tr><td>/etc/network/interfaces</td><td>This file contains network interface configuration information.</td></tr>
+<tr><td>/etc/wpa...</td><td>X</td></tr>
+</table>
 ### Default Configuration
-By default...
+By default, the Hekateros is configured with the WiFi interface disabled and the Ethernet interface automatically brought up waiting for DHCP address assignment. The host name is _hekateros_.
+
+/etc/network/interfaces
+```bash
+auto eth0
+iface eth0 inet dhcp
+```
 ### Configure for WiFi Infrastructure
 ![WiFi Infrastructure](http://roadnarrows.com/distro/_res/images/hekateros/NetworkWiFiInfra.png)
 ### Configure for WiFi Ad Hoc
@@ -58,3 +71,4 @@ Common port numbers opened on Hekateros:
 </table>
 
 ## Network Utilities
+ping ifconfig iwconfig nslookup iwscan route
