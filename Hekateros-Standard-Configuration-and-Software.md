@@ -188,8 +188,13 @@ $
 ```
 
 #### &#8658; Note:
-The Dynamix bus device is connected to the serial USB device /dev/ttyUSBn, where _n_ is typically 0 (zero). This is not always guaranteed though. To determine the connected device, on Hekateros:
+The Dynamixel bus device is connected to the serial USB device /dev/ttyUSBn, where _n_ is typically 0 (zero). This is not always guaranteed though. To determine the connected device, on Hekateros:
 ```bash
 $ ls -l /dev/dynabus
 ```
 This symbolic link points to the connected device.
+
+### picocom
+**Platforms:** host
+
+_picocom_ is a minimal dumb-terminal emulation program. Is a very useful when you wish to have a console port connection with Hekateros.
