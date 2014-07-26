@@ -138,7 +138,7 @@ Screen shot:
 
 The _dynashell_ utility provides a feature-rich set of commands to directly control and monitor a chain of Dynamixel servos.
 Although _dynashell_ can be used while the Hekateros ROS services are running, best results occur when these services are stop.
-#### Warning
+#### &#9888;Warning
 Using _dynashell_ bypasses all safety checks and limits that the _hekateros_control_ ROS node performs. **Damage** to the Hekateros may occur if care is not taken.
 #### Examples
 
