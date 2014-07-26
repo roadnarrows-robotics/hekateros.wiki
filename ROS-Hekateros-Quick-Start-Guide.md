@@ -2,6 +2,8 @@
 
 This page provides a brief introduction to the Hekateros ROS interface - usage, features, etc.
 
+## &#9785; This Section Is Incomplete
+
 ## Prerequisites:
 Visit the [ROS Hekateros - Installation Guide](https://github.com/roadnarrows-robotics/hekateros/wiki/ROS-Hekateros-Installation-Guide) for detailed system configuration instructions.
 
