@@ -11,8 +11,8 @@ Hekateros also has Bluetooth and USB. Both can be configured, with work, as a ne
 #### Relevant Configuration Files
 <table>
 <tr><td>/etc/hostname</td><td>The computer network host name.</td></tr>
-<tr><td>/etc/dhclient/dhclient.conf</td><td>X</td></tr>
 <tr><td>/etc/hosts</td><td>The hosts file contains host name to address mappings. Usually these mapping preempt DNS look up.</td></tr>
+<tr><td>/etc/dhclient/dhclient.conf</td><td>DHCP client configuration file</td></tr>
 <tr><td>/etc/network/interfaces</td><td>This file contains network interface configuration information.</td></tr>
 <tr><td>/etc/wpa...</td><td>X</td></tr>
 </table>
@@ -48,8 +48,39 @@ $
 ### &#10687; Configure for Standalone
 ![Standalone](http://roadnarrows.com/distro/_res/images/hekateros/NetworkStandalone.png)
 
-### &#10687; Change Host Name 
+### &#10687; Change Host Name
+![Hekateros Red and Blue](http://roadnarrows.com/distro/_res/images/hekateros/hek_red_and_blue.png)
+
 Host names must be unique on a network. Assume you have two Hekateros (Hekaterii?), one red, the other blue.
+There are two files per Hekateros that require editing.
+
+#### Red Hekateros
+##### 1. hostname
+```bash
+$ cat /etc/hostname
+hekateros
+$ sudo echo "hek-red" >/etc/hostname
+$ cat /etc/hostname
+hek-red
+$
+```
+##### 2. dhclient.conf
+```bash
+$ sudo vi /etc/dhclient/dhclient.conf
+<contents of file>
+# find entry host-name
+send host-name "hekateros";
+# change to
+send host-name "hek-red";
+# save quit
+$
+```
+##### 3. Reboot
+```bash
+$ reboot
+```
+#### Blue Hekateros
+Repeat steps as listed for Red Hekateros, replacing 'hekateros' with 'hek-blue'.
 
 ## Networking 101
 _Become that sysadmin you always wanted to be._
