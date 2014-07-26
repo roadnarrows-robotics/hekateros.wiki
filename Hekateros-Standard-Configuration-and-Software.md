@@ -186,8 +186,9 @@ dynashell>
 dynashell> quit
 $ 
 ```
-#### Notes:
-* The Dynamix bus device is connected to the serial USB device /dev/ttyUSBn, where _n_ is typically 0 (zero). This is not always guaranteed though. To determine the connected device, on Hekateros:
+
+#### &#8658;Note:
+The Dynamix bus device is connected to the serial USB device /dev/ttyUSBn, where _n_ is typically 0 (zero). This is not always guaranteed though. To determine the connected device, on Hekateros:
 ```bash
 $ ls -l /dev/dynabus
 ```
