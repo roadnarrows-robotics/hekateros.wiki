@@ -69,9 +69,9 @@ The Hekateros Joint State is an extension of the ROS Industrial Joint State.
 
 ### Right Buttons
 <table>
-<tr><td>EStop/Reset</td><td>Emergency stop the Hekaters/Reset EStop. <b>Warning:</b> The Hekateros may fall when EStop is pushed.</td></tr>
+<tr><td>EStop/Reset</td><td>Emergency stop the Hekaters/Reset EStop. <b>&#9888;Warning:</b> The Hekateros may fall when EStop is pushed.</td></tr>
 <tr><td>Freeze</td><td>Freeze the arm at the current position. All motors remain driven.</td></tr>
-<tr><td>Release</td><td>Release the arm. All motors cease to be driven. <b>Warning:</b> The Hekateros may fall when Released is pushed.</td></tr>
+<tr><td>Release</td><td>Release the arm. All motors cease to be driven. <b>&#9888;Warning:</b> The Hekateros may fall when Released is pushed.</td></tr>
 <tr><td>Clear Alarms</td><td>Clear any servo alarms. Note: Alarms may reassert if the alarm condition persists.</td></tr>
 <tr><td>Settings</td><td>Dialog to set user preferences.</td></tr>
 <tr><td>About</td><td>Dialog to display Hekateros information.</td></tr>
