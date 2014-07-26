@@ -66,7 +66,7 @@ See the documentation about these ROS packages at [**Hekateros ROS**](https://gi
 
 ## Hekateros Specific Utilities
 ### service
-**Platforms:** target
+**Platforms:** Hekateros
 
 The _service_ utility manages init.d scripts. There are five init.d scripts specific to providing full Hekateros services. These services are automatically started during boot-up.
 
@@ -96,11 +96,11 @@ To restart a Hekateros service (stop if necessary, then start):
 ```bash
 $ service <hek_script> restart
 ```
-#### Note:
+#### &#8658; Note:
 All ROS services depend on _hek_roscore_. The _hek_teleop_ depends on _hek_xbox_ and _hek_control_. So bring up or down any of these services in a logical order to prevent system errors.
 
 ### hek_service
-**Platforms:** target
+**Platforms:** Hekateros
 
 The _hek_service_ bash script is a convenience utility to check, stop, start, or restart all of the Hekateros specific init.d scripts.
 
@@ -134,11 +134,11 @@ Screen shot:
 
 ```
 ### dynashell
-**Platforms:** target,host
+**Platforms:** Hekateros,host
 
 The _dynashell_ utility provides a feature-rich set of commands to directly control and monitor a chain of Dynamixel servos.
 Although _dynashell_ can be used while the Hekateros ROS services are running, best results occur when these services are stop.
-#### &#9888;Warning
+#### &#9888; Warning
 Using _dynashell_ bypasses all safety checks and limits that the _hekateros_control_ ROS node performs. **Damage** to the Hekateros may occur if care is not taken.
 #### Examples
 
