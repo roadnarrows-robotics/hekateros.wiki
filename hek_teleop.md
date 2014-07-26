@@ -13,7 +13,7 @@ The **_hek_teleop_** ROS node provides teleoperation of the Hekateros. The node 
 
 See [**Teleoperation**](https://github.com/roadnarrows-robotics/) for teleoperation specifics.
 
-#### Note
+#### &#8658; Note
 On target, the **_hek_teleop_** node is automatically started by _init_ with the `/etc/init.d/hek_teleop` script.
 
 ## Usage
