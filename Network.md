@@ -51,7 +51,7 @@ $
 ### &#10687; Change Host Name
 ![Hekateros Red and Blue](http://roadnarrows.com/distro/_res/images/hekateros/hek_red_and_blue.png)
 
-Host names must be unique on a network. Assume you have two Hekateros (Hekaterii?), one red, the other blue.
+Host names must be unique on a network. Assume you have two Hekateros (Hekaterii?), one red, the other blue, that you wish to change their host names to _hek-red_ and _hek-blue_, respectively.
 There are two files per Hekateros that require editing.
 
 #### Red Hekateros
@@ -79,8 +79,18 @@ $
 ```bash
 $ reboot
 ```
+
+##### 4. Verify
+```bash
+$ ping hek-red
+PING hek-red (w.x.y.z) 56(84) bytes of data.
+64 bytes from hek-red (w.x.y.z): icmp_req=1 ttl=64 time=0.050 ms
+...
+<CTRL-C>
+$
+```
 #### Blue Hekateros
-Repeat steps as listed for Red Hekateros, replacing 'hekateros' with 'hek-blue'.
+Repeat steps as listed for Red Hekateros, replacing the string "hek-red" with "hek-blue".
 
 ## Networking 101
 _Become that sysadmin you always wanted to be._
@@ -109,12 +119,22 @@ Common port numbers opened on Hekateros:
 
 ### Network Utilities
 #### ifconfig
+The _ifconfig_ utility is used to display and change general parameters of network interfaces including setting up network IP addresses, netmasks, and enabling/disabling interfaces.
 #### iwconfig
-#### iwscan
+The _iwconfig_ utility is used to display and change the parameters of the network interface which are specific to the wireless operation.
+#### iwlist
+The _iwlist_ utility retrieves more detailed wireless information from a wireless interface including scanning for available wireless networks.
 #### nslookup
+The _nslookup_ utility is used to query the DNS to obtain domain name or IP address mappings.
 #### ping
-Ping is a network utility that sends Internet Control Message Protocol (ICMP) echo request packets to the target host and waits for an ICMP response. Ping is very useful to validate network connectivity.
+_ping_ is a network utility that sends Internet Control Message Protocol (ICMP) echo request packets to the target host and waits for an ICMP response. _ping_ is very useful to validate network connectivity.
 #### route
+Show/manipulate the IP routing table.
+#### scp
+Secure Copy of files over a network. The client program _scp_ uses Secure Shell _ssh_.
+#### sftp
+Secure File Transfer Protocol/Program. The client program _sftp_ is used to access and transfer files over a network. It uses Secure Shell _ssh_.
 #### ssh
 Secure Shell is used for terminal sessions between Hekateros and client hosts.
-
+#### tracepath
+Traces path to a network host.
