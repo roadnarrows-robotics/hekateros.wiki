@@ -4,6 +4,7 @@ This page provides a brief introduction to the Hekateros ROS interface - usage, 
 
 ## &#9785; This Section Is Incomplete
 
+![Hekateros Graphic Left](http://www.roadnarrows.com/distro/_res/images/hekateros/quickstart/HekaterosLeft.png)
 ## Prerequisites:
 Visit the [ROS Hekateros - Installation Guide](https://github.com/roadnarrows-robotics/hekateros/wiki/ROS-Hekateros-Installation-Guide) for detailed system configuration instructions.
 
