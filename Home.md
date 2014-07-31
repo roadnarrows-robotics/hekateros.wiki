@@ -8,7 +8,7 @@ If you've found yourself on this page:
 Well any way you look at it... you're in luck! This wiki will help you learn everything you need to know to get started with your new (or virtual (or _even_ imaginary)) Hekateros robotic manipulator. These pages will help you get started
 
 * [**Installation Guide**](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Installation-Guide)
-* [**Quick Start Guide**](https://github.com/roadnarrows-robotics/hekateros/wiki/ROS-Hekateros-Quick-Start-Guide)
+* [**Quick Start Guide**](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Quick-Start-Guide)
 * [**Teleoperation**](https://github.com/roadnarrows-robotics/hekateros/wiki/Teleoperation)
 * [**Network**](https://github.com/roadnarrows-robotics/hekateros/wiki/Network)
 * [**Hekateros ROS**](https://github.com/roadnarrows-robotics/hekateros/wiki/Robot-Operating-System)
