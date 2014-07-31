@@ -34,7 +34,7 @@ BEFORE YOU BEGIN: Working with robotics and machinery involves powered, moving p
 ![Hekateros Warnings](http://www.roadnarrows.com/distro/_res/images/hekateros/quickstart/HekaterosWarningLabelsAndIcons.png)
 
 ## Contents
-[Legal](https://github.com/roadnarrows-robotics/hekateros/wiki/ROS-Hekateros-Quick-Start-Guide#legal)
+[Legal](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Quick-Start-Guide#legal)
 
 ## Introduction
 Congratulations! Let RoadNarrows be the first to thank you for purchasing a Hekateros Robotic Manipulator! This Quick User Guide will cover all that you need to get your new manipulator up and running. This guide includes a brief assembly overview, followed by instructions on how to setup an operating environment that we will use to introduce you to the Hekateros software and ROS development environment. Do not attempt to operate your Hekateros without understanding the material presented in this guide.
@@ -51,8 +51,12 @@ Your Hekateros manipulator has arrived in either a 4DOF (articulated planar arm)
 
 The following manual will discuss how to set up your Hekateros in an appropriate workspace configuration, how to get started with controlling and programming your Hekateros, and how to find support documentation from the RoadNarrows website.
 
+Inventory
+Your new Hekateros will arrive packaged and pre-assembled, arranged in the following manner:
 
-
+## Out of the Box
+Standard Hekateros models are available in 4DOF and 5DOF configurations. The figure below highlights the key hardware components and features of Hekateros:
+![Hekateros Out Of The Box](http://www.roadnarrows.com/distro/_res/images/hekateros/quickstart/HekaterosPortsAndPhysicalOverview-1.3.png)
 
 ## Prerequisites:
 Visit the [ROS Hekateros - Installation Guide](https://github.com/roadnarrows-robotics/hekateros/wiki/ROS-Hekateros-Installation-Guide) for detailed system configuration instructions.
