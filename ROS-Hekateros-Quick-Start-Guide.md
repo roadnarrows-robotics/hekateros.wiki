@@ -14,6 +14,7 @@
 <br>
 ![Hekateros Graphic Left](http://www.roadnarrows.com/distro/_res/images/hekateros/quickstart/HekaterosLeft.png)
 
+<a href="#ref_legal" />
 ## Legal
 ### Authors
 Robin Knight, Maurice Woods & Daniel Packard
@@ -33,7 +34,7 @@ RoadNarrows LLC reserves the right to make changes to this document at any time 
 BEFORE YOU BEGIN: Working with robotics and machinery involves powered, moving parts that can present hazards to users and observers of the robot. RoadNarrows LLC is not responsible for any injury or damages caused by the Hekateros Robotic Manipulator Arm nor by any component thereof.
 
 ## Contents
-
+[Legal](https://github.com/roadnarrows-robotics/hekateros/wiki/ROS-Hekateros-Quick-Start-Guide#ref_legal)
 
 
 ## Prerequisites:
