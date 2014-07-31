@@ -2,10 +2,16 @@
 
 ## &#9785; This Section Is Incomplete
 
-![Hekateros Graphic Left](http://www.roadnarrows.com/distro/_res/images/hekateros/quickstart/HekaterosLeft.png)
-
+![Hekateros Graphic Right](http://www.roadnarrows.com/distro/_res/images/hekateros/quickstart/HekaterosRight.png)
+<br>
+<br>
+<br>
 # Hekateros
-### - Quick User Guide v1.3.0 -
+## Quick User Guide v1.3.0
+#### RoadNarrows Robotics
+<br>
+<br>
+<br>
 ![Hekateros Graphic Left](http://www.roadnarrows.com/distro/_res/images/hekateros/quickstart/HekaterosLeft.png)
 
 ## Prerequisites:
