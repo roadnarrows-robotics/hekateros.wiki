@@ -14,6 +14,28 @@
 <br>
 ![Hekateros Graphic Left](http://www.roadnarrows.com/distro/_res/images/hekateros/quickstart/HekaterosLeft.png)
 
+## Legal
+### Authors
+Robin Knight, Maurice Woods & Daniel Packard
+<br>RoadNarrows LLC
+<br>1151 Eagle Drive, #140
+<br>Loveland, Colorado USA 80537
+### Editors
+Kim Wheeler, Daniel Packard, & Collin Horvat
+<br>RoadNarrows LLC
+### Trademark Acknowledgements
+Hekateros is a trademark of RoadNarrows LLC.
+### Legal Notice
+The authors of this document have used their best efforts in preparing and validating the accuracy contained within. The authors and RoadNarrows Intelligent Systems make no warranty of any kind, expressed or implied, with regard to this documents accuracy. The authors and RoadNarrows LLC are not liable nor take any responsibility for any errors found in the document.
+RoadNarrows LLC reserves the right to make changes to this document at any time and without notice.
+
+## Warnings and Disclaimers
+BEFORE YOU BEGIN: Working with robotics and machinery involves powered, moving parts that can present hazards to users and observers of the robot. RoadNarrows LLC is not responsible for any injury or damages caused by the Hekateros Robotic Manipulator Arm nor by any component thereof.
+
+## Contents
+
+
+
 ## Prerequisites:
 Visit the [ROS Hekateros - Installation Guide](https://github.com/roadnarrows-robotics/hekateros/wiki/ROS-Hekateros-Installation-Guide) for detailed system configuration instructions.
 
