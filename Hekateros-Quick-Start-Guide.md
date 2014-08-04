@@ -70,6 +70,26 @@ Your new Hekateros will arrive packaged and pre-assembled, arranged in the follo
 Standard Hekateros models are available in 4DOF and 5DOF configurations. The figure below highlights the key hardware components and features of Hekateros:
 ![Hekateros Out Of The Box](http://www.roadnarrows.com/distro/_res/images/hekateros/quickstart/HekaterosPortsAndPhysicalOverview-1.3.png)
 
+## Installation
+### Mounting
+Hekateros is built with a mounting plate to allow users to attach Hekateros to a wide variety of surfaces. Use the “Hekateros Base Mount Bolt Hole Pattern”, included in the Hekateros packaging, as a guide to drill appropriately spaced holes for mounting. Hekateros should be firmly mounted before any motions are initiated.
+
+### Workspace Requirements
+Hekateros requires a clear, well-defined workspace in which to operate. This workspace is defined according to the model of Hekateros being used. The diagrams on the following page describe the workspace for 4DOF and 5DOF arms, as well as Long and Short Hekateros models.
+#### Side View (for all Hekateros models):
+Annotated dimensions: Long (Short)
+
+![Hekateros Reach Side View](http://www.roadnarrows.com/distro/_res/images/hekateros/quickstart/HekaterosReachSideView.png)
+
+#### Top View (for 5DOF Hekateros models only):
+Annotated dimensions: Long (Short)
+
+![Hekateros Reach Top View](http://www.roadnarrows.com/distro/_res/images/hekateros/quickstart/HekaterosReachOverheadView.png)
+
+### Power
+The robotic arm is powered by a 12VDC 7 Amp Power Adapter, included with the Hekateros package. This adapter, which plugs into the base panel of the arm using a 2.5mm barrel connector jack, provides power to all of Hekateros’ systems. When the AC adapter is connected to Hekateros, the green, Power LED (shown in the “Out Of The Box” figure) will illuminate. While this indicates that power is plugged in, no power is being supplied to the arm’s motors or embedded Computer on Module (COM). Power for the system components is switched on/off using the small, black Power Toggle (Rocker) Button located on the base panel.  When the Power Button is toggled on, the blue Status LED and the Alarm LED will flash, indicating that power is supplied to the system components which will automatically boot the COM. Please note that the boot sequence of the embedded COM  takes approximately 30 seconds. After full robotic services are established, the Status LED will turn solid on and the Alarms LED will turn off.
+
+
 ## OLD OLD Prerequisites:
 Visit the [ROS Hekateros - Installation Guide](https://github.com/roadnarrows-robotics/hekateros/wiki/ROS-Hekateros-Installation-Guide) for detailed system configuration instructions.
 
