@@ -39,6 +39,10 @@ BEFORE YOU BEGIN: Working with robotics and machinery involves powered, moving p
 * [Introduction](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Quick-Start-Guide#introduction)
 * [Inventory](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Quick-Start-Guide#inventory)
 * [Out of the Box](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Quick-Start-Guide#out-of-the-box)
+* [Installation](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Quick-Start-Guide#installation)
+ * [Mounting](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Quick-Start-Guide#mounting)
+ * [Workspace Requirements](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Quick-Start-Guide#workspace-requirements)
+ * [Power](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Quick-Start-Guide#power)
 
 ## Introduction
 Congratulations! Let RoadNarrows be the first to thank you for purchasing a Hekateros Robotic Manipulator! This Quick User Guide will cover all that you need to get your new manipulator up and running. This guide includes a brief assembly overview, followed by instructions on how to setup an operating environment that we will use to introduce you to the Hekateros software and ROS development environment. Do not attempt to operate your Hekateros without understanding the material presented in this guide.
