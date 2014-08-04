@@ -59,7 +59,7 @@ Your Hekateros manipulator has arrived in either a 4DOF (articulated planar arm)
 
 The following manual will discuss how to set up your Hekateros in an appropriate workspace configuration, how to get started with controlling and programming your Hekateros, and how to find support documentation from the RoadNarrows website.
 
-Inventory
+## Inventory
 Your new Hekateros will arrive packaged and pre-assembled, arranged in the following manner:
 ![Hekateros Inventory](http://www.roadnarrows.com/distro/_res/images/hekateros/quickstart/HekaterosLayoutInPackaging.png)
 
