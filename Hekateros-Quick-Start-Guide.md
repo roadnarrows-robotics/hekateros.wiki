@@ -57,6 +57,14 @@ The following manual will discuss how to set up your Hekateros in an appropriate
 
 Inventory
 Your new Hekateros will arrive packaged and pre-assembled, arranged in the following manner:
+![Hekateros Inventory](http://www.roadnarrows.com/distro/_res/images/hekateros/quickstart/HekaterosLayoutInPackaging.png)
+
+1. Hekateros Arm
+2. Extra Manipulators (optional)
+3. Gamepad Controller
+4. Documents (Quick User Guide)
+5. Cables (cables, wireless dongle, and USB Adapter)
+6. 12VDC 7Amp Power Adapter (120VAC NEMA wall plug)
 
 ## Out of the Box
 Standard Hekateros models are available in 4DOF and 5DOF configurations. The figure below highlights the key hardware components and features of Hekateros:
