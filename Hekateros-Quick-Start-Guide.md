@@ -91,7 +91,17 @@ Annotated dimensions: Long (Short)
 ![Hekateros Reach Top View](http://www.roadnarrows.com/distro/_res/images/hekateros/quickstart/HekaterosReachOverheadView.png)
 
 ### Power
-The robotic arm is powered by a 12VDC 7 Amp Power Adapter, included with the Hekateros package. This adapter, which plugs into the base panel of the arm using a 2.5mm barrel connector jack, provides power to all of Hekateros’ systems. When the AC adapter is connected to Hekateros, the green, Power LED (shown in the “Out Of The Box” figure) will illuminate. While this indicates that power is plugged in, no power is being supplied to the arm’s motors or embedded Computer on Module (COM). Power for the system components is switched on/off using the small, black Power Toggle (Rocker) Button located on the base panel.  When the Power Button is toggled on, the blue Status LED and the Alarm LED will flash, indicating that power is supplied to the system components which will automatically boot the COM. Please note that the boot sequence of the embedded COM  takes approximately 30 seconds. After full robotic services are established, the Status LED will turn solid on and the Alarms LED will turn off.
+The robotic arm is powered by a 12VDC 7 Amp Power Adapter, included with the Hekateros package. This adapter, which plugs into the base panel of the arm using a 2.5mm barrel connector jack, provides power to all of Hekateros’ systems. When the AC adapter is connected to Hekateros and supplying power, the green<sup>1</sup> Line Power LED (shown in the “Out Of The Box” figure) will illuminate. While this indicates that power is plugged in, no power is being supplied to the arm’s motors or embedded Computer on Module (COM). Power for the system components is switched on/off using the small, black Power Toggle (Rocker) Button located on the base panel.  When the Power Button is toggled on, the blue Status LED and the Alarm LED will flash, indicating that power is supplied to the system components which will automatically boot the COM. Please note that the boot sequence of the embedded COM  takes approximately 30 seconds. After full robotic services are established, the Status LED will turn solid on and the Alarms LED will turn off.
+
+***
+1. If the arm’s circuit breaker is broken, the Line Power LED will illuminate red. The circuit can be reset by pushing the Breaker Reset tab.
+
+## Operational Checkout
+The operational checkout will confirm that Hekateros has been properly setup and is ready for action. 
+
+### Power On
+When Hekateros is plugged in, ensure that the green Line Power LED on the base panel is illuminated, indicating that Hekateros is ready to be powered on. Next, toggle the black Power Button, applying power to the system. The the blue Status Power LED and Equipment Deck Alarm LED with flash, indicating the system is booting up (no service). When fully booted, the Status LED is solid blue while the Alarm LED is turned off.
+
 
 
 ## OLD OLD Prerequisites:
