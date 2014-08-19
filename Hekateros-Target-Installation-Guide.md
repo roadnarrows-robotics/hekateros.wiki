@@ -1,4 +1,4 @@
-### Preliminaries
+## Preliminaries
 <b>N.B. These instructions only apply to Hekateros 1.1 and 1.2 arms. All newer versions of the arm have the software update mechanisms pre-installed.</b>
 
 The Hekateros on-target processor is a Texas Instruments omap single core, 32-bit arm7 processor running Linaro. Linaro is the embedded version of Ubuntu.
@@ -6,13 +6,13 @@ The Hekateros on-target processor is a Texas Instruments omap single core, 32-bi
 * All commands below execute on target via a terminal window connected to the Hekateros console port or by an ssh window.
 * Software installation requires Hekateros to have network connectivity and DNS services.
 
-### Step One: Stop All Hekateros Services
+### &#9654; Step One: Stop All Hekateros Services
 ```bash
 sudo hek_service stop
 ```
 The red Alarm LED and the blue Status LED should begin to flash, indicating no robotic services.
 
-### Step Two: Install RoadNarrows System SDK Dependencies
+### &#9654; Step Two: Install RoadNarrows System SDK Dependencies
 RoadNarrows maintains a debian package repository for their core software libraries. 
 
 Add the RoadNarrows GPG public key using "apt-key add"
@@ -49,7 +49,7 @@ sudo rm /usr/local/lib/cmake/rnr/rnr-config.cmake
 sudo wget -P /usr/local/lib/cmake/rnr http://roadnarrows.com/distro/extras/rnr-config.cmake
 ```
 
-### Step Three: Installing the Hekateros ROS packages
+### &#9654; Step Three: Installing the Hekateros ROS packages
 
 Update to latest source:
 ``` bash
@@ -65,7 +65,7 @@ cd /opt/hekateros_ros
 rm -fr build/ devel/  # clean any state
 catkin_make
 ```
-### Step Four: Restart All Hekateros Services
+### &#9654; Step Four: Restart All Hekateros Services
 ```bash
 sudo hek_service start
 ```
