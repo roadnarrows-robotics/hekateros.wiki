@@ -3,13 +3,13 @@
 * Software upgrade requires Hekateros to have network connectivity and DNS services.
 * The software installation procedures must have completed. (Preloaded for Heketeros v1.3+)
 
-### Step One: Stop All Hekateros Services
+### &#9654; Step One: Stop All Hekateros Services
 ```bash
 sudo hek_service stop
 ```
 The red Alarm LED and the blue Status LED should begin to flash, indicating no robotic services.
 
-### Step Two: Update RoadNarrows System SDK Dependencies
+### &#9654; Step Two: Update RoadNarrows System SDK Dependencies
 RoadNarrows maintains a debian package repository for their core software libraries. 
 
 Install the required RoadNarrows packages
@@ -17,7 +17,7 @@ Install the required RoadNarrows packages
 sudo apt-get install rnr-hekateros-dev rnr-peripherals-dev
 ```
 
-### Step Three: Installing the Hekateros ROS packages
+### &#9654; Step Three: Installing the Hekateros ROS packages
 
 Update to latest source:
 ``` bash
@@ -32,7 +32,7 @@ Build the Hekateros ROS packages:
 cd /opt/hekateros_ros
 catkin_make
 ```
-### Step Four: Restart All Hekateros Services
+### &#9654; Step Four: Restart All Hekateros Services
 ```bash
 sudo hek_service start
 ```
