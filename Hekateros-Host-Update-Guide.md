@@ -1,7 +1,7 @@
-### Prerequisites
+## Prerequisites
 * The software installation procedures must have completed. (Preloaded for Heketeros v1.3+)
 
-### Step One: Update RoadNarrows System SDK Dependencies
+### &#9654; Step One: Update RoadNarrows System SDK Dependencies
 RoadNarrows maintains a debian package repository for their core software libraries. Depending on you Ubuntu configuration, the RoadNarrows System SDK packages may be semi-automatically install.
 
 Update the required RoadNarrows packages
@@ -9,7 +9,7 @@ Update the required RoadNarrows packages
 sudo apt-get install rnr-hekateros-dev rnr-peripherals-dev
 ```
 
-### Step Two: Installing the Hekateros ROS packages
+### &#9654; Step Two: Installing the Hekateros ROS packages
 
 Update to latest source:
 ``` bash
