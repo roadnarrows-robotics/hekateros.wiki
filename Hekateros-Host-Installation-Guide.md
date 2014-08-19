@@ -7,11 +7,11 @@ The Hekateros ROS packages are supported under Ubuntu Linux 12.04 (64 bit). Effe
 * [Setup Git](https://help.github.com/articles/set-up-git)
 * [linuxcommand.org](http://www.linuxcommand.org/)
 
-### Step One: Install Ubuntu 12.04 (64Bit)
+### &#9654; Step One: Install Ubuntu 12.04 (64-Bit)
 **Instructions for installing Ubuntu 12.04 (Long Term Support LTS) 64-Bit can be found here:**
   * [http://www.ubuntu.com/download/desktop](http://www.ubuntu.com/download/desktop) - (be sure to install the 64 bit version!)
 
-### Step Two: Install ROS (Groovy or newer)
+### &#9654; Step Two: Install ROS (Groovy or newer)
 **Instructions for installing ROS on you new Ubuntu System can be found here:**
   * [http://www.ros.org/wiki/groovy/Installation/Ubuntu](http://www.ros.org/wiki/groovy/Installation/Ubuntu)
 
@@ -47,7 +47,7 @@ echo "source /opt/ros/groovy/setup.bash" >> ~/.bashrc
 ```
 **Before moving on, please follow some of the [ROS Tutorials](http://www.ros.org/wiki/ROS/Tutorials).**
 
-### Step Three: Install RoadNarrows System SDK Dependencies
+### &#9654; Step Three: Install RoadNarrows System SDK Dependencies
 RoadNarrows maintains a debian package repository for their core software libraries. 
 
 Add the RoadNarrows GPG public key using "apt-key add"
@@ -90,7 +90,7 @@ sudo wget -P /usr/local/lib/cmake/rnr http://roadnarrows.com/distro/extras/rnr-c
 
 Finally - You are ready to install the Hekateros ROS packages!!!
 
-### Step Four: Installing the Hekateros ROS packages
+### &#9654; Step Four: Installing the Hekateros ROS packages
 We recommend overlaying the Hekateros ROS packages on your existing ROS installation using a catkin workspace (see [Catkin Tutorials](http://www.ros.org/wiki/catkin/Tutorials/)).
 
 Create a directory for your catkin workspace (for example in your home directory)
@@ -142,7 +142,7 @@ fi
 unset ros_base ros_ws
 ```
 
-### Step Five: Perform an Installation Sanity Check
+### &#9654; Step Five: Perform an Installation Sanity Check
 At this point, the Hekateros ROS packages should be installed, and your system should be configured. To verify, please run the hekateros_control sanity_check_installation script.
 
 Start the ROS master in a separate window:
