@@ -102,6 +102,23 @@ The operational checkout will confirm that Hekateros has been properly setup and
 ### Power On
 When Hekateros is plugged in, ensure that the green Line Power LED on the base panel is illuminated, indicating that Hekateros is ready to be powered on. Next, toggle the black Power Button, applying power to the system. The the blue Status Power LED and Equipment Deck Alarm LED with flash, indicating the system is booting up (no service). When fully booted, the Status LED is solid blue while the Alarm LED is turned off.
 
+### Hekateros System Configuration
+All commands in the following sections will either be executed on the Host Computer:
+```bash
+user@host$
+```
+or on the embedded Hekateros COM
+```bash
+robot@hekateros$
+```
+Users should have a basic understanding of Linux and the BASH command line before proceeding.
+
+All required processing may be run on the embedded COM, however it is highly recommended that a supporting Host Computer is used to offload the more computationally intensive tasks. 
+
+The Host Computer should be running Ubuntu 12.04 LTS and ROS Groovy for maximum software compatibility. Detailed system configuration for the Host computer may be found on the Hekateros github wiki here:
+
+[https://github.com/roadnarrows-robotics/hekateros/wiki/Intallation-Guide](https://github.com/roadnarrows-robotics/hekateros/wiki/Intallation-Guide)
+
 
 
 ## OLD OLD Prerequisites:
