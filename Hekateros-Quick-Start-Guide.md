@@ -115,11 +115,12 @@ Users should have a basic understanding of Linux and the BASH command line befor
 
 All required processing may be run on the embedded COM, however it is highly recommended that a supporting Host Computer is used to offload the more computationally intensive tasks. 
 
-The Host Computer should be running Ubuntu 12.04 LTS and ROS Groovy for maximum software compatibility. Detailed system configuration for the Host computer may be found on the Hekateros github wiki here:
+The Host Computer should be running Ubuntu 12.04 LTS and ROS Groovy for maximum software compatibility. Detailed system configuration for the Host computer may be found on the Hekateros github [wiki](https://github.com/roadnarrows-robotics/hekateros/wiki/) page: [Installation Guide](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Installation-Guide)
 
-[https://github.com/roadnarrows-robotics/hekateros/wiki/Intallation-Guide](https://github.com/roadnarrows-robotics/hekateros/wiki/Intallation-Guide)
+### Connecting to Hekateros
+The ROS software interface requires that either the Ethernet or WiFi connections are enabled. 
 
-
+A connection to the embedded COM on Hekateros can be made using the serial USB Console port (on the equipment deck), a hardwired Ethernet connection, or via a WiFi connection. 
 
 ## OLD OLD Prerequisites:
 Visit the [ROS Hekateros - Installation Guide](https://github.com/roadnarrows-robotics/hekateros/wiki/ROS-Hekateros-Installation-Guide) for detailed system configuration instructions.
