@@ -17,16 +17,16 @@ Hekateros also has Bluetooth and USB. Both can be configured, with work, as a ne
 <tr><td>/etc/wpa...</td><td>X</td></tr>
 </table>
 
+#### "Typical" Organization Network
+Although networks have many, often complex, configurations, the functional components depicted in the cartoon graphic below are typically present. The Hekateros default network configuration should allow plug-n-play within this network.
+![Typical Network](http://roadnarrows.com/distro/_res/images/hekateros/NetworkTypical.png)
+
 ## &#9733; Default Configuration
 By default, the Hekateros is configured with:
 * the WiFi interface disabled
 * the Ethernet interface automatically enabled
 * DHCP address assignment
 * the host name of _hekateros_.
-
-#### "Typical" Organization Network
-Although networks have many, often complex, configurations, the functional components depicted in the cartoon graphic below are typically present. The Hekateros default network configuration should allow plug-n-play within this network.
-![Typical Network](http://roadnarrows.com/distro/_res/images/hekateros/NetworkTypical.png)
 
 #### Default Interfaces File
 ```bash
@@ -35,6 +35,7 @@ auto eth0
 iface eth0 inet dhcp
 $
 ```
+
 ## &#10687; Configure for WiFi Managed
 ![WiFi Managed](http://roadnarrows.com/distro/_res/images/hekateros/HekaterosWiFiConnection.png)
 
