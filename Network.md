@@ -49,7 +49,7 @@ $
 ![Ethernet P2P](http://roadnarrows.com/distro/_res/images/hekateros/HekaterosWiredP2PConnectionViaLAN.png)
 
 ## &#10687; Configure for Standalone
-![Standalone](http://roadnarrows.com/distro/_res/images/hekateros/NetworkStandalone.png)
+![Standalone](http://roadnarrows.com/distro/_res/images/hekateros/HekaterosPos2.png)
 
 ## &#10687; Change Host Name
 ![Hekateros Red and Blue](http://roadnarrows.com/distro/_res/images/hekateros/hek_red_and_blue.png)
