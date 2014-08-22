@@ -35,9 +35,10 @@ auto eth0
 iface eth0 inet dhcp
 $
 ```
-##  &#10687; Configure for WiFi Managed
+## &#10687; Configure for WiFi Managed
 ![WiFi Managed](http://roadnarrows.com/distro/_res/images/hekateros/HekaterosWiFiConnection.png)
-### Configure WiFi security
+
+## &#10687; Configure WiFi security
 
 ## &#10687; Configure for WiFi Ad Hoc
 ![WiFi Ad Hoc](http://roadnarrows.com/distro/_res/images/hekateros/HekaterosWiFiAdHocConnection.png)
