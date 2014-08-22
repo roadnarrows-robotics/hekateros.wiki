@@ -40,10 +40,10 @@ $
 ### Configure WiFi security
 
 ## &#10687; Configure for WiFi Ad Hoc
-![WiFi Ad Hoc](http://roadnarrows.com/distro/_res/images/hekateros/NetworkWiFiAdHoc.png)
+![WiFi Ad Hoc](http://roadnarrows.com/distro/_res/images/hekateros/HekaterosWiFiAdHocConnection.png)
 
 ## &#10687; Configure for Ethernet Point to Point
-![Ethernet P2P](http://roadnarrows.com/distro/_res/images/hekateros/NetworkEthernetP2P.png)
+![Ethernet P2P](http://roadnarrows.com/distro/_res/images/hekateros/HekaterosWiredP2PConnectionViaLAN.png)
 
 ## &#10687; Configure for Standalone
 ![Standalone](http://roadnarrows.com/distro/_res/images/hekateros/NetworkStandalone.png)
