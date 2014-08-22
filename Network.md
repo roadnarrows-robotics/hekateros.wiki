@@ -35,7 +35,7 @@ iface eth0 inet dhcp
 $
 ```
 ###  &#10687; Configure for WiFi Infrastructure
-![WiFi Infrastructure](http://roadnarrows.com/distro/_res/images/hekateros/NetworkWiFiInfra.png)
+![WiFi Managed](http://roadnarrows.com/distro/_res/images/hekateros/HekaterosWiFiConnection.png)
 
 ### &#10687; Configure for WiFi Ad Hoc
 ![WiFi Ad Hoc](http://roadnarrows.com/distro/_res/images/hekateros/NetworkWiFiAdHoc.png)
