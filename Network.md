@@ -1,4 +1,4 @@
-## Overview
+# Overview
 Hekateros is designed to be networked. ROS requires some networking functions, even if the network is an internal, stand-alone network. Moreover, like all modern computing devices, software updates and new applications require Internet connection.
 
 Hekateros comes equipped with two network-ready interfaces:
@@ -7,7 +7,7 @@ Hekateros comes equipped with two network-ready interfaces:
 
 Hekateros also has Bluetooth and USB. Both can be configured, with work, as a network interface. Pero ¿por qué?
 
-## Configure Hekateros Networking
+# Configure Hekateros Networking
 #### Relevant Configuration Files
 <table>
 <tr><td>/etc/hostname</td><td>The computer network host name.</td></tr>
@@ -16,7 +16,8 @@ Hekateros also has Bluetooth and USB. Both can be configured, with work, as a ne
 <tr><td>/etc/network/interfaces</td><td>This file contains network interface configuration information.</td></tr>
 <tr><td>/etc/wpa...</td><td>X</td></tr>
 </table>
-### &#9733; Default Configuration
+
+## &#9733; Default Configuration
 By default, the Hekateros is configured with:
 * the WiFi interface disabled
 * the Ethernet interface automatically enabled
@@ -34,21 +35,20 @@ auto eth0
 iface eth0 inet dhcp
 $
 ```
-###  &#10687; Configure for WiFi Infrastructure
+##  &#10687; Configure for WiFi Managed
 ![WiFi Managed](http://roadnarrows.com/distro/_res/images/hekateros/HekaterosWiFiConnection.png)
-
-### &#10687; Configure for WiFi Ad Hoc
-![WiFi Ad Hoc](http://roadnarrows.com/distro/_res/images/hekateros/NetworkWiFiAdHoc.png)
-
 ### Configure WiFi security
 
-### &#10687; Configure for Ethernet Point to Point
+## &#10687; Configure for WiFi Ad Hoc
+![WiFi Ad Hoc](http://roadnarrows.com/distro/_res/images/hekateros/NetworkWiFiAdHoc.png)
+
+## &#10687; Configure for Ethernet Point to Point
 ![Ethernet P2P](http://roadnarrows.com/distro/_res/images/hekateros/NetworkEthernetP2P.png)
 
-### &#10687; Configure for Standalone
+## &#10687; Configure for Standalone
 ![Standalone](http://roadnarrows.com/distro/_res/images/hekateros/NetworkStandalone.png)
 
-### &#10687; Change Host Name
+## &#10687; Change Host Name
 ![Hekateros Red and Blue](http://roadnarrows.com/distro/_res/images/hekateros/hek_red_and_blue.png)
 
 Host names must be unique on a network. Assume you have two Hekateros (Hekaterii?) you wish to connect on the same (sub)network. One is red, the other blue in color, and you wish to change their host names to _hek-red_ and _hek-blue_, respectively.
