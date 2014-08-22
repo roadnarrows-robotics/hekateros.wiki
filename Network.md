@@ -22,6 +22,7 @@ Although networks have many, often complex, configurations, the functional compo
 ![Typical Network](http://roadnarrows.com/distro/_res/images/hekateros/NetworkTypical.png)
 
 ## &#9733; Default Configuration
+![Ethernet P2P](http://roadnarrows.com/distro/_res/images/hekateros/HekaterosWiredConnectionViaLAN.png)
 By default, the Hekateros is configured with:
 * the WiFi interface disabled
 * the Ethernet interface automatically enabled
