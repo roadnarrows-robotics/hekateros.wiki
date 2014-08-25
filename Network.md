@@ -23,6 +23,24 @@ Hekateros also has Bluetooth and USB. Both can be configured, with work, as a ne
 Although networks have many, often complex, configurations, the functional components depicted in the cartoon graphic below are typically present. The Hekateros default network configuration should allow plug-n-play within this network.
 ![Typical Network](http://roadnarrows.com/distro/_res/images/hekateros/NetworkTypical.png)
 
+#### Notation Conventions
+All commands in the following sections will either be executed on the client Hekateros host computer:
+```bash
+user@host$
+```
+or on the embedded Hekateros target COM via _ssh_:
+```bash
+robot@hekateros$
+```
+or on the embedded Hekateros target COM via the console port:
+```bash
+root@hekateros#
+```
+##### &#8658; Note
+The shell prompt strings are used to indicate which node the commands are to be executed. The actual prompts may differ. 
+##### &#8658; Note
+Users should have a basic understanding of Linux and the BASH command line before proceeding.
+
 ## &#9733; Default Configuration
 ![Ethernet DHCP](http://roadnarrows.com/distro/_res/images/hekateros/HekaterosWiredConnectionViaLAN.png)
 By default, the Hekateros is configured with:
@@ -34,7 +52,7 @@ By default, the Hekateros is configured with:
 #### Default Interfaces File
 On Hekateros:
 ```bash
-$ cat /etc/network/interfaces
+robot@hekateros$ cat /etc/network/interfaces
 auto eth0
 iface eth0 inet dhcp
 
@@ -42,7 +60,7 @@ iface eth0 inet dhcp
 #iface wlan0 inet dhcp
 #      pre-up wpa_supplicant -Dwext -iwlan0 -c/etc/wpa_supplicant.conf -B
 #      down killall wpa_supplicant
-$
+robot@hekateros$
 ```
 
 ## &#10687; Configure for WiFi Managed
@@ -55,11 +73,16 @@ $
 
 In the following example, the Hekateros and host client wireless LAN nodes will be configured as a ad-hoc network with static IP addressing.
 
-#### &#8658; Note
+##### &#8658; Note
 WiFi security is not possible in ad-hoc mode.
-#### &#8658; Note
+##### &#8658; Note
 DHCP is possible if the Hekateros host supports a DHCP server such as _dnsmasq_.
 
+### Target
+Make a backup of the interfaces file.
+```bash
+robot@hekateros
+```
 
 ## &#10687; Configure for Ethernet Point to Point
 ![Ethernet P2P](http://roadnarrows.com/distro/_res/images/hekateros/HekaterosWiredP2PConnectionViaLAN.png)
