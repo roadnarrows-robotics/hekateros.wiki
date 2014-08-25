@@ -23,18 +23,14 @@ Although networks have many, often complex, configurations, the functional compo
 </table>
 
 #### Notation Conventions
-All commands in the following sections will either be executed on the client Hekateros host computer:
+All commands in the following sections will either be executed on the Hekateros embedded target COM
+or on the Hekateros networked host client.
 ```bash
-user@host$
+robot@hekateros:~$       # target via ssh
+root@hekateros:~#        # target via console port
+user@host:~$             # host
 ```
-or on the embedded Hekateros target COM via _ssh_:
-```bash
-robot@hekateros:~$
-```
-or on the embedded Hekateros target COM via the console port:
-```bash
-root@hekateros:~#
-```
+
 ##### &#8658; Note
 The shell prompt strings are used to indicate which node the commands are to be executed. The actual prompts may differ. 
 ##### &#8658; Note
