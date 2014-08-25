@@ -62,8 +62,42 @@ robot@hekateros:~$
 
 ## &#10687; Configure for WiFi Managed
 ![WiFi Managed](http://roadnarrows.com/distro/_res/images/hekateros/HekaterosWiFiConnection.png)
-
-## &#10687; Configure WiFi security
+### 1. Save a backup of wpa_supplicant.conf file
+```bash
+root@hekateros:~# cp /etc/wpa_supplicant.conf /etc/wpa_supplicant.conf.sav
+```
+### 2. Write a configuration file for WPA security
+```bash
+root@hekateros:~# wpa_passphrase MYNETWORK PASSPHRASE  > /etc/wpa_supplicant.conf
+root@hekateros:~# sed -i 's/#//g' /etc/wpa_supplicant.conf
+```
+Where MYNETWORK is the SSID of your network and PASSPHRASE is the corresponding password.
+### 3. Modify the interfaces file
+```bash
+root@hekateros:~# vi /etc/network/interfaces
+# <contents of file>
+# uncomment/create the wlan0 stanza
+auto wlan0
+iface wlan0 inet dhcp
+      pre-up wpa_supplicant -Dwext -iwlan0 -c/etc/wpa_supplicant.conf -B
+      down killall wpa_supplicant
+# comment out the eth0 stanza
+# save quit
+root@hekateros:~#
+```
+### 4. Reboot
+```bash
+root@hekateros:~# reboot
+```
+### 5 Verify
+```bash
+user@host$ ping hek-red
+PING hekateros (w.x.y.z) 56(84) bytes of data.
+64 bytes from hekateros (w.x.y.z): icmp_req=1 ttl=64 time=0.050 ms
+...
+<CTRL-C>
+user@host$
+```
 
 ## &#10687; Configure for WiFi Ad Hoc
 ![WiFi Ad Hoc](http://roadnarrows.com/distro/_res/images/hekateros/HekaterosWiFiAdHocConnection.png)
@@ -117,6 +151,7 @@ iface wlan0 inet static
 # save quit
 user@host:~$
 ```
+Where MYNETWORK is the SSID of the Ad-Hoc WiFi network and 1 is the channel number.
 ### 3. Modify hosts file
 ##### Target: 
 ```bash
