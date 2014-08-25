@@ -14,7 +14,7 @@
  * [**WiFi Ad Hoc**](https://github.com/roadnarrows-robotics/hekateros/wiki/Network#-configure-for-wifi-ad-hoc)
  * [**Ethernet P2P**](https://github.com/roadnarrows-robotics/hekateros/wiki/Network#-configure-for-ethernet-point-to-point)
  * [**Standalone**](https://github.com/roadnarrows-robotics/hekateros/wiki/Network#-configure-for-standalone)
- * [**Change Host Name**](https://github.com/roadnarrows-robotics/hekateros/wiki/Network#-configure-host-name)
+ * [**Change Host Name**](https://github.com/roadnarrows-robotics/hekateros/wiki/Network#-change-host-name)
 * [**Calibration**](https://github.com/roadnarrows-robotics/hekateros/wiki/Calibration)
 * [**Teleoperation**](https://github.com/roadnarrows-robotics/hekateros/wiki/Teleoperation)
 * [**Hekateros ROS**](https://github.com/roadnarrows-robotics/hekateros/wiki/Robot-Operating-System)
