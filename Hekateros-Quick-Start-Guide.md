@@ -1,20 +1,25 @@
 <!-- ![Hekateros](http://www.roadnarrows.com/r-and-d/Hekateros/img/hek_git.png) -->
 
 # &#9785; This Page Is Incomplete
-
+***
 ![Hekateros Graphic Right](http://www.roadnarrows.com/distro/_res/images/hekateros/quickstart/HekaterosRight.png)
 <br>
 <br>
 <br>
 # Hekateros
 ## Quick User Guide v1.3.0
-### RoadNarrows Robotics
+### R O A D N A R R O W S &nbsp;&nbsp;&nbsp;&nbsp; R O B O T I C S
 ![Hekateros Logo](http://www.roadnarrows.com/distro/_res/images/hekateros/HekaterosLogo.png)
 <br>
 <br>
 <br>
 ![Hekateros Graphic Left](http://www.roadnarrows.com/distro/_res/images/hekateros/quickstart/HekaterosLeft.png)
+<br>
+<br>
+![RNLogo](http://www.roadnarrows.com/distro/_res/images/hekateros/RNLogo48.png)
+&copy;2014 RoadNarrows LLC
 
+***
 ## Legal
 ### Authors
 Robin Knight, Maurice Woods & Daniel Packard
@@ -30,10 +35,12 @@ Hekateros is a trademark of RoadNarrows LLC.
 The authors of this document have used their best efforts in preparing and validating the accuracy contained within. The authors and RoadNarrows Intelligent Systems make no warranty of any kind, expressed or implied, with regard to this documents accuracy. The authors and RoadNarrows LLC are not liable nor take any responsibility for any errors found in the document.
 RoadNarrows LLC reserves the right to make changes to this document at any time and without notice.
 
+***
 ## Warnings and Disclaimers
 BEFORE YOU BEGIN: Working with robotics and machinery involves powered, moving parts that can present hazards to users and observers of the robot. RoadNarrows LLC is not responsible for any injury or damages caused by the Hekateros Robotic Manipulator Arm nor by any component thereof.
 ![Hekateros Warnings](http://www.roadnarrows.com/distro/_res/images/hekateros/quickstart/HekaterosWarningLabelsAndIcons.png)
 
+***
 ## Contents
 * [Legal](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Quick-Start-Guide#legal)
 * [Warnings and Disclaimers](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Quick-Start-Guide#warnings-and-disclaimers)
@@ -45,6 +52,7 @@ BEFORE YOU BEGIN: Working with robotics and machinery involves powered, moving p
  * [Workspace Requirements](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Quick-Start-Guide#workspace-requirements)
  * [Power](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Quick-Start-Guide#power)
 
+***
 ## Introduction
 Congratulations! Let RoadNarrows be the first to thank you for purchasing a Hekateros Robotic Manipulator! This Quick User Guide will cover all that you need to get your new manipulator up and running. This guide includes a brief assembly overview, followed by instructions on how to setup an operating environment that we will use to introduce you to the Hekateros software and ROS development environment. Do not attempt to operate your Hekateros without understanding the material presented in this guide.
 
@@ -60,6 +68,7 @@ Your Hekateros manipulator has arrived in either a 4DOF (articulated planar arm)
 
 The following manual will discuss how to set up your Hekateros in an appropriate workspace configuration, how to get started with controlling and programming your Hekateros, and how to find support documentation from the RoadNarrows website.
 
+***
 ## Inventory
 Your new Hekateros will arrive packaged and pre-assembled, arranged in the following manner:
 ![Hekateros Inventory](http://www.roadnarrows.com/distro/_res/images/hekateros/quickstart/HekaterosLayoutInPackaging.png)
@@ -71,10 +80,12 @@ Your new Hekateros will arrive packaged and pre-assembled, arranged in the follo
 5. Cables (cables, wireless dongle, and USB Adapter)
 6. 12VDC 7Amp Power Adapter (120VAC NEMA wall plug)
 
+***
 ## Out of the Box
 Standard Hekateros models are available in 4DOF and 5DOF configurations. The figure below highlights the key hardware components and features of Hekateros:
 ![Hekateros Out Of The Box](http://www.roadnarrows.com/distro/_res/images/hekateros/quickstart/HekaterosPortsAndPhysicalOverview-1.3.png)
 
+***
 ## Installation
 ### Mounting
 Hekateros is built with a mounting plate to allow users to attach Hekateros to a wide variety of surfaces. Use the “Hekateros Base Mount Bolt Hole Pattern”, included in the Hekateros packaging, as a guide to drill appropriately spaced holes for mounting. Hekateros should be firmly mounted before any motions are initiated.
@@ -97,6 +108,7 @@ The robotic arm is powered by a 12VDC 7 Amp Power Adapter, included with the Hek
 ***
 1. If the arm’s circuit breaker is broken, the Line Power LED will illuminate red. The circuit can be reset by pushing the Breaker Reset tab.
 
+***
 ## Operational Checkout
 The operational checkout will confirm that Hekateros has been properly setup and is ready for action. 
 
