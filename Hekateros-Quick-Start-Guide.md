@@ -104,38 +104,58 @@ Annotated dimensions: Long (Short)
 ### Power
 The robotic arm is powered by a 12VDC 7 Amp Power Adapter, included with the Hekateros package. This adapter, which plugs into the base panel of the arm using a 2.5mm barrel connector jack, provides power to all of Hekateros’ systems. When the AC adapter is connected to Hekateros and supplying power, the green<sup>1</sup> Line Power LED (shown in the “Out Of The Box” figure) will illuminate. While this indicates that power is plugged in, no power is being supplied to the arm’s motors or embedded Computer on Module (COM). Power for the system components is switched on/off using the small, black Power Toggle (Rocker) Button located on the base panel.  When the Power Button is toggled on, the blue Status LED and the Alarm LED will flash, indicating that power is supplied to the system components which will automatically boot the COM. Please note that the boot sequence of the embedded COM  takes approximately 30 seconds. After full robotic services are established, the Status LED will turn solid on and the Alarms LED will turn off.
 
-***
+&#9135;&#9135;&#9135;&#9135;&#9135;
+
 1. If the arm’s circuit breaker is broken, the Line Power LED will illuminate red. The circuit can be reset by pushing the Breaker Reset tab.
 
 ***
 ## Operational Checkout
-The operational checkout will confirm that Hekateros has been properly setup and is ready for action. 
-
-### Power On
-When Hekateros is plugged in, ensure that the green Line Power LED on the base panel is illuminated, indicating that Hekateros is ready to be powered on. Next, toggle the black Power Button, applying power to the system. The the blue Status Power LED and Equipment Deck Alarm LED with flash, indicating the system is booting up (no service). When fully booted, the Status LED is solid blue while the Alarm LED is turned off.
-
-### Hekateros System Configuration
-All commands in the following sections will either be executed on the client Hekateros host computer:
+The operational checkout will confirm that Hekateros has been properly setup and is ready for action.
+ 
+#### Notation Conventions
+All commands in the following sections will either be executed on the Hekateros embedded target COM
+or on the Hekateros networked host client.
 ```bash
-user@host$
+robot@hekateros:~$       # target via ssh
+root@hekateros:~#        # target via console port
+user@host:~$             # host
 ```
-or on the embedded Hekateros target COM:
-```bash
-robot@hekateros$
-```
+
 ##### &#8658; Note
 The shell prompt strings are used to indicate which node the commands are to be executed. The actual prompts may differ. 
 ##### &#8658; Note
-Users should have a basic understanding of Linux and the BASH command line before proceeding.
+Users should have a basic understanding of Linux, _bash_ shell, and a text editor (e.g. _vi_) before proceeding.
 ##### &#8658; Note
 All required processing may be run on the embedded COM, however it is highly recommended that a supporting Host Computer is used to offload the more computationally intensive tasks. 
 ##### &#8658; Note
-The Host Computer should be running Ubuntu 12.04 LTS and ROS Groovy for maximum software compatibility. Detailed system configuration for the Host computer may be found on the Hekateros github [wiki](https://github.com/roadnarrows-robotics/hekateros/wiki/) page: [Installation Guide](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Installation-Guide)
+The Host Computer should be running Ubuntu 12.04 LTS and ROS Groovy for maximum software compatibility. Detailed system configuration for the Host computer may be found at the [Installation Guide](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Installation-Guide) page on the Hekateros github [wiki](https://github.com/roadnarrows-robotics/hekateros/wiki/).
+
+### Set Up Network
+The Hekateros is designed to work within a network. See the [Network](https://github.com/roadnarrows-robotics/hekateros/wiki/Network) page on the Hekateros github [wiki](https://github.com/roadnarrows-robotics/hekateros/wiki/) for extensive networking information and configuration options.
+
+If your Hekateros is to be installed in a "typical" network LAN, then plug one end of the provided Ethernet cable into the Hekateros RJ-45 port and the other end into your network infrastructure equipment, such as a router, switch, or hub.
+
+If you do not have a full-function Ethernet network, then skip this step.
+
+
+### Power On
+Plug in the barrel connector of the provided power adaptor to the Hekateros, and then connect the power adaptor AC plug to a power supply outlet. When plugged in, ensure that the green Line Power LED on the base panel is illuminated, indicating that Hekateros is ready to be powered on.
+
+Next, toggle the black Power Button, applying power to the system. The the blue Status Power LED and Equipment Deck Alarm LED with flash, indicating the system is booting up (no service). When fully booted, the Status LED is solid blue while the Alarm LED is turned off.
+##### &#8658; Note
+When no Ethernet network is present, it takes approximately an extra two minutes to boot up.
+ 
+### Hekateros Console
+
+### WiFi Managed Network
 
 ### Connecting to Hekateros
 The ROS software interface requires that either the Ethernet or WiFi connections are enabled. 
 
 A connection to the embedded COM on Hekateros can be made using the serial USB Console port (on the equipment deck), a hardwired Ethernet connection, or via a WiFi connection. 
+
+
+
 
 ## OLD OLD Prerequisites:
 Visit the [ROS Hekateros - Installation Guide](https://github.com/roadnarrows-robotics/hekateros/wiki/ROS-Hekateros-Installation-Guide) for detailed system configuration instructions.
