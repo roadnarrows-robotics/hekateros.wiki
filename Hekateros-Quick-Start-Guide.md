@@ -8,7 +8,8 @@
 <br>
 # Hekateros
 ## Quick User Guide v1.3.0
-#### RoadNarrows Robotics
+### RoadNarrows Robotics
+![Hekateros Logo](http://www.roadnarrows.com/distro/_res/images/hekateros/HekaterosLogo.png)
 <br>
 <br>
 <br>
