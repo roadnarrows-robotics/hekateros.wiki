@@ -9,7 +9,7 @@
 * [**Console**](https://github.com/roadnarrows-robotics/hekateros/wiki/USB-Console)
 * [**Network**](https://github.com/roadnarrows-robotics/hekateros/wiki/Network)
  * [**Default Configuration**](https://github.com/roadnarrows-robotics/hekateros/wiki/Network#-default-configuration)
- * [**Configure for WiFi Managed**](https://github.com/roadnarrows-robotics/hekateros/wiki/Network#-configure-for-wifi-managed)
+ * [**WiFi Managed**](https://github.com/roadnarrows-robotics/hekateros/wiki/Network#-configure-for-wifi-managed)
  * [**WiFi Security**](https://github.com/roadnarrows-robotics/hekateros/wiki/Network#-configure-wifi-security)
  * [**WiFi Ad Hoc**](https://github.com/roadnarrows-robotics/hekateros/wiki/Network#-configure-for-wifi-ad-hoc)
  * [**Ethernet P2P**](https://github.com/roadnarrows-robotics/hekateros/wiki/Network#-configure-for-ethernet-point-to-point)
