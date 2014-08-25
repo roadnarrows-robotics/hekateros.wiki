@@ -32,7 +32,7 @@ user@host:~$             # host
 ##### &#8658; Note
 The shell prompt strings are used to indicate which node the commands are to be executed. The actual prompts may differ. 
 ##### &#8658; Note
-Users should have a basic understanding of Linux and the BASH command line before proceeding.
+Users should have a basic understanding of Linux, _bash_ shell, and a text editor (e.g. _vi_) before proceeding.
 
 ***
 ## &#9733; Default Configuration
