@@ -14,9 +14,9 @@ Hekateros also has Bluetooth and USB. Both can be configured, with work, as a ne
 <table>
 <tr><td>/etc/hostname</td><td>The computer network host name.</td></tr>
 <tr><td>/etc/hosts</td><td>The hosts file contains host name to address mappings. Usually these mapping preempt DNS look up.</td></tr>
-<tr><td>/etc/dhclient/dhclient.conf</td><td>DHCP client configuration file</td></tr>
+<tr><td>/etc/dhcp/dhclient.conf</td><td>DHCP client configuration file.</td></tr>
 <tr><td>/etc/network/interfaces</td><td>This file contains network interface configuration information.</td></tr>
-<tr><td>/etc/wpa...</td><td>X</td></tr>
+<tr><td>/etc/wpa_supplicant.conf</td><td>Configuration file for <em>wpa_supplicant</em> - the WiFi Protected Access security client.</td></tr>
 </table>
 
 #### "Typical" Organization Network
@@ -36,6 +36,11 @@ By default, the Hekateros is configured with:
 $ cat /etc/network/interfaces
 auto eth0
 iface eth0 inet dhcp
+
+#auto wlan0
+#iface wlan0 inet dhcp
+#      pre-up wpa_supplicant -Dwext -iwlan0 -c/etc/wpa_supplicant.conf -B
+#      down killall wpa_supplicant
 $
 ```
 
@@ -46,6 +51,9 @@ $
 
 ## &#10687; Configure for WiFi Ad Hoc
 ![WiFi Ad Hoc](http://roadnarrows.com/distro/_res/images/hekateros/HekaterosWiFiAdHocConnection.png)
+Note: WiFi security is not possible in ad-hoc mode.
+
+In the following examples, the target Hekateros and host client two wireless LAN clients will be configured as ad-hoc network with static IP addressing.
 
 ## &#10687; Configure for Ethernet Point to Point
 ![Ethernet P2P](http://roadnarrows.com/distro/_res/images/hekateros/HekaterosWiredP2PConnectionViaLAN.png)
