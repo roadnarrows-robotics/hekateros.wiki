@@ -9,7 +9,6 @@
 # Hekateros
 ## Quick User Guide v1.3.0
 ### R O A D N A R R O W S &nbsp;&nbsp;&nbsp;&nbsp; R O B O T I C S
-![Hekateros Logo](http://www.roadnarrows.com/distro/_res/images/hekateros/HekaterosLogo.png)
 <br>
 <br>
 <br>
@@ -54,7 +53,7 @@ BEFORE YOU BEGIN: Working with robotics and machinery involves powered, moving p
 
 ***
 ## Introduction
-Congratulations! Let RoadNarrows be the first to thank you for purchasing a Hekateros Robotic Manipulator! This Quick User Guide will cover all that you need to get your new manipulator up and running. This guide includes a brief assembly overview, followed by instructions on how to setup an operating environment that we will use to introduce you to the Hekateros software and ROS development environment. Do not attempt to operate your Hekateros without understanding the material presented in this guide.
+Congratulations! Let RoadNarrows be the first to thank you for purchasing a Hekateros Robotic Manipulator! This Quick User Guide will cover all that you need to get your new manipulator up and running. This guide includes a brief assembly overview, followed by instructions on how to setup an operating environment that we will use to introduce you to the Hekateros software and ROS development environment. Do not attempt to operate your Hekateros without understanding the material presented in this guide. 
 
 More detailed documentation is available online at: 
 * http://www.roadnarrows.com/Hekateros
@@ -62,7 +61,7 @@ More detailed documentation is available online at:
 * http://www.roadnarrows-store.com/manufacturers/roadnarrows/hekateros-arm.html
 
 ### What is a “Hekateros”?
-Hekateros is a family of robotic manipulators designed for research and light-industrial applications. Named after the Greek word “hekateris” - a dance of swiftly moving hands - Hekateros is a reliable and extensible robot made to meet your lab’s research needs.
+![Hekateros Logo](http://www.roadnarrows.com/distro/_res/images/hekateros/icon_hek_logo.png) Hekateros is a family of robotic manipulators designed for research and light-industrial applications.  Named after the Greek word “hekateris” - a dance of swiftly moving hands - Hekateros is a reliable and extensible robot made to meet your lab’s research needs.
 
 Your Hekateros manipulator has arrived in either a 4DOF (articulated planar arm) or 5DOF (articulated planar arm + rotating base) configuration and may have “long”, “short”, or custom-sized linkage lengths. Hekateros platforms are ideal for applications and research in robotic control systems, visual-servoing, machine intelligence, artistic installments, and light-manufacturing.
 
