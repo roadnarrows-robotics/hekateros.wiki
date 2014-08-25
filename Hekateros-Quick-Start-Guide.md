@@ -104,11 +104,11 @@ The operational checkout will confirm that Hekateros has been properly setup and
 When Hekateros is plugged in, ensure that the green Line Power LED on the base panel is illuminated, indicating that Hekateros is ready to be powered on. Next, toggle the black Power Button, applying power to the system. The the blue Status Power LED and Equipment Deck Alarm LED with flash, indicating the system is booting up (no service). When fully booted, the Status LED is solid blue while the Alarm LED is turned off.
 
 ### Hekateros System Configuration
-All commands in the following sections will either be executed on the Host Computer:
+All commands in the following sections will either be executed on the Hekateros Host Computer:
 ```bash
 user@host$
 ```
-or on the embedded Hekateros COM
+or on the embedded Hekateros Target COM:
 ```bash
 robot@hekateros$
 ```
