@@ -1,5 +1,3 @@
-# &#9785; This Page Is Incomplete
-
 # Overview
 Hekateros is designed to be networked. ROS requires some networking functions, even if the network is an internal, stand-alone network. Moreover, like all modern computing devices, software updates and new applications require Internet connection.
 
