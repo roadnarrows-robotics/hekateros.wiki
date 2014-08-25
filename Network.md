@@ -36,6 +36,7 @@ The shell prompt strings are used to indicate which node the commands are to be 
 ##### &#8658; Note
 Users should have a basic understanding of Linux and the BASH command line before proceeding.
 
+***
 ## &#9733; Default Configuration
 ![Ethernet DHCP](http://roadnarrows.com/distro/_res/images/hekateros/HekaterosWiredConnectionViaLAN.png)
 By default, the Hekateros is configured with:
@@ -60,6 +61,7 @@ iface eth0 inet dhcp
 robot@hekateros:~$
 ```
 
+***
 ## &#10687; Configure for WiFi Managed
 ![WiFi Managed](http://roadnarrows.com/distro/_res/images/hekateros/HekaterosWiFiConnection.png)
 ### 1. Save a backup of wpa_supplicant.conf file
@@ -99,11 +101,14 @@ PING hekateros (w.x.y.z) 56(84) bytes of data.
 user@host$
 ```
 
+***
 ## &#10687; Configure for WiFi Ad Hoc
 ![WiFi Ad Hoc](http://roadnarrows.com/distro/_res/images/hekateros/HekaterosWiFiAdHocConnection.png)
 
 In the following example, the Hekateros and host client wireless LAN nodes will be configured as a ad-hoc network with static IP addressing.
 
+##### &#8658; Note
+Target software updates are not possible unless the host provides DNS and gateway services.
 ##### &#8658; Note
 WiFi security is not possible in ad-hoc mode.
 ##### &#8658; Note
@@ -179,8 +184,102 @@ root@hekateros:~# ifup wlan0
 ```
 ##### Host:
 ```bash
-user@host:~$ ifdown wlan0
-user@host:~$ ifup wlan0
+user@host:~$ sudo ifdown wlan0
+user@host:~$ sudo ifup wlan0
+```
+### 5. Verify***
+##### Target:
+```bash
+root@hekateros:~$ ping host
+PING host (192.168.1.1) 56(84) bytes of data.
+64 bytes from host (192.168.1.1): icmp_req=1 ttl=64 time=0.050 ms
+...
+<CTRL-C>
+root@hekateros:~#
+```
+##### Host:
+```bash
+user@host:~$ ping hekateros
+PING hekateros (192.168.1.2) 56(84) bytes of data.
+64 bytes from hekateros (192.168.1.2): icmp_req=1 ttl=64 time=0.050 ms
+...
+<CTRL-C>
+user@host:~$
+```
+
+***
+## &#10687; Configure for Ethernet Point to Point
+![Ethernet P2P](http://roadnarrows.com/distro/_res/images/hekateros/HekaterosWiredP2PConnectionViaLAN.png)
+
+##### &#8658; Note
+Target software updates are not possible unless the host provides DNS and gateway services.
+
+### 1. Save a backup of interfaces file
+##### Target:
+```bash
+root@hekateros:~# cp /etc/network/interfaces /etc/network/interfaces.sav
+```
+##### Host:
+```bash
+user@host:~$ sudo cp /etc/network/interfaces /etc/network/interfaces.sav
+```
+### 2. Modify interfaces file
+##### Target:
+```bash
+root@hekateros:~# vi /etc/network/interfaces
+# <contents of file>
+# comment out the existing eth0 and wlan0 stanzas
+# add the following stanza
+auto eth0
+iface eth0 inet static
+    address 192.168.1.2
+    netmask 255.255.255.0
+# save quit
+root@hekateros:~#
+```
+##### Host:
+```bash
+user@host:~$ sudo vi /etc/network/interfaces
+# <contents of file>
+# comment out the existing eth0 and wlan0 stanzas
+# add the following stanza
+auto eth0
+iface eth0 inet static
+    address 192.168.1.1
+    netmask 255.255.255.0
+# save quit
+user@host:~$
+```
+### 3. Modify hosts file
+##### Target: ***
+```bash
+root@hekateros:~# vi /etc/hosts
+# <contents of file>
+# append/modify lines
+192.168.1.1    host
+192.168.1.2    hekateros
+# save quit
+root@hekateros:~#
+```
+##### Host: ***
+```bash
+user@host:~# sudo vi /etc/hosts
+# <contents of file>
+# append/modify lines
+192.168.1.1    host
+192.168.1.2    hekateros
+# save quit
+user@root:~$
+```
+### 4. Reset the WiFi interface
+##### Target:
+```bash
+root@hekateros:~# reboot
+```
+##### Host:
+```bash
+user@host:~$ sudo ifdown wlan0
+user@host:~$ sudo ifup wlan0
 ```
 ### 5. Verify
 ##### Target:
@@ -202,12 +301,59 @@ PING hekateros (192.168.1.2) 56(84) bytes of data.
 user@host:~$
 ```
 
-## &#10687; Configure for Ethernet Point to Point
-![Ethernet P2P](http://roadnarrows.com/distro/_res/images/hekateros/HekaterosWiredP2PConnectionViaLAN.png)
-
+***
 ## &#10687; Configure for Standalone
 ![Standalone](http://roadnarrows.com/distro/_res/images/hekateros/HekaterosPos2.png)
 
+##### &#8658; Note
+Only console access is possible in standalone mode.
+
+##### &#8658; Note
+Target software updates are not possible unless the host provides DNS and gateway services.
+
+### 1. Save a backup of interfaces file
+```bash
+root@hekateros:~# cp /etc/network/interfaces /etc/network/interfaces.sav
+```
+### 2. Modify interfaces file
+```bash
+root@hekateros:~# vi /etc/network/interfaces
+# <contents of file>
+# comment out the existing eth0 and wlan0 stanzas
+# add the following stanza
+auto eth0
+iface eth0 inet static
+    address 192.168.1.1
+    netmask 255.255.255.0
+# save quit
+root@hekateros:~#
+```
+### 3. Modify hosts file
+##### Target: ***
+```bash
+root@hekateros:~# vi /etc/hosts
+# <contents of file>
+# append/modify line
+192.168.1.2    hekateros
+# save quit
+root@hekateros:~#
+```
+### 4. Reboot
+##### Target:
+```bash
+root@hekateros:~# reboot
+```
+### 5. Verify
+```bash
+root@hekateros:~$ ping hekateros
+PING host (127.0.1.1) 56(84) bytes of data.
+64 bytes from host (127.0.1.1): icmp_req=1 ttl=64 time=0.122 ms
+...
+<CTRL-C>
+root@hekateros:~#
+```
+
+***
 ## &#10687; Change Host Name
 ![Hekateros Red and Blue](http://roadnarrows.com/distro/_res/images/hekateros/HekaterosRedAndBlue.png)
 
@@ -255,6 +401,7 @@ user@host$
 ### Blue Hekateros
 Repeat steps as listed for Red Hekateros, replacing the string "hek-red" with "hek-blue".
 
+***
 ## Networking 101
 _Become that sysadmin you always wanted to be._
 #### IP
