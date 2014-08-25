@@ -32,6 +32,7 @@ By default, the Hekateros is configured with:
 * the host name of _hekateros_.
 
 #### Default Interfaces File
+On Hekateros:
 ```bash
 $ cat /etc/network/interfaces
 auto eth0
@@ -51,9 +52,14 @@ $
 
 ## &#10687; Configure for WiFi Ad Hoc
 ![WiFi Ad Hoc](http://roadnarrows.com/distro/_res/images/hekateros/HekaterosWiFiAdHocConnection.png)
-Note: WiFi security is not possible in ad-hoc mode.
 
-In the following examples, the target Hekateros and host client two wireless LAN clients will be configured as ad-hoc network with static IP addressing.
+In the following example, the Hekateros and host client wireless LAN nodes will be configured as a ad-hoc network with static IP addressing.
+
+#### &#8658; Note
+WiFi security is not possible in ad-hoc mode.
+#### &#8658; Note
+DHCP is possible if the Hekateros host supports a DHCP server such as _dnsmasq_.
+
 
 ## &#10687; Configure for Ethernet Point to Point
 ![Ethernet P2P](http://roadnarrows.com/distro/_res/images/hekateros/HekaterosWiredP2PConnectionViaLAN.png)
