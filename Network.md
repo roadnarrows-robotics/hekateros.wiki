@@ -249,7 +249,7 @@ iface eth0 inet static
 user@host:~$
 ```
 ### 3. Modify hosts file
-##### Target: ***
+##### Target:
 ```bash
 root@hekateros:~# vi /etc/hosts
 # <contents of file>
@@ -259,7 +259,7 @@ root@hekateros:~# vi /etc/hosts
 # save quit
 root@hekateros:~#
 ```
-##### Host: ***
+##### Host:
 ```bash
 user@host:~# sudo vi /etc/hosts
 # <contents of file>
@@ -327,7 +327,7 @@ iface eth0 inet static
 root@hekateros:~#
 ```
 ### 3. Modify hosts file
-##### Target: ***
+##### Target:
 ```bash
 root@hekateros:~# vi /etc/hosts
 # <contents of file>
