@@ -133,17 +133,17 @@ The Host Computer should be running Ubuntu 12.04 LTS and ROS Groovy for maximum 
 ### Set Up Network
 The Hekateros is designed to work within a network. See the [Network](https://github.com/roadnarrows-robotics/hekateros/wiki/Network) page on the Hekateros github [wiki](https://github.com/roadnarrows-robotics/hekateros/wiki/) for extensive networking information and configuration options.
 
-If your Hekateros is to be installed in a "typical" network LAN, then plug one end of the provided Ethernet cable into the Hekateros RJ-45 port and the other end into your network infrastructure equipment, such as a router, switch, or hub.
+If your Hekateros is to be installed in a "typical" Ethernet LAN, then plug one end of the provided Ethernet cable into the Hekateros RJ-45 port and the other end into your network infrastructure equipment, such as a router, switch, or hub.
 
 If you do not have a full-function Ethernet network, then skip this step.
 
 
 ### Power On
-Plug in the barrel connector of the provided power adaptor to the Hekateros, and then connect the power adaptor AC plug to a power supply outlet. When plugged in, ensure that the green Line Power LED on the base panel is illuminated, indicating that Hekateros is ready to be powered on.
+Plug in the barrel connector of the provided power adaptor into the Hekateros, and then connect the power adaptor AC plug into a power supply outlet. When plugged in, ensure that the green Line Power LED on the base panel is illuminated, indicating that Hekateros is ready to be powered on.
 
 Next, toggle the black Power Button, applying power to the system. The the blue Status Power LED and Equipment Deck Alarm LED with flash, indicating the system is booting up (no service). When fully booted, the Status LED is solid blue while the Alarm LED is turned off.
 ##### &#8658; Note
-When no Ethernet network is present, it takes approximately an extra two minutes to boot up.
+When no Ethernet network is present, it will take approximately two extra minutes to boot.
  
 ### Hekateros Console
 
