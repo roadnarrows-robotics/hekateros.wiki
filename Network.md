@@ -185,7 +185,7 @@ root@hekateros:~# ifup wlan0
 user@host:~$ sudo ifdown wlan0
 user@host:~$ sudo ifup wlan0
 ```
-### 5. Verify***
+### 5. Verify
 ##### Target:
 ```bash
 root@hekateros:~$ ping host
