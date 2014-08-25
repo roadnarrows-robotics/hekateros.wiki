@@ -130,13 +130,14 @@ All required processing may be run on the embedded COM, however it is highly rec
 ##### &#8658; Note
 The Host Computer should be running Ubuntu 12.04 LTS and ROS Groovy for maximum software compatibility. Detailed system configuration for the Host computer may be found at the [Installation Guide](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Installation-Guide) page on the Hekateros github [wiki](https://github.com/roadnarrows-robotics/hekateros/wiki/).
 
-### Set Up Network
-The Hekateros is designed to work within a network. See the [Network](https://github.com/roadnarrows-robotics/hekateros/wiki/Network) page on the Hekateros github [wiki](https://github.com/roadnarrows-robotics/hekateros/wiki/) for extensive networking information and configuration options.
+### Ethernet Connection
 
-If your Hekateros is to be installed in a "typical" Ethernet LAN, then plug one end of the provided Ethernet cable into the Hekateros RJ-45 port and the other end into your network infrastructure equipment, such as a router, switch, or hub.
+Hekateros is configured to use DHCP and DNS for a default Ethernet connection. If these services are available on your network (and they should be available in most default configurations), Hekateros will appear on the network under the hostname _hekateros_. Connect Hekateros to your Ethernet infrastructure equipment such as a router, switch, or hub, as shown in the following diagram:
+![Ethernet DHCP](http://roadnarrows.com/distro/_res/images/hekateros/HekaterosWiredConnectionViaLAN.png)
+
+See the [Network](https://github.com/roadnarrows-robotics/hekateros/wiki/Network) page on the Hekateros github [wiki](https://github.com/roadnarrows-robotics/hekateros/wiki/) for extensive networking information and configuration options.
 
 If you do not have a full-function Ethernet network, then skip this step.
-
 
 ### Power On
 Plug in the barrel connector of the provided power adaptor into the Hekateros, and then connect the power adaptor AC plug into a power supply outlet. When plugged in, ensure that the green Line Power LED on the base panel is illuminated, indicating that Hekateros is ready to be powered on.
@@ -160,7 +161,9 @@ root@hekateros:~#
 ```
 To terminate the picocom session use the control sequence: **ctrl-A + ctrl-X.**
 
-### WiFi Managed Network
+### WiFi
+These instructions should work well for many default wireless network configurations. 
+To enable your WiFi connection, log in to the embedded COM using the console port.
 
 ### Connecting to Hekateros
 The ROS software interface requires that either the Ethernet or WiFi connections are enabled. 
