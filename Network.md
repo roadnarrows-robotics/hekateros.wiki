@@ -10,6 +10,9 @@ Hekateros comes equipped with two network-ready interfaces:
 Hekateros also has Bluetooth and USB. Both can be configured, with work, as a network interface. Pero ¿por qué?
 
 # Configure Hekateros Networking
+#### "Typical" Organization Network
+Although networks have many, often complex, configurations, the functional components depicted in the cartoon graphic below are typically present. The Hekateros default network configuration should allow plug-n-play within this network.
+![Typical Network](http://roadnarrows.com/distro/_res/images/hekateros/NetworkTypical.png)
 #### Relevant Configuration Files
 <table>
 <tr><td>/etc/hostname</td><td>The computer network host name.</td></tr>
@@ -19,10 +22,6 @@ Hekateros also has Bluetooth and USB. Both can be configured, with work, as a ne
 <tr><td>/etc/wpa_supplicant.conf</td><td>Configuration file for <em>wpa_supplicant</em> - the WiFi Protected Access security client.</td></tr>
 </table>
 
-#### "Typical" Organization Network
-Although networks have many, often complex, configurations, the functional components depicted in the cartoon graphic below are typically present. The Hekateros default network configuration should allow plug-n-play within this network.
-![Typical Network](http://roadnarrows.com/distro/_res/images/hekateros/NetworkTypical.png)
-
 #### Notation Conventions
 All commands in the following sections will either be executed on the client Hekateros host computer:
 ```bash
@@ -30,11 +29,11 @@ user@host$
 ```
 or on the embedded Hekateros target COM via _ssh_:
 ```bash
-robot@hekateros$
+robot@hekateros:~$
 ```
 or on the embedded Hekateros target COM via the console port:
 ```bash
-root@hekateros#
+root@hekateros:~#
 ```
 ##### &#8658; Note
 The shell prompt strings are used to indicate which node the commands are to be executed. The actual prompts may differ. 
@@ -50,9 +49,11 @@ By default, the Hekateros is configured with:
 * the host name of _hekateros_.
 
 #### Default Interfaces File
-On Hekateros:
 ```bash
-robot@hekateros$ cat /etc/network/interfaces
+robot@hekateros:~$ cat /etc/network/interfaces
+# interfaces(5) file used by ifup(8) and ifdown(8)
+#allow-hotplug wlan0
+
 auto eth0
 iface eth0 inet dhcp
 
@@ -60,7 +61,7 @@ iface eth0 inet dhcp
 #iface wlan0 inet dhcp
 #      pre-up wpa_supplicant -Dwext -iwlan0 -c/etc/wpa_supplicant.conf -B
 #      down killall wpa_supplicant
-robot@hekateros$
+robot@hekateros:~$
 ```
 
 ## &#10687; Configure for WiFi Managed
@@ -78,10 +79,96 @@ WiFi security is not possible in ad-hoc mode.
 ##### &#8658; Note
 DHCP is possible if the Hekateros host supports a DHCP server such as _dnsmasq_.
 
-### Target
-Make a backup of the interfaces file.
+### 1. Save a backup of interfaces file
+##### Target:
 ```bash
-robot@hekateros
+root@hekateros:~# cp /etc/network/interfaces /etc/network/interfaces.sav
+```
+##### Host:
+```bash
+user@host:~$ sudo cp /etc/network/interfaces /etc/network/interfaces.sav
+```
+### 2. Modify interfaces file
+##### Target:
+```bash
+root@hekateros:~# vi /etc/network/interfaces
+# <contents of file>
+# comment out the existing eth0 and wlan0 stanzas
+# add the following stanza
+auto wlan0
+iface wlan0 inet static
+    address 192.168.1.2
+    netmask 255.255.255.0
+    wireless-channel 1
+    wireless-essid MYNETWORK
+    wireless-mode ad-hoc
+# save quit
+root@hekateros:~#
+```
+##### Host:
+```bash
+user@host:~$ sudo vi /etc/network/interfaces
+# <contents of file>
+# comment out the existing eth0 and wlan0 stanzas
+# add the following stanza
+auto wlan0
+iface wlan0 inet static
+    address 192.168.1.1
+    netmask 255.255.255.0
+    wireless-channel 1
+    wireless-essid MYNETWORK
+    wireless-mode ad-hoc
+# save quit
+user@host:~$
+```
+### 3. Modify hosts file
+##### Target: 
+```bash
+root@hekateros:~# vi /etc/hosts
+# <contents of file>
+# append/modify line
+192.168.1.1    host
+# save quit
+root@hekateros:~#
+```
+##### Host: 
+```bash
+user@host:~# sudo vi /etc/hosts
+# <contents of file>
+# append/modify line
+192.168.1.2    hekateros
+# save quit
+user@root:~$
+```
+### 4. Raise the WiFi interface
+##### Target:
+```bash
+root@hekateros:~# ifdown wlan0
+root@hekateros:~# ifup wlan0
+```
+##### Host:
+```bash
+user@host:~$ ifdown wlan0
+user@host:~$ ifup wlan0
+```
+### 5. Verify
+##### Target:
+```bash
+root@hekateros:~$ ping host
+PING host (192.168.1.1) 56(84) bytes of data.
+64 bytes from host (192.168.1.1): icmp_req=1 ttl=64 time=0.050 ms
+...
+<CTRL-C>
+root@hekateros:~#
+```
+##### Host:
+```bash
+user@host:~$ ping hekateros
+PING hekateros (192.168.1.2) 56(84) bytes of data.
+64 bytes from hekateros (192.168.1.2): icmp_req=1 ttl=64 time=0.050 ms
+...
+<CTRL-C>
+user@host:~$
 ```
 
 ## &#10687; Configure for Ethernet Point to Point
@@ -96,42 +183,45 @@ robot@hekateros
 Host names must be unique on a network. Assume you have two Hekateros (Hekaterii?) you wish to connect on the same (sub)network. One is red, the other blue in color, and you wish to change their host names to _hek-red_ and _hek-blue_, respectively.
 There are two files per Hekateros that require editing.
 
-#### Red Hekateros
-##### 1. hostname
+### Red Hekateros
+### 1. Modify hostname file
 ```bash
-$ cat /etc/hostname
+robot@hekateros:~$ cat /etc/hostname
 hekateros
-$ sudo echo "hek-red" >/etc/hostname
-$ cat /etc/hostname
+robot@hekateros:~$ sudo echo "hek-red" >/etc/hostname
+robot@hekateros:~$ cat /etc/hostname
 hek-red
-$
+robot@hekateros:~$
 ```
-##### 2. dhclient.conf
+### 2. Save a backup of dhclient.conf file
 ```bash
-$ sudo vi /etc/dhclient/dhclient.conf
+robot@hekateros:~$ sudo cp /etc/dhcp/dhclient.conf /etc/dhclient/dhclient.conf.sav
+```
+### 3. Modify dhclient.conf file
+```bash
+robot@hekateros:~$ sudo vi /etc/dhcp/dhclient.conf
 <contents of file>
 # find entry host-name
 send host-name "hekateros";
 # change to
 send host-name "hek-red";
 # save quit
-$
+robot@hekateros:~$
 ```
-##### 3. Reboot
+### 4. Reboot
 ```bash
-$ reboot
+robot@hekateros:~$ sudo reboot
 ```
-
-##### 4. Verify
+### 5. Verify
 ```bash
-$ ping hek-red
+user@host$ ping hek-red
 PING hek-red (w.x.y.z) 56(84) bytes of data.
 64 bytes from hek-red (w.x.y.z): icmp_req=1 ttl=64 time=0.050 ms
 ...
 <CTRL-C>
-$
+user@host$
 ```
-#### Blue Hekateros
+### Blue Hekateros
 Repeat steps as listed for Red Hekateros, replacing the string "hek-red" with "hek-blue".
 
 ## Networking 101
