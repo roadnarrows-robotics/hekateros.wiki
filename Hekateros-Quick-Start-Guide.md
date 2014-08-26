@@ -55,7 +55,7 @@ BEFORE YOU BEGIN: Working with robotics and machinery involves powered, moving p
   * [Powering On](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Quick-Start-Guide#powering-on)
   * [Console](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Quick-Start-Guide#console)
   * [WiFi](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Quick-Start-Guide#wifi)
-  * [Confirm Connectivity](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Quick-Start-Guide#confirm-connectiviity)
+  * [Confirm Connectivity](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Quick-Start-Guide#confirm-connectivity)
   * [Using Hekateros ROS](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Quick-Start-Guide#using-hekateros-ros)
     * [Hekateros Panel Graphical Interface](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Quick-Start-Guide#hekateros-panel-graphical-interface)
     * [Hekateros Teleoperation](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Quick-Start-Guide#hekateros-teleoperation)
@@ -339,7 +339,32 @@ Wait for the COM to halt fully. This should take about 30s.
 
 Then toggle the Power Button to the off position. Only the green Power LED should be illuminating.
 
+***
+## Troubleshooting 
+### LED Diagnosis
+Several LEDs can be used to signal various problems.
 
+#### Line Power LED
+![Off](http://www.roadnarrows.com/distro/_res/images/hekateros/icon_led_dark_16.png)![spacer](http://www.roadnarrows.com/distro/_res/images/hekateros/spacer_16.png) Off: No input power is supplied. Check Power connection.
+
+![Green](http://www.roadnarrows.com/distro/_res/images/hekateros/icon_led_green_16.png)![spacer](http://www.roadnarrows.com/distro/_res/images/hekateros/spacer_16.png) Green: Power is being supplied.
+
+![Red](http://www.roadnarrows.com/distro/_res/images/hekateros/icon_led_red_16.png)![spacer](http://www.roadnarrows.com/distro/_res/images/hekateros/spacer_16.png) Red: Power is supplied, however the circuit breaker has been thrown. To reset, push the circuit Breaker Reset tab.
+![spacer](http://www.roadnarrows.com/distro/_res/images/hekateros/spacer_16.png)![spacer](http://www.roadnarrows.com/distro/_res/images/hekateros/spacer_16.png)**&#9888; Warning:** If the circuit breaker continues to trigger, you may have a serious electrical issue that needs immediate attention.
+
+#### Status LED
+![dark](http://www.roadnarrows.com/distro/_res/images/hekateros/icon_led_dark_16.png)![spacer](http://www.roadnarrows.com/distro/_res/images/hekateros/spacer_16.png) Off: System components (i.e. the embedded COM, Dynamixel Chain, and other electronics) are unpowered.
+
+![dark](http://www.roadnarrows.com/distro/_res/images/hekateros/icon_led_dark_16.png)![blue](http://www.roadnarrows.com/distro/_res/images/hekateros/icon_led_blue_16.png) Flashing: No service (booting up, power off, fatal errors).
+
+![blue](http://www.roadnarrows.com/distro/_res/images/hekateros/icon_led_blue_16.png)![spacer](http://www.roadnarrows.com/distro/_res/images/hekateros/spacer_16.png) Blue: System components are powered - fully operational.
+
+#### Alarm LED
+![dark](http://www.roadnarrows.com/distro/_res/images/hekateros/icon_led_dark_16.png)![spacer](http://www.roadnarrows.com/distro/_res/images/hekateros/spacer_16.png) Off: No alarms.
+
+![dark](http://www.roadnarrows.com/distro/_res/images/hekateros/icon_led_dark_16.png)![red](http://www.roadnarrows.com/distro/_res/images/hekateros/icon_led_red_16.png) Flashing: No service  (**_hekateros_control_** stopped, booting up, fatal errors).
+
+![red](http://www.roadnarrows.com/distro/_res/images/hekateros/icon_led_red_16.png)![spacer](http://www.roadnarrows.com/distro/_res/images/hekateros/spacer_16.png) Red: Either 1 or more servos are alarmed or the Hekateros has been emergency stopped.
 
 
 ## OLD OLD Prerequisites:
