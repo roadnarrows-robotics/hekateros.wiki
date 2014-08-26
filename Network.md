@@ -62,17 +62,17 @@ robot@hekateros:~$
 ***
 ## &#10687; Configure for WiFi Managed
 ![WiFi Managed](http://roadnarrows.com/distro/_res/images/hekateros/HekaterosWiFiConnection.png)
-### 1. Save a backup of wpa_supplicant.conf file
+### &#9654; 1. Save a backup of wpa_supplicant.conf file
 ```bash
 root@hekateros:~# cp /etc/wpa_supplicant.conf /etc/wpa_supplicant.conf.sav
 ```
-### 2. Write a configuration file for WPA security
+### &#9654; 2. Write a configuration file for WPA security
 ```bash
 root@hekateros:~# wpa_passphrase MYNETWORK PASSPHRASE  > /etc/wpa_supplicant.conf
 root@hekateros:~# sed -i 's/#//g' /etc/wpa_supplicant.conf
 ```
 Where MYNETWORK is the SSID of your network and PASSPHRASE is the corresponding password.
-### 3. Modify the interfaces file
+### &#9654; 3. Modify the interfaces file
 ```bash
 root@hekateros:~# vi /etc/network/interfaces
 # <contents of file>
@@ -85,11 +85,11 @@ iface wlan0 inet dhcp
 # save quit
 root@hekateros:~#
 ```
-### 4. Reboot
+### &#9654; 4. Reboot
 ```bash
 root@hekateros:~# reboot
 ```
-### 5 Verify
+### &#9654; 5 Verify
 ```bash
 user@host$ ping hek-red
 PING hekateros (w.x.y.z) 56(84) bytes of data.
@@ -112,7 +112,7 @@ WiFi security is not possible in ad-hoc mode.
 ##### &#8658; Note
 DHCP is possible if the Hekateros host supports a DHCP server such as _dnsmasq_.
 
-### 1. Save a backup of interfaces file
+### &#9654; 1. Save a backup of interfaces file
 ##### Target:
 ```bash
 root@hekateros:~# cp /etc/network/interfaces /etc/network/interfaces.sav
@@ -121,7 +121,7 @@ root@hekateros:~# cp /etc/network/interfaces /etc/network/interfaces.sav
 ```bash
 user@host:~$ sudo cp /etc/network/interfaces /etc/network/interfaces.sav
 ```
-### 2. Modify interfaces file
+### &#9654; 2. Modify interfaces file
 ##### Target:
 ```bash
 root@hekateros:~# vi /etc/network/interfaces
@@ -155,7 +155,7 @@ iface wlan0 inet static
 user@host:~$
 ```
 Where MYNETWORK is the SSID of the Ad-Hoc WiFi network and 1 is the channel number.
-### 3. Modify hosts file
+### &#9654; 3. Modify hosts file
 ##### Target: 
 ```bash
 root@hekateros:~# vi /etc/hosts
@@ -174,7 +174,7 @@ user@host:~# sudo vi /etc/hosts
 # save quit
 user@root:~$
 ```
-### 4. Raise the WiFi interface
+### &#9654; 4. Raise the WiFi interface
 ##### Target:
 ```bash
 root@hekateros:~# ifdown wlan0
@@ -185,7 +185,7 @@ root@hekateros:~# ifup wlan0
 user@host:~$ sudo ifdown wlan0
 user@host:~$ sudo ifup wlan0
 ```
-### 5. Verify
+### &#9654; 5. Verify
 ##### Target:
 ```bash
 root@hekateros:~$ ping host
@@ -212,7 +212,7 @@ user@host:~$
 ##### &#8658; Note
 Target software updates are not possible unless the host provides DNS and gateway services.
 
-### 1. Save a backup of interfaces file
+### &#9654; 1. Save a backup of interfaces file
 ##### Target:
 ```bash
 root@hekateros:~# cp /etc/network/interfaces /etc/network/interfaces.sav
@@ -221,7 +221,7 @@ root@hekateros:~# cp /etc/network/interfaces /etc/network/interfaces.sav
 ```bash
 user@host:~$ sudo cp /etc/network/interfaces /etc/network/interfaces.sav
 ```
-### 2. Modify interfaces file
+### &#9654; 2. Modify interfaces file
 ##### Target:
 ```bash
 root@hekateros:~# vi /etc/network/interfaces
@@ -248,7 +248,7 @@ iface eth0 inet static
 # save quit
 user@host:~$
 ```
-### 3. Modify hosts file
+### &#9654; 3. Modify hosts file
 ##### Target:
 ```bash
 root@hekateros:~# vi /etc/hosts
@@ -269,7 +269,7 @@ user@host:~# sudo vi /etc/hosts
 # save quit
 user@root:~$
 ```
-### 4. Reset the WiFi interface
+### &#9654; 4. Reset the WiFi interface
 ##### Target:
 ```bash
 root@hekateros:~# reboot
@@ -279,7 +279,7 @@ root@hekateros:~# reboot
 user@host:~$ sudo ifdown wlan0
 user@host:~$ sudo ifup wlan0
 ```
-### 5. Verify
+### &#9654; 5. Verify
 ##### Target:
 ```bash
 root@hekateros:~$ ping host
@@ -309,11 +309,11 @@ Only console access is possible in standalone mode.
 ##### &#8658; Note
 Target software updates are not possible unless the host provides DNS and gateway services.
 
-### 1. Save a backup of interfaces file
+### &#9654; 1. Save a backup of interfaces file
 ```bash
 root@hekateros:~# cp /etc/network/interfaces /etc/network/interfaces.sav
 ```
-### 2. Modify interfaces file
+### &#9654; 2. Modify interfaces file
 ```bash
 root@hekateros:~# vi /etc/network/interfaces
 # <contents of file>
@@ -326,7 +326,7 @@ iface eth0 inet static
 # save quit
 root@hekateros:~#
 ```
-### 3. Modify hosts file
+### &#9654; 3. Modify hosts file
 ##### Target:
 ```bash
 root@hekateros:~# vi /etc/hosts
@@ -336,12 +336,12 @@ root@hekateros:~# vi /etc/hosts
 # save quit
 root@hekateros:~#
 ```
-### 4. Reboot
+### &#9654; 4. Reboot
 ##### Target:
 ```bash
 root@hekateros:~# reboot
 ```
-### 5. Verify
+### &#9654; 5. Verify
 ```bash
 root@hekateros:~$ ping hekateros
 PING host (127.0.1.1) 56(84) bytes of data.
@@ -359,7 +359,7 @@ Host names must be unique on a network. Assume you have two Hekateros (Hekaterii
 There are two files per Hekateros that require editing.
 
 ### Red Hekateros
-### 1. Modify hostname file
+### &#9654; 1. Modify hostname file
 ```bash
 robot@hekateros:~$ cat /etc/hostname
 hekateros
@@ -368,11 +368,11 @@ robot@hekateros:~$ cat /etc/hostname
 hek-red
 robot@hekateros:~$
 ```
-### 2. Save a backup of dhclient.conf file
+### &#9654; 2. Save a backup of dhclient.conf file
 ```bash
 robot@hekateros:~$ sudo cp /etc/dhcp/dhclient.conf /etc/dhclient/dhclient.conf.sav
 ```
-### 3. Modify dhclient.conf file
+### &#9654; 3. Modify dhclient.conf file
 ```bash
 robot@hekateros:~$ sudo vi /etc/dhcp/dhclient.conf
 <contents of file>
@@ -383,11 +383,11 @@ send host-name "hek-red";
 # save quit
 robot@hekateros:~$
 ```
-### 4. Reboot
+### &#9654; 4. Reboot
 ```bash
 robot@hekateros:~$ sudo reboot
 ```
-### 5. Verify
+### &#9654; 5. Verify
 ```bash
 user@host$ ping hek-red
 PING hek-red (w.x.y.z) 56(84) bytes of data.
