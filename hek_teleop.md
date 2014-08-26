@@ -1,5 +1,5 @@
 ## Node Summary
-* **Stack:** hekateros
+* **Meta Package:** hekateros
 * **Package:** hekateros_control
 * **Node:** hek_teleop
 * **Platforms:** Target, Host
