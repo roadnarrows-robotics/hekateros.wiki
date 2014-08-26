@@ -29,14 +29,15 @@ root@hekateros:~#        # target via console port
 user@host:~$             # host
 ```
 
-##### &#8658; Note
-The shell prompt strings are used to indicate which node the commands are to be executed. The actual prompts may differ. 
-##### &#8658; Note
+**&#8658; Note:**
+The shell prompt strings are used to indicate which node the commands are to be executed. The actual prompts may differ.
+ 
+**&#8658; Note:**
 Users should have a basic understanding of Linux, _bash_ shell, and a text editor (e.g. _vi_) before proceeding.
 
 ***
 ## &#9733; Default Configuration
-![Ethernet DHCP](http://roadnarrows.com/distro/_res/images/hekateros/HekaterosWiredConnectionViaLAN.png)
+![Ethernet DHCP](http://roadnarrows.com/distro/_res/images/hekateros/HekaterosWiredConnection.png)
 By default, the Hekateros is configured with:
 * the WiFi interface disabled
 * the Ethernet interface automatically enabled
@@ -105,11 +106,13 @@ user@host$
 
 In the following example, the Hekateros and host client wireless LAN nodes will be configured as a ad-hoc network with static IP addressing.
 
-##### &#8658; Note
+**&#8658; Note:**
 Target software updates are not possible unless the host provides DNS and gateway services.
-##### &#8658; Note
+
+**&#8658; Note:**
 WiFi security is not possible in ad-hoc mode.
-##### &#8658; Note
+
+**&#8658; Note:**
 DHCP is possible if the Hekateros host supports a DHCP server such as _dnsmasq_.
 
 ### &#9654; 1. Save a backup of interfaces file
@@ -207,9 +210,9 @@ user@host:~$
 
 ***
 ## &#10687; Configure for Ethernet Point to Point
-![Ethernet P2P](http://roadnarrows.com/distro/_res/images/hekateros/HekaterosWiredP2PConnectionViaLAN.png)
+![Ethernet P2P](http://roadnarrows.com/distro/_res/images/hekateros/HekaterosWiredP2PConnection.png)
 
-##### &#8658; Note
+**&#8658; Note:**
 Target software updates are not possible unless the host provides DNS and gateway services.
 
 ### &#9654; 1. Save a backup of interfaces file
@@ -303,10 +306,10 @@ user@host:~$
 ## &#10687; Configure for Standalone
 ![Standalone](http://roadnarrows.com/distro/_res/images/hekateros/HekaterosPos2.png)
 
-##### &#8658; Note
+**&#8658; Note:**
 Only console access is possible in standalone mode.
 
-##### &#8658; Note
+**&#8658; Note:**
 Target software updates are not possible unless the host provides DNS and gateway services.
 
 ### &#9654; 1. Save a backup of interfaces file
