@@ -1,5 +1,5 @@
 ## Node Summary
-* **Stack:** peripherals
+* **Meta Package:** peripherals
 * **Package:** hid
 * **Node:** xbox_360
 * **Platforms:** Target, Host
