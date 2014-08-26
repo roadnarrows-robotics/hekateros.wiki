@@ -17,6 +17,8 @@ The **_hek_panel_** ROS node presents a graphical user interface to the user of 
 * safely freeze, park, and release the Hekateros
 * clear alarms
 
+The **_hek_panel_** is divided into 6 frames (from top to bottom): Title frame, Left and Right Button trays, Robot Status, Joint State, and Message Status Bar.
+
 **&#8658; Note:**
 The **_hek_panel_** node should only be started on a client host.
 
@@ -139,7 +141,7 @@ The Hekateros Joint State is an extension of the ROS Industrial Joint State.
 </tr>
 <tr>
  <td><img src="http://www.roadnarrows.com/distro/_res/images/hekateros/icon_exit.png" alt="quit" /></td>
- <td>Quit</td><td>Quit this hek_panel application.</td>
+ <td>Quit</td><td>Quit this <b><em>hek_panel</em></b> application.</td>
 </tr>
 </table>
 
