@@ -11,9 +11,10 @@
 ## Overview
 The core Hekateros ROS interface is provided by a single ROS node - **_hekateros_control_**. It is the Main Man. All things robotic flow enlightened from here.
 
-##### &#8658; Note
+**&#8658; Note:**
 The **_hekateros_control_** node must run on target.
-##### &#8658; Note
+
+**&#8658; Note:**
 The **_hekateros_control_** node is automatically started by _init_ with the `/etc/init.d/hek_control` script.
 
 ## Usage
