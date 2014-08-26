@@ -47,9 +47,22 @@ BEFORE YOU BEGIN: Working with robotics and machinery involves powered, moving p
 * [Inventory](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Quick-Start-Guide#inventory)
 * [Out of the Box](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Quick-Start-Guide#out-of-the-box)
 * [Installation](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Quick-Start-Guide#installation)
- * [Mounting](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Quick-Start-Guide#mounting)
- * [Workspace Requirements](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Quick-Start-Guide#workspace-requirements)
- * [Power](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Quick-Start-Guide#power)
+  * [Mounting](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Quick-Start-Guide#mounting)
+  * [Workspace Requirements](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Quick-Start-Guide#workspace-requirements)
+  * [Power](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Quick-Start-Guide#power)
+* [Operational Checkout](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Quick-Start-Guide#operational-checkout)
+  * [Ethernet](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Quick-Start-Guide#ethernet)
+  * [Powering On](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Quick-Start-Guide#powering-on)
+  * [Console](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Quick-Start-Guide#console)
+  * [WiFi](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Quick-Start-Guide#wifi)
+  * [Confirm Connectivity](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Quick-Start-Guide#confirm-connectiviity)
+  * [Using Hekateros ROS](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Quick-Start-Guide#using-hekateros-ros)
+    * [Hekateros Panel Graphical Interface](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Quick-Start-Guide#hekateros-panel-graphical-interface)
+    * [Hekateros Teleoperation](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Quick-Start-Guide#hekateros-teleoperation)
+  * [Calibration](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Quick-Start-Guide#calibration)
+  * [Canned Motions](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Quick-Start-Guide#canned-motions)
+  * [Powering Down](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Quick-Start-Guide#powering-down)
+
 
 ***
 ## Introduction
@@ -151,7 +164,7 @@ Skip this step if you are connecting to a WiFi network.
 **&#8658; Note:**
 See the [Network](https://github.com/roadnarrows-robotics/hekateros/wiki/Network) page on the Hekateros github [wiki](https://github.com/roadnarrows-robotics/hekateros/wiki/) for extensive networking information and configuration options.
 
-### Power On
+### Powering On
 Plug in the barrel connector of the provided power adaptor into the Hekateros, and then connect the power adaptor AC plug into a power supply outlet. When plugged in, ensure that the green Line Power LED on the base panel is illuminated, indicating that Hekateros is ready to be powered on.
 
 Next, toggle the black Power Button, applying power to the system. The the blue Status Power LED and Equipment Deck Alarm LED with flash, indicating the system is booting up (no service). When fully booted, the Status LED is solid blue while the Alarm LED is turned off.
@@ -159,7 +172,7 @@ Next, toggle the black Power Button, applying power to the system. The the blue 
 **&#8658; Note:**
 When no Ethernet network is present, it will take approximately two extra minutes to boot. Be patient.
  
-### Hekateros Console
+### Console
 Console access provides a low-level interface to your Hekateros Arm. This connection mode is useful when configuring the Ethernet and WiFi connections, or when troubleshooting difficult software issues. Console access is provided using serial communication over USB. To initiate a console connection, connect the USB Console port on the Hekateros Equipment deck to a USB port on your Host Computer.
 
 ![USB Console](http://roadnarrows.com/distro/_res/images/hekateros/HekaterosUSBConsoleAccess.png)
