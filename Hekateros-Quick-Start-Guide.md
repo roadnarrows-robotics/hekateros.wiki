@@ -350,7 +350,7 @@ Several LEDs can be used to signal various problems.
 ![Green](http://www.roadnarrows.com/distro/_res/images/hekateros/icon_led_green_16.png)![spacer](http://www.roadnarrows.com/distro/_res/images/hekateros/spacer_16.png) Green: Power is being supplied.
 
 ![Red](http://www.roadnarrows.com/distro/_res/images/hekateros/icon_led_red_16.png)![spacer](http://www.roadnarrows.com/distro/_res/images/hekateros/spacer_16.png) Red: Power is supplied, however the circuit breaker has been thrown. To reset, push the circuit Breaker Reset tab.
-![spacer](http://www.roadnarrows.com/distro/_res/images/hekateros/spacer_16.png)![spacer](http://www.roadnarrows.com/distro/_res/images/hekateros/spacer_16.png)**&#9888; Warning:** If the circuit breaker continues to trigger, you may have a serious electrical issue that needs immediate attention.
+**&#9888; Warning:** If the circuit breaker continues to trigger, you may have a serious electrical issue that needs immediate attention.
 
 #### Status LED
 ![dark](http://www.roadnarrows.com/distro/_res/images/hekateros/icon_led_dark_16.png)![spacer](http://www.roadnarrows.com/distro/_res/images/hekateros/spacer_16.png) Off: System components (i.e. the embedded COM, Dynamixel Chain, and other electronics) are unpowered.
