@@ -56,21 +56,15 @@ BEFORE YOU BEGIN: Working with robotics and machinery involves powered, moving p
 Congratulations! Let RoadNarrows be the first to thank you for purchasing a Hekateros Robotic Manipulator! This Quick User Guide will cover all that you need to get your new manipulator up and running. This guide includes a brief assembly overview, followed by instructions on how to setup an operating environment that we will use to introduce you to the Hekateros software and ROS development environment. Do not attempt to operate your Hekateros without understanding the material presented in this guide. 
 
 More detailed documentation is available online at:
-<table>
-</tr><tr>
-  <td>Hekateros github home page</td>
-  <td><a href="https://github.com/roadnarrows-robotics/hekateros"><b>https://github.com/roadnarrows-robotics/hekateros</b></a></td>
-</tr><tr>
-  <td>Hekateros github wiki page</td>
-  <td><a href="https://github.com/roadnarrows-robotics/hekateros/wiki"><b>https://github.com/roadnarrows-robotics/hekateros/wiki</b></a></td>
-</tr><tr>
-  <td>RoadNarrows Store page</td>
-  <td><a href="http://www.roadnarrows-store.com/manufacturers/roadnarrows/hekateros-arm.html"><b>http://www.roadnarrows-store.com/manufacturers/roadnarrows/hekateros-arm.html</b></a></td>
-</tr><tr>
-  <td>RoadNarrows R&amp;D page</td>
-  <td><a href="http://www.roadnarrows.com/Hekateros"><b>http://www.roadnarrows.com/Hekateros</b></a></td>
-</tr>
-</table>
+
+* https://github.com/roadnarrows-robotics/hekateros
+ * Hekateros github home page
+* https://github.com/roadnarrows-robotics/hekateros/wiki
+ * Hekateros github wiki page**
+* http://www.roadnarrows-store.com/manufacturers/roadnarrows/hekateros-arm.html
+ * RoadNarrows Store page
+* http://www.roadnarrows.com/Hekateros
+ * RoadNarrows R&amp;D page
 
 ### What is a “Hekateros”?
 ![Hekateros Logo](http://www.roadnarrows.com/distro/_res/images/hekateros/icon_hek_logo.png) Hekateros is a family of robotic manipulators designed for research and light-industrial applications.  Named after the Greek word “hekateris” - a dance of swiftly moving hands - Hekateros is a reliable and extensible robot made to meet your lab’s research needs.
