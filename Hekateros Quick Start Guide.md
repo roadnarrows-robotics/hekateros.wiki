@@ -63,6 +63,7 @@ BEFORE YOU BEGIN: Working with robotics and machinery involves powered, moving p
   * [Canned Motions](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Quick-Start-Guide#canned-motions)
   * [Powering Down](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Quick-Start-Guide#powering-down)
 * [Troubleshooting](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Quick-Start-Guide#troubleshooting)
+* [Support Links](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Quick-Start-Guide#support-links)
 
 ***
 ## Introduction
@@ -378,11 +379,17 @@ root@hekateros:~# ifconfig
 ```
 The ifconfig command will produce a set of network information, including Hekateros’ IP address (of the form XXX.XXX.XXX.XXX under the eth0 or wlan0 section, labeled: inet addr). This will be used in place of the domain name “hekateros”.
 ```bash
-user@host:~ $ping IPADDRESS
+user@host:~$ ping IPADDRESS
 ```
 Going through this process will work around a DNS server (or lack thereof). Instead of relying on the hekateros hostname, one may always use the IP address in its place.
 
+***
+## Support Links
+Hekateros support is backed by RoadNarrows and its community of roboticists who are ready and willing to help with any questions or  issues that may arise while you explore the manipulator.
+Support can be found from several places, starting at the yet-to-be-identified Hekateros support page, hopefully on github.
 
+RoadNarrows support is currently by email:
+support@roadnarrows.com
 
 
 ## OLD OLD Prerequisites:
