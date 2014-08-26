@@ -262,16 +262,71 @@ If the DNS failed to recognize ‘hekateros’ as an acceptable domain, see the 
 **&#8658; Note:**
 Port 11311 cannot be blocked in your network.
 
-#### Using the hek_panel graphical interface
+#### Hekateros Panel Graphical Interface
 Now that the ROS_MASTER_URI variable is defined, the user can launch the graphical **_hek_panel_** application on their Host Computer.
 ```bash
 user@host:~$ rosrun hekateros_control hek_panel
 ```
-When the **_hek_panel_** has launched, the following window will appear with most of the button options inactive.
+When the **_hek_panel_** has launched, the following window will appear with most of the button options inactive. (See the [hek_panel](https://github.com/roadnarrows-robotics/hekateros/wiki/hek_panel) page on the Hekateros github [wiki](https://github.com/roadnarrows-robotics/hekateros/wiki) for detailed information.)
 
 ![hek_panel](http://www.roadnarrows.com/distro/_res/images/hekateros/hek_panel_uncalibrated.png)
 
-See the [hek_panel](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekatoros-ROS#hek_panel) page on the Hekateros github [wiki](https://github.com/roadnarrows-robotics/hekateros/wiki) for detailed information.
+The **_hek_panel_** is divided into 6 frames (from top to bottom): Title frame, Left and Right Button trays, Robot Status, Joint State, and Message Status Bar.
+
+#### Hekateros Teleoperation
+While the Hekateros panel offers a wide variety of flexible and powerful control options, the arm can be manually controlled using a gamepad. Locate the gamepad controller, the USB dongle, and USB Standard A to mini A/B adaptor included with the Hekateros arm. The adaptor and dongle should be plugged into the USB port located at the base of the arm. When the dongle is plugged in, press and briefly hold the sync button  on the dongle and on the gamepad simultaneously. Once the controller has paired with the dongle, press the start button on the gamepad and manual control mode will be activated.
+
+See the [hek_panel](https://github.com/roadnarrows-robotics/hekateros/wiki/Teleoperation) page on the Hekateros github [wiki](https://github.com/roadnarrows-robotics/hekateros/wiki) for detailed information.
+
+Teleoperation has several control modes. When first connected to the Hekateros, the the "First-Person Mode" is initiated. “First-Person Mode”  offers control from the perspective of the end-effector camera (similar to that of a first-person video game).
+
+**&#8658; Note:**
+Calibration is required prior to driving the Hekateros via manual control.
+
+The following graphic depicts the gamepad button mapping in "First-Person Mode". Take a test drive.
+
+![hek_teleop](http://www.roadnarrows.com/distro/_res/images/hekateros/HekaterosControllerInFirstPersonMode.png)
+
+### Calibration
+Before the arm can be used, the calibration action must be run to completion. To start the calibration process, ensure that the Hekateros workspace is clear of obstacles - the arm will self-discover its limits and must not be disrupted by objects that interfere with its movement. Once the calibration is completed, Hekateros is safe and ready for operation.  Calibration is held until termination of the **_hekateros_control_** node, either through user termination or when the system is rebooted or power cycled.
+
+See the [Calibration](https://github.com/roadnarrows-robotics/hekateros/wiki/Calibration) page on the Hekateros github [wiki](https://github.com/roadnarrows-robotics/hekateros/wiki) for detailed information.
+
+### Canned Motions
+Hekateros’ control software includes five default “canned” positions, selected by either using the **_hek_panel_** soft buttons or the **_hek_teleop_** hard buttons.
+
+<table>
+<tr>
+  <td><b>Parked Position</b></td><td>From this position, the arm can be safely released and/or powered off.</td>
+</tr>
+<tr>
+  <td><b>Zero Point Position</b></td><td>This is the recommended best position to begin calibration.</td>
+</tr>
+<tr>
+  <td><b>Balanced Position</b></td><td>A good position to start teleoperation, or when mounted on a mobile platform.</td>
+</tr>
+<tr>
+  <td><b>Open Gripper</b></td><td>Fully open the end effector gripper.</td>
+</tr>
+<tr>
+  <td><b>Close Gripper</b></td><td>Fully close the end effector gripper.</td>
+</tr>
+</table>
+
+The following figure shows the **Parked**, **Zero Point**, and **Balanced** positions, along with mapped lettered buttons on the game controller.
+
+![hek_panel](http://www.roadnarrows.com/distro/_res/images/hekateros/HekaterosPresetPositions.png)
+
+### Powering Down
+The power-down sequence helps to protect Hekateros and it’s internal electronics from damaging power surges and possible file corruption. First, Hekateros must be placed in a safe, stable position - powering down the servos will cause the arm to fall. The **Parked Position** is the recommended safe position. Next, use the following command to begin the halt process for the COM:
+```bash
+root@hekateros:~$ halt
+```
+Wait for the COM to halt fully. This should take about 30s.
+
+Then toggle the Power Button to the off position. Only the green Power LED should be illuminating.
+
+
 
 
 ## OLD OLD Prerequisites:
