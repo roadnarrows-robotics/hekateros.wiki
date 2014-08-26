@@ -110,8 +110,10 @@ The robotic arm is powered by a 12VDC 7 Amp Power Adapter, included with the Hek
 
 ***
 ## Operational Checkout
-The operational checkout will confirm that Hekateros has been properly setup and is ready for action.
- 
+The operational checkout will confirm that Hekateros has been properly setup and is ready for action. Hekateros is a ROS compliant robotic manipulator. The ROS software interface requires that either the Ethernet or WiFi connections are enabled. 
+
+A connection to the embedded COM on Hekateros can be made using the serial USB Console port (on the equipment deck), a hardwired Ethernet connection, or via a WiFi connection.
+
 #### Notation Conventions
 All commands in the following sections will either be executed on the Hekateros embedded target COM
 or on the Hekateros networked host client.
@@ -123,28 +125,33 @@ user@host:~$             # host
 
 ##### &#8658; Note
 The shell prompt strings are used to indicate which node the commands are to be executed. The actual prompts may differ. 
+
 ##### &#8658; Note
 Users should have a basic understanding of Linux, _bash_ shell, and a text editor (e.g. _vi_) before proceeding.
+
 ##### &#8658; Note
 All required processing may be run on the embedded COM, however it is highly recommended that a supporting Host Computer is used to offload the more computationally intensive tasks. 
+
 ##### &#8658; Note
 The Host Computer should be running Ubuntu 12.04 LTS and ROS Groovy for maximum software compatibility. Detailed system configuration for the Host computer may be found at the [Installation Guide](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Installation-Guide) page on the Hekateros github [wiki](https://github.com/roadnarrows-robotics/hekateros/wiki/).
 
-### Ethernet Connection
-
+### Ethernet
 Hekateros is configured to use DHCP and DNS for a default Ethernet connection. If these services are available on your network (and they should be available in most default configurations), Hekateros will appear on the network under the hostname _hekateros_. Connect Hekateros to your Ethernet infrastructure equipment such as a router, switch, or hub, as shown in the following diagram:
 ![Ethernet DHCP](http://roadnarrows.com/distro/_res/images/hekateros/HekaterosWiredConnectionViaLAN.png)
 
-See the [Network](https://github.com/roadnarrows-robotics/hekateros/wiki/Network) page on the Hekateros github [wiki](https://github.com/roadnarrows-robotics/hekateros/wiki/) for extensive networking information and configuration options.
+##### &#8658; Note
+Skip this step if you are connecting to a WiFi network.
 
-If you do not have a full-function Ethernet network, then skip this step.
+##### &#8658; Note
+See the [Network](https://github.com/roadnarrows-robotics/hekateros/wiki/Network) page on the Hekateros github [wiki](https://github.com/roadnarrows-robotics/hekateros/wiki/) for extensive networking information and configuration options.
 
 ### Power On
 Plug in the barrel connector of the provided power adaptor into the Hekateros, and then connect the power adaptor AC plug into a power supply outlet. When plugged in, ensure that the green Line Power LED on the base panel is illuminated, indicating that Hekateros is ready to be powered on.
 
 Next, toggle the black Power Button, applying power to the system. The the blue Status Power LED and Equipment Deck Alarm LED with flash, indicating the system is booting up (no service). When fully booted, the Status LED is solid blue while the Alarm LED is turned off.
+
 ##### &#8658; Note
-When no Ethernet network is present, it will take approximately two extra minutes to boot.
+When no Ethernet network is present, it will take approximately two extra minutes to boot. Be patient.
  
 ### Hekateros Console
 Console access provides a low-level interface to your Hekateros Arm. This connection mode is useful when configuring the Ethernet and WiFi connections, or when troubleshooting difficult software issues. Console access is provided using serial communication over USB. To initiate a console connection, connect the USB Console port on the Hekateros Equipment deck to a USB port on your Host Computer.
@@ -162,7 +169,7 @@ root@hekateros:~#
 To terminate the picocom session use the control sequence: **ctrl-A + ctrl-X.**
 
 ### WiFi
-These instructions should work well for many default wireless network configurations. 
+An alternative network interface to Ehternet is WiFi. These instructions should work well for many default wireless network configurations. 
 
 ![WiFi Managed](http://roadnarrows.com/distro/_res/images/hekateros/HekaterosWiFiConnection.png)
 
@@ -195,6 +202,7 @@ root@hekateros:~#
 ```bash
 root@hekateros:~# reboot
 ```
+These configuration instructions should work in most situations, but if there are other network security precautions in place (such as a firewall), we recommend contacting your local network administrator for help in configuring the wireless connection.
 
 ### Confirm Connectivity 
 To confirm that DNS and DHCP are available and functioning properly on your local network setup, open a Terminal window on the Host computer and ping the Hekateros arm with the following command:
@@ -213,24 +221,37 @@ user@host:~$ ping -c3 hekateros
 ping: unknown host hekateros
 ```
 
-See the Troubleshooting section for details on fixing an “unknown host” error.
+See the [Troubleshooting](https://github.com/roadnarrows-robotics/hekateros/wiki#trouble-shooting) section for details on fixing an “unknown host” error.
 
 Once the connection with Hekateros has been established, you may access the embedded COM via ssh:
 ```bash
 user@host:~$ ssh robot@hekateros
-# <you will be prompted for a password, the password is ‘tobor’>
-# <upon login, the prompt will change, and you will have access to the embedded COM>
+# you will be prompted for a password, the password is ‘tobor’
+# upon login, the prompt will change, and you will have access to the embedded COM
 robot@hekateros:~$
 ```
 
+### Using the Hekateros ROS
+This section assumes that a host computer has been configured as described in the [Installation Guide](https://github.com/roadnarrows-robotics/hekateros/wiki/Installation-Guide) page on the Hekateros github [wiki](https://github.com/roadnarrows-robotics/hekateros/wiki/).
+
+When the Hekateros arm is powered on, a few key processes are automatically started on the embedded COM. 
+* roscore - manages the ROS master graph and inter-process communication
+* hekateros_control - the ROS node that provides an extensive control interface to the Hekateros hardware
+* xbox_360 - the daemon/ROS node that monitors hot/cold plug-in of Xbox360 controller.
+* hek_teleop - the ROS node that provides teleoperation of the Hekateros.
+    
+It is recommended that users familiarize themselves with ROS before moving forward: http://wiki.ros.org/
+
+Once users are familiar with ROS, and their Host Computer has been configured as described in the Hekateros Wiki, users may take advantage of standard ROS mechanisms to interact with the Hekateros Manipulator.
+
+Assuming that roscore and the hekateros_control node are running on the Hekateros embedded COM, and that a Hekateros network interface is properly configured, users may begin interacting with their Hekateros arm using ROS control nodes installed on their Host Computer.
+
+On the Host Computer, export the ROS_MASTER_URI environment variable. This environment variable tells your host machine where the ROS master server is running (i.e. on the hekateros host, listening on port 11311). 
+
+##### &#8658; Note
+Port 11311 cannot be blocked on your network. See your system administrator otherwise.
 
 
-
-
-### Connecting to Hekateros
-The ROS software interface requires that either the Ethernet or WiFi connections are enabled. 
-
-A connection to the embedded COM on Hekateros can be made using the serial USB Console port (on the equipment deck), a hardwired Ethernet connection, or via a WiFi connection. 
 
 
 
