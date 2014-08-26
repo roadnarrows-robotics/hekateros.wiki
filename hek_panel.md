@@ -79,6 +79,11 @@ The Hekateros Joint State is an extension of the ROS Industrial Joint State.
 </table>
 
 ## Screen Shots
+### Hekateros Uncalibrated
+A **_hek_panel_** screen shot of Hekateros uncalibrated.
+
+![Uncalibrated](http://roadnarrows.com/distro/_res/images/hekateros/hek_panel_uncalibrated.png)
+
 ### Hekateros Calibrating
 A **_hek_panel_** screen shot of Hekateros as it is being calibrated.
 
