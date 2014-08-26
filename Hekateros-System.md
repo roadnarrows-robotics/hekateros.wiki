@@ -103,7 +103,7 @@ To restart a Hekateros service (stop if necessary, then start):
 ```bash
 $ service <hek_script> restart
 ```
-#### &#8658; Note:
+**&#8658; Note:**
 All ROS services depend on _hek_roscore_. The _hek_teleop_ depends on _hek_xbox_ and _hek_control_. So bring up or down any of these services in a logical order to prevent system errors.
 
 ### hek_service
@@ -194,7 +194,7 @@ dynashell> quit
 $ 
 ```
 
-#### &#8658; Note:
+**&#8658; Note:**
 The Dynamixel bus device is connected to the serial USB device /dev/ttyUSBn, where _n_ is typically 0 (zero). This is not always guaranteed though. To determine the connected device, on Hekateros:
 ```bash
 $ ls -l /dev/dynabus
