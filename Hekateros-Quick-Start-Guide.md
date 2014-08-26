@@ -163,7 +163,69 @@ To terminate the picocom session use the control sequence: **ctrl-A + ctrl-X.**
 
 ### WiFi
 These instructions should work well for many default wireless network configurations. 
+
+![WiFi Managed](http://roadnarrows.com/distro/_res/images/hekateros/HekaterosWiFiConnection.png)
+
 To enable your WiFi connection, log in to the embedded COM using the console port.
+
+##### 1. Save a backup of wpa_supplicant.conf file
+```bash
+root@hekateros:~# cp /etc/wpa_supplicant.conf /etc/wpa_supplicant.conf.sav
+```
+##### 2. Write a configuration file for WPA security
+```bash
+root@hekateros:~# wpa_passphrase MYNETWORK PASSPHRASE  > /etc/wpa_supplicant.conf
+root@hekateros:~# sed -i 's/#//g' /etc/wpa_supplicant.conf
+```
+Where MYNETWORK is the SSID of your network and PASSPHRASE is the corresponding password.
+##### 3. Modify the interfaces file
+```bash
+root@hekateros:~# vi /etc/network/interfaces
+# <contents of file>
+# uncomment/create the wlan0 stanza
+auto wlan0
+iface wlan0 inet dhcp
+      pre-up wpa_supplicant -Dwext -iwlan0 -c/etc/wpa_supplicant.conf -B
+      down killall wpa_supplicant
+# comment out the eth0 stanza
+# save quit
+root@hekateros:~#
+```
+##### 4. Reboot
+```bash
+root@hekateros:~# reboot
+```
+
+### Confirm Connectivity 
+To confirm that DNS and DHCP are available and functioning properly on your local network setup, open a Terminal window on the Host computer and ping the Hekateros arm with the following command:
+```bash
+user@host:~$ ping -c3 hekateros
+PING hekateros (192.168.9.140) 56(84) bytes of data.
+64 bytes from hekateros (192.168.9.140): icmp_req=1 ttl=64 time=0.440 ms
+64 bytes from hekateros (192.168.9.140): icmp_req=2 ttl=64 time=0.439 ms
+64 bytes from hekateros (192.168.9.140): icmp_req=3 ttl=64 time=0.474 ms
+user@host:~$
+```
+
+If successful, this command returns a series of ping probes as shown above. If there are problems with the DNS or DHCP configuration on your network, you may receive the following output from ping:
+```bash
+user@host:~$ ping -c3 hekateros
+ping: unknown host hekateros
+```
+
+See the Troubleshooting section for details on fixing an “unknown host” error.
+
+Once the connection with Hekateros has been established, you may access the embedded COM via ssh:
+```bash
+user@host:~$ ssh robot@hekateros
+# <you will be prompted for a password, the password is ‘tobor’>
+# <upon login, the prompt will change, and you will have access to the embedded COM>
+robot@hekateros:~$
+```
+
+
+
+
 
 ### Connecting to Hekateros
 The ROS software interface requires that either the Ethernet or WiFi connections are enabled. 
