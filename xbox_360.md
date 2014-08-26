@@ -13,7 +13,7 @@ The **_xbox_360_** ROS node provides ROS interfaces to Xbox360 game controllers.
 
 See [**Teleoperation**](https://github.com/roadnarrows-robotics/) for teleoperation specifics.
 
-##### &#8658; Note
+**&#8658; Note:**
 On target, the **_xbox_360_** node is automatically started by _init_ with the `/etc/init.d/hek_xbox` script.
 
 ## Usage
