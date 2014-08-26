@@ -17,7 +17,7 @@ The **_hek_panel_** ROS node presents a graphical user interface to the user of 
 * safely freeze, park, and release the Hekateros
 * clear alarms
 
-#### &#8658; Note
+##### &#8658; Note
 The **_hek_panel_** node should only be started on a client host.
 
 ## Usage
