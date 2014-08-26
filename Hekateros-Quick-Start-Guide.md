@@ -129,26 +129,26 @@ root@hekateros:~#        # target via console port
 user@host:~$             # host
 ```
 
-##### &#8658; Note
+**&#8658; Note:**
 The shell prompt strings are used to indicate which node the commands are to be executed. The actual prompts may differ. 
 
-##### &#8658; Note
+**&#8658; Note:**
 Users should have a basic understanding of Linux, _bash_ shell, and a text editor (e.g. _vi_) before proceeding.
 
-##### &#8658; Note
+**&#8658; Note:**
 All required processing may be run on the embedded COM, however it is highly recommended that a supporting Host Computer is used to offload the more computationally intensive tasks. 
 
-##### &#8658; Note
+**&#8658; Note:**
 The Host Computer should be running Ubuntu 12.04 LTS and ROS Groovy for maximum software compatibility. Detailed system configuration for the Host computer may be found at the [Installation Guide](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Installation-Guide) page on the Hekateros github [wiki](https://github.com/roadnarrows-robotics/hekateros/wiki/).
 
 ### Ethernet
 Hekateros is configured to use DHCP and DNS for a default Ethernet connection. If these services are available on your network (and they should be available in most default configurations), Hekateros will appear on the network under the hostname _hekateros_. Connect Hekateros to your Ethernet infrastructure equipment such as a router, switch, or hub, as shown in the following diagram:
-![Ethernet DHCP](http://roadnarrows.com/distro/_res/images/hekateros/HekaterosWiredConnectionViaLAN.png)
+![Ethernet DHCP](http://roadnarrows.com/distro/_res/images/hekateros/HekaterosWiredConnection.png)
 
-##### &#8658; Note
+**&#8658; Note:**
 Skip this step if you are connecting to a WiFi network.
 
-##### &#8658; Note
+**&#8658; Note:**
 See the [Network](https://github.com/roadnarrows-robotics/hekateros/wiki/Network) page on the Hekateros github [wiki](https://github.com/roadnarrows-robotics/hekateros/wiki/) for extensive networking information and configuration options.
 
 ### Power On
@@ -156,7 +156,7 @@ Plug in the barrel connector of the provided power adaptor into the Hekateros, a
 
 Next, toggle the black Power Button, applying power to the system. The the blue Status Power LED and Equipment Deck Alarm LED with flash, indicating the system is booting up (no service). When fully booted, the Status LED is solid blue while the Alarm LED is turned off.
 
-##### &#8658; Note
+**&#8658; Note:**
 When no Ethernet network is present, it will take approximately two extra minutes to boot. Be patient.
  
 ### Hekateros Console
@@ -237,14 +237,14 @@ user@host:~$ ssh robot@hekateros
 robot@hekateros:~$
 ```
 
-### Using the Hekateros ROS
+### Using Hekateros ROS
 This section assumes that a host computer has been configured as described in the [Installation Guide](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Installation-Guide) page on the Hekateros github [wiki](https://github.com/roadnarrows-robotics/hekateros/wiki/).
 
 When the Hekateros arm is powered on, a few key processes are automatically started on the embedded COM. 
-* roscore - manages the ROS master graph and inter-process communication
-* hekateros_control - the ROS node that provides an extensive control interface to the Hekateros hardware
-* xbox_360 - the daemon/ROS node that monitors hot/cold plug-in of Xbox360 controller.
-* hek_teleop - the ROS node that provides teleoperation of the Hekateros.
+* **_roscore_** - manages the ROS master graph and inter-process communication
+* **_hekateros_control_** - the ROS node that provides an extensive control interface to the Hekateros hardware
+* **_xbox_360_** - the daemon/ROS node that monitors hot/cold plug-in of Xbox360 controller.
+* **_hek_teleop_** - the ROS node that provides teleoperation of the Hekateros.
     
 It is recommended that users familiarize themselves with ROS before moving forward: http://wiki.ros.org/
 
@@ -252,14 +252,26 @@ Once users are familiar with ROS, and their Host Computer has been configured as
 
 Assuming that roscore and the hekateros_control node are running on the Hekateros embedded COM, and that a Hekateros network interface is properly configured, users may begin interacting with their Hekateros arm using ROS control nodes installed on their Host Computer.
 
-On the Host Computer, export the ROS_MASTER_URI environment variable. This environment variable tells your host machine where the ROS master server is running (i.e. on the hekateros host, listening on port 11311). 
+On the Host Computer, export the ROS_MASTER_URI environment variable. This environment variable tells your host machine where the ROS master server is running (i.e. on the Hekateros, listening on port 11311). 
+```bash
+user@host:~$ export ROS_MASTER_URI=http://hekateros:11311
+```
+**&#8658; Note:**
+If the DNS failed to recognize ‘hekateros’ as an acceptable domain, see the Troubleshooting section to determine the correct IP address.
 
-##### &#8658; Note
-Port 11311 cannot be blocked on your network. See your system administrator otherwise.
+**&#8658; Note:**
+Port 11311 cannot be blocked in your network.
 
+#### Using the hek_panel graphical interface
+Now that the ROS_MASTER_URI variable is defined, the user can launch the graphical **_hek_panel_** application on their Host Computer.
+```bash
+user@host:~$ rosrun hekateros_control hek_panel
+```
+When the **_hek_panel_** has launched, the following window will appear with most of the button options inactive.
 
+![hek_panel](http://www.roadnarrows.com/distro/_res/images/hekateros/hek_panel_uncalibrated.png)
 
-
+See the [hek_panel](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekatoros-ROS#hek_panel) page on the Hekateros github [wiki](https://github.com/roadnarrows-robotics/hekateros/wiki) for detailed information.
 
 
 ## OLD OLD Prerequisites:
