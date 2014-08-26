@@ -26,4 +26,4 @@
  * [**Sofware Configuration**](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-System#software-configuration)
 * [**Examples**](https://github.com/roadnarrows-robotics/hekateros/wiki/ROS-Hekateros-Examples)
    * [**Using MoveIt!**](https://github.com/roadnarrows-robotics/hekateros/wiki/ROS-Hekateros-Examples:-MoveIt)
-
+* [**Contribute**](https://github.com/roadnarrows-robotics/hekateros/wiki/Contribute)
