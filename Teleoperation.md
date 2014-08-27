@@ -2,14 +2,28 @@
 
 ***
 # Overview
+Teleoperation is the manual operation of a Hekateros at a distance. This is accomplished through a operator using a Human Interface Device (HID).
+
+## Robot Operation Modes
+ROS Industrial defines two operational modes of a robot manipulator. Hekateros adheres to this model of operation.
+### Auto
+The robot can make autonomous moves via some controlling program(s).
+### Manual
+The robot is under the direct control of a person or persons. Examples are teleoperation and training. Manual mode preempts auto mode.
+
+## HIDs
+The Microsoft&reg; Xbox360&reg; gamepad is currently the only HID supported. Future HIDs are planned to be supported as requested by users.
+* Alternative gamepad manufacturers
+* Keyboard and mouse
+* 3D gesture capturing device
 
 ***
-# Xbox360
+# Xbox360&reg; Gamepad
 ## LED Patterns
 <table>
 <tr>
   <td><img src="http://www.roadnarrows.com/distro/_res/images/hekateros/xboxleds_off.png" alt="leds_off" width="64" width="64" /></td>
-  <td>Xbox360 auto-sleep mode or no power (e.g. batteries dead).</td>
+  <td>Xbox360 in auto-sleep mode or no power (e.g. batteries dead).</td>
 </tr>
 <tr>
   <td><img src="http://www.roadnarrows.com/distro/_res/images/hekateros/xboxleds_on.gif" alt="leds_on" width="64" width="64" /></td>
@@ -22,39 +36,15 @@
 </tr>
 <tr>
   <td><img src="http://www.roadnarrows.com/distro/_res/images/hekateros/xboxleds_firstperson.gif" alt="leds_firstperson" width="64" width="64" /></td>
-  <td>First Person Mode.</td>
+  <td>First Person Mode teleoperation.</td>
 </tr>
 <tr>
   <td><img src="http://www.roadnarrows.com/distro/_res/images/hekateros/xboxleds_joint_elbow.png" alt="leds_joint_elbow" width="64" width="64" /></td>
-  <td>Joint Mode: Elbow Selected.</td>
+  <td>Joint Mode: Elbow Selected teleoperation.</td>
 </tr>
 <tr>
   <td><img src="http://www.roadnarrows.com/distro/_res/images/hekateros/xboxleds_joint_shoulder.png" alt="leds_joint_shoulder" width="64" width="64" /></td>
-  <td>Joint Mode: Shoulder Selected.</td>
-</tr>
-</table>
-
-
-<table>
-<tr>
-<td><img src="http://www.roadnarrows.com/distro/_res/images/hekateros/xboxleds_off.png" alt="leds_off" /></td>
-<td><img src="http://www.roadnarrows.com/distro/_res/images/hekateros/xboxleds_on.gif" alt="leds_on" /></td>
-<td><img src="http://www.roadnarrows.com/distro/_res/images/hekateros/xboxleds_pause.gif" width="64" width="64" alt="leds_pause" /></td>
-</tr>
-<tr>
-<td>Sleep / No Power</td>
-<td>No communication<br>with hek_teleop</td>
-<td>Paused / EStopped</td>
-</tr>
-<tr>
-<td><img src="http://www.roadnarrows.com/distro/_res/images/hekateros/xboxleds_firstperson.gif" alt="leds_firstperson" /></td>
-<td><img src="http://www.roadnarrows.com/distro/_res/images/hekateros/xboxleds_joint_elbow.png" alt="leds_joint_elbow" /></td>
-<td><img src="http://www.roadnarrows.com/distro/_res/images/hekateros/xboxleds_joint_shoulder.png" alt="leds_joint_shoulder" /></td>
-</tr>
-<tr>
-<td>First Person Mode</td>
-<td>Joint Mode<br>Elbow Selected</td>
-<td>Joint Mode<br>Shoulder Selected</td>
+  <td>Joint Mode: Shoulder Selected teleoperation.</td>
 </tr>
 </table>
 
