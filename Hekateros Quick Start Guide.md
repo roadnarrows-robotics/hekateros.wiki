@@ -287,7 +287,14 @@ When the **_hek_panel_** has launched, the following window will appear with mos
 The **_hek_panel_** is divided into 6 frames (from top to bottom): Title frame, Left and Right Button trays, Robot Status, Joint State, and Message Status Bar.
 
 #### Hekateros Teleoperation
-While the Hekateros panel offers a wide variety of flexible and powerful control options, the arm can be manually controlled using a gamepad. Locate the gamepad controller, the USB dongle, and USB Standard A to mini A/B adaptor included with the Hekateros arm. The adaptor and dongle should be plugged into the USB port located at the base of the arm. When the dongle is plugged in, press and briefly hold the sync button  on the dongle and on the gamepad simultaneously. Once the controller has paired with the dongle, press the start button on the gamepad and manual control mode will be activated.
+While the Hekateros panel offers a wide variety of flexible and powerful control options, the arm can be manually controlled using a gamepad. Locate the:
+* the gamepad controller
+* the gamepad USB dongle
+* the USB Standard A to mini A/B adapter cable
+
+All three are included with the Hekateros arm. The adapter cable and dongle should be plugged into the USB mini A/B port located at the base of the arm.
+
+When the dongle is plugged in, press and briefly hold the sync button  on the dongle and on the gamepad simultaneously. Once the controller has paired with the dongle, press the start button on the gamepad and manual control mode will be activated.
 
 See the [Teleoperation](https://github.com/roadnarrows-robotics/hekateros/wiki/Teleoperation) page on the Hekateros github [wiki](https://github.com/roadnarrows-robotics/hekateros/wiki) for detailed information.
 
