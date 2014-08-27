@@ -6,9 +6,9 @@ Teleoperation is the manual operation of a Hekateros at a distance. This is acco
 
 ## Robot Operation Modes
 ROS Industrial defines two operational modes of a robot manipulator. Hekateros adheres to this model of operation.
-### Auto
+### Auto Mode
 The robot can make autonomous moves via some controlling program(s).
-### Manual
+### Manual Mode
 The robot is under the direct control of a person or persons. Examples are teleoperation and training. Manual mode preempts auto mode.
 
 ## HIDs
