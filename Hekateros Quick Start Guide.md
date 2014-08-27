@@ -70,13 +70,13 @@ Congratulations! Let RoadNarrows be the first to thank you for purchasing a Heka
 
 More detailed documentation is available online at:
 
-* https://github.com/roadnarrows-robotics/hekateros
+* <b>https://github.com/roadnarrows-robotics/hekateros</b>
  * Hekateros github home page
-* https://github.com/roadnarrows-robotics/hekateros/wiki
- * Hekateros github wiki page**
-* http://www.roadnarrows-store.com/manufacturers/roadnarrows/hekateros-arm.html
+* <b>https://github.com/roadnarrows-robotics/hekateros/wiki</b>
+ * Hekateros github wiki page
+* <b>http://www.roadnarrows-store.com/manufacturers/roadnarrows/hekateros-arm.html</b>
  * RoadNarrows Store page
-* http://www.roadnarrows.com/Hekateros
+* <b>http://www.roadnarrows.com/Hekateros</b>
  * RoadNarrows R&amp;D page
 
 ### What is a “Hekateros”?
@@ -288,11 +288,11 @@ The **_hek_panel_** is divided into 6 frames (from top to bottom): Title frame, 
 
 #### Hekateros Teleoperation
 While the Hekateros panel offers a wide variety of flexible and powerful control options, the arm can be manually controlled using a gamepad. Locate the:
-* the gamepad controller
+* the gamepad wireless controller
 * the gamepad USB dongle
-* the USB Standard A to mini A/B adapter cable
+* the USB Standard A to mini A/B adapter
 
-All three are included with the Hekateros arm. The adapter cable and dongle should be plugged into the USB mini A/B port located at the base of the arm.
+All three are included with the Hekateros arm. The adapter and dongle should be plugged into the USB mini A/B port located at the base of the arm.
 
 When the dongle is plugged in, press and briefly hold the sync button  on the dongle and on the gamepad simultaneously. Once the controller has paired with the dongle, press the start button on the gamepad and manual control mode will be activated.
 
