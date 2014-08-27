@@ -14,7 +14,7 @@
 </tr>
 <tr>
 <td>Sleep / No power</td>
-<td>No communication with ROS</td>
+<td>No communication<br>with hek_teleop</td>
 <td>Paused / EStopped</td>
 </tr>
 <tr>
@@ -24,8 +24,8 @@
 </tr>
 <tr>
 <td>First Person Mode</td>
-<td>Joint Mode Elbow Selected</td>
-<td>Joint Mode Shoulder Selected</td>
+<td>Joint Mode<br>Elbow Selected</td>
+<td>Joint Mode<br>Shoulder Selected</td>
 </tr>
 </table>
 
