@@ -1,4 +1,3 @@
-# &#9785; This Page Is Incomplete
 
 ***
 # Overview
@@ -6,19 +5,44 @@ Teleoperation is the manual operation of a Hekateros at a distance. This is acco
 
 ## Robot Operation Modes
 ROS Industrial defines two operational modes of a robot manipulator. Hekateros adheres to this model of operation.
-### Auto Mode
+### Auto Robot Mode
 The robot can make autonomous moves via some controlling program(s).
-### Manual Mode
+### Manual Robot Mode
 The robot is under the direct control of a person or persons. Examples are teleoperation and training. Manual mode preempts auto mode.
 
 ## HIDs
-The Microsoft&reg; Xbox360&reg; gamepad is currently the only HID supported. Future HIDs are planned to be supported as requested by users.
+The Microsoft&reg; Xbox360&reg; gamepad is currently the only HID supported. Future HIDs are planned to be supported as requested by users. Candidates are:
 * Alternative gamepad manufacturers
 * Keyboard and mouse
 * 3D gesture capturing device
 
 ***
 # Xbox360&reg; Gamepad
+Included with the Hekateros arm are:
+* the gamepad wireless controller
+* the gamepad USB dongle
+* the USB Standard A to mini A/B adapter
+
+The adapter and dongle should be plugged into the USB mini A/B port located at the base of the arm.
+
+## Pairing
+When the dongle is plugged in, press and briefly hold the sync button on the dongle and on the gamepad simultaneously. This procedure should only be necessary when the pairing has been lost. The gamepad and dongle should come from the factory already paired.
+
+## Gamepad Auto-Sleep
+After a fixed time of unuse, the gamepad will autonomously go into sleep mode. The LEDs will turn off. To bring the gamepad out of sleep, press and hold the center Master button.
+
+## Teleoperation Framework
+### Pause
+Press the mapped **Pause** button to pause teleoperation. The Hekateros will transition to the Auto Robot Mode. When teleoperations are paused, all gamepad buttons are disabled except the mapped **Start** button.
+### Start/Resume
+Press the mapped **Start** button on the gamepad to begin teleoperations. The Hekateros will transition to the Manual Robot Mode. Movement buttons are live. Be aware.
+
+**&#8658; Note:**
+Calibration is required prior to driving the Hekateros via manual control.
+
+### Control Modes
+The gamepad has several teleoperation control modes. When first connected to the Hekateros and the Start button is pressed, the First-Person Mode is initiated. Pressing the mapped center **Master** button toggles through the supported teleoperation modes.
+
 ## LED Patterns
 <table>
 <tr>
@@ -49,10 +73,23 @@ The Microsoft&reg; Xbox360&reg; gamepad is currently the only HID supported. Fut
 </table>
 
 ## First-Person Mode
+The First-Person Mode offers control from the perspective of the end-effector camera (similar to that of a first-person video game). The shoulder, elbow, and wrist pitch joints are coupled to a single joy stick motion.
+
 ![xbox360 fp mode](http://www.roadnarrows.com/distro/_res/images/hekateros/HekaterosControllerInFirstPersonMode.png)
 
 ## Individual Joint Mode
+The Individual Joint Mode provides finer control of the individual joints.
+
 ![xbox360 fp mode](http://www.roadnarrows.com/distro/_res/images/hekateros/HekaterosControllerInJointMode.png)
 
 ## Calibration Mode (future)
 ![goat](http://www.roadnarrows.com/distro/+spool/chevre.gif)
+### Design Sketch
+* LED pattern - alternate LEDs 2 and 4 (right side)
+* Back - pause
+* Start - start/resume
+* Master - mode toggle
+* Y - start calibration/cancel calibration
+* X - release
+* A - freeze
+* B - emergency stop
