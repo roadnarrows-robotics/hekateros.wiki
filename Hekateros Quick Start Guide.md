@@ -289,7 +289,7 @@ The **_hek_panel_** is divided into 6 frames (from top to bottom): Title frame, 
 #### Hekateros Teleoperation
 While the Hekateros panel offers a wide variety of flexible and powerful control options, the arm can be manually controlled using a gamepad. Locate the gamepad controller, the USB dongle, and USB Standard A to mini A/B adaptor included with the Hekateros arm. The adaptor and dongle should be plugged into the USB port located at the base of the arm. When the dongle is plugged in, press and briefly hold the sync button  on the dongle and on the gamepad simultaneously. Once the controller has paired with the dongle, press the start button on the gamepad and manual control mode will be activated.
 
-See the [hek_panel](https://github.com/roadnarrows-robotics/hekateros/wiki/Teleoperation) page on the Hekateros github [wiki](https://github.com/roadnarrows-robotics/hekateros/wiki) for detailed information.
+See the [Teleoperation](https://github.com/roadnarrows-robotics/hekateros/wiki/Teleoperation) page on the Hekateros github [wiki](https://github.com/roadnarrows-robotics/hekateros/wiki) for detailed information.
 
 Teleoperation has several control modes. When first connected to the Hekateros, the the "First-Person Mode" is initiated. “First-Person Mode”  offers control from the perspective of the end-effector camera (similar to that of a first-person video game).
 
@@ -298,7 +298,7 @@ Calibration is required prior to driving the Hekateros via manual control.
 
 The following graphic depicts the gamepad button mapping in "First-Person Mode". Take a test drive.
 
-![hek_teleop](http://www.roadnarrows.com/distro/_res/images/hekateros/HekaterosControllerInFirstPersonMode.png)
+![xbox first person](http://www.roadnarrows.com/distro/_res/images/hekateros/HekaterosControllerInFirstPersonMode.png)
 
 ### Calibration
 Before the arm can be used, the calibration action must be run to completion. To start the calibration process, ensure that the Hekateros workspace is clear of obstacles - the arm will self-discover its limits and must not be disrupted by objects that interfere with its movement. Once the calibration is completed, Hekateros is safe and ready for operation.  Calibration is held until termination of the **_hekateros_control_** node, either through user termination or when the system is rebooted or power cycled.
@@ -328,7 +328,7 @@ Hekateros’ control software includes five default “canned” positions, sele
 
 The following figure shows the **Parked**, **Zero Point**, and **Balanced** positions, along with mapped lettered buttons on the game controller.
 
-![hek_panel](http://www.roadnarrows.com/distro/_res/images/hekateros/HekaterosPresetPositions.png)
+![preset positions](http://www.roadnarrows.com/distro/_res/images/hekateros/HekaterosPresetPositions.png)
 
 ### Powering Down
 The power-down sequence helps to protect Hekateros and it’s internal electronics from damaging power surges and possible file corruption. First, Hekateros must be placed in a safe, stable position - powering down the servos will cause the arm to fall. The **Parked Position** is the recommended safe position. Next, use the following command to begin the halt process for the COM:
@@ -337,7 +337,7 @@ root@hekateros:~$ halt
 ```
 Wait for the COM to halt fully. This should take about 30s.
 
-Then toggle the Power Button to the off position. Only the green Power LED should be illuminating.
+Then toggle the Power Button to the off position. Only the green Line Power LED should be illuminating.
 
 ***
 ## Troubleshooting 
