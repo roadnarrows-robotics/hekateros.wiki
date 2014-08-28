@@ -119,7 +119,7 @@ The Individual Joint Mode provides finer control of the individual joints.
 
 ### Example host computer controlled teleoperation
 
-#### &#9654; 1. Plug the Xbox360 dongle into on of your host USB A receptacles.
+#### &#9654; 1. Plug the Xbox360 dongle into your host computer.
 #### &#9654; 2. Open two terminal windows.
 #### &#9654; 3. First window
 ```bash
