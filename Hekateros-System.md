@@ -1,6 +1,17 @@
 # &#9785; This Page Is Incomplete
 # Introduction
+**&#8658; Note:**
+This **Hekateros System** page is intended to serve as a reference manual to provide consolidated information on Hekateros mechanical, electrical, and software systems.
 
+Hekateros is a family of robotic manipulators designed for education, research and light-industrial applications. Named after the Greek word “hekateris” - a dance of swiftly moving hands - Hekateros is a reliable and extensible robot made to meet your lab’s research needs.
+
+## Product Family
+The Hekateros manipulator comes in either a 4DOF (articulated planar arm) or 5DOF (articulated planar arm + rotating base) configuration and may have “long”, “short”, "mini", or custom-sized linkage lengths. Summary:
+<table>
+<tr><td><b>Name</b></td><td><b>Description</b></td><td><b>DOF</b></td><td><b>Acctuators</b></td><td><b>Processor</b></td><td><b>Continuous Rotation</b></td>
+</table>
+
+Your Hekateros manipulator has arrived in either a 4DOF (articulated planar arm) or 5DOF (articulated planar arm + rotating base) configuration and may have “long”, “short”, or custom-sized linkage lengths. Hekateros platforms are ideal for applications and research in robotic control systems, visual-servoing, machine intelligence, artistic installments, and light-manufacturing.
 # Electronics and Mechanics
 ## Overview
 The Hekateros processing system is built around the gumstix&reg; Overo&reg; FireSTORM Comuter-On-Module (COM). The processor is a Texas Instruments DaVinci DM3730 OMAP running at 800Mhz. The architecture is a single core, 32-bit ARM Cortex-A8. Pre-installed is the Linaro (embedded Ubuntu) operating system.
@@ -11,6 +22,7 @@ An Arduino Pro Mini with an ATmega168 16MHz processor provides interfaces to slo
 ## Main Processor
 ## SubProcessor
 ## Joints
+## Slip Rings
 ## Workspace
 
 
