@@ -110,12 +110,12 @@ Hekateros is built with a mounting plate to allow users to attach Hekateros to a
 
 ### Workspace Requirements
 Hekateros requires a clear, well-defined workspace in which to operate. This workspace is defined according to the model of Hekateros being used. The diagrams on the following page describe the workspace for 4DOF and 5DOF arms, as well as Long and Short Hekateros models.
-#### Side View (for all Hekateros models):
+#### Side View (for all Hekateros Standard models):
 Annotated dimensions: Long (Short)
 
 ![Hekateros Reach Side View](http://www.roadnarrows.com/distro/_res/images/hekateros/quickstart/HekaterosReachSideView.png)
 
-#### Top View (for 5DOF Hekateros models only):
+#### Top View (for 5DOF Hekateros Standard models only):
 Annotated dimensions: Long (Short)
 
 ![Hekateros Reach Top View](http://www.roadnarrows.com/distro/_res/images/hekateros/quickstart/HekaterosReachOverheadView.png)
