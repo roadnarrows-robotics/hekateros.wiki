@@ -8,7 +8,7 @@ Hekateros is a family of robotic manipulators designed for education, research a
 Hekateros platforms are ideal for applications and research in robotic control systems, visual-servoing, machine intelligence, artistic installments, and light-manufacturing.
 
 ## Product Family
-The Hekateros manipulator comes in either a 4DOF (articulated planar arm) or 5DOF (articulated planar arm + rotating base) configuration and may have “long”, “short”, "mini", or custom-sized linkage lengths. Summary of features:
+The Hekateros manipulator comes in either a 4DOF (articulated planar arm) or 5DOF (articulated planar arm + rotating base) configuration and may have long, short, mini, or custom-sized linkage lengths. Summary of features:
 
 <table>
 <tr>
@@ -22,18 +22,18 @@ The Hekateros manipulator comes in either a 4DOF (articulated planar arm) or 5DO
 </tr>
 <tr>
   <td>5L</td>
-  <td>5+EE</td>
-  <td>x</td>
-  <td>x</td>
+  <td>5+EE<sup>1</sup></td>
+  <td>863mm</td>
+  <td>0.5Kg</td>
   <td>base<br>wrist rotation</td>
   <td>yes</td>
-  <td>Power, Ethernet, WiFi, Bluetooth, USB host, console, Dynabus, LEDs</td>
+  <td>Power, Ethernet, WiFi, Bluetooth, USB host, console, Dynabus<sup>2</sup>, LEDs</td>
 </tr>
 <tr>
   <td>5S</td>
   <td>5+EE</td>
-  <td>x</td>
-  <td>x</td>
+  <td>579mm</td>
+  <td>0.75Kg</td>
   <td>base<br>wrist rotation</td>
   <td>yes</td>
   <td>Power, Ethernet, WiFi, Bluetooth, USB host, console, Dynabus, LEDs</td>
@@ -41,8 +41,8 @@ The Hekateros manipulator comes in either a 4DOF (articulated planar arm) or 5DO
 <tr>
   <td>4L</td>
   <td>4+EE</td>
-  <td>x</td>
-  <td>x</td>
+  <td>863mm</td>
+  <td>0.5Kg</td>
   <td>wrist rotation</td>
   <td>yes</td>
   <td>Power, Ethernet, WiFi, Bluetooth, USB host, console, Dynabus, LEDs</td>
@@ -50,8 +50,8 @@ The Hekateros manipulator comes in either a 4DOF (articulated planar arm) or 5DO
 <tr>
   <td>4S</td>
   <td>4+EE</td>
-  <td>x</td>
-  <td>x</td>
+  <td>579mm</td>
+  <td>0.75Kg</td>
   <td>wrist rotation</td>
   <td>yes</td>
   <td>Power, Ethernet, WiFi, Bluetooth, USB host, console, Dynabus, LEDs</td>
@@ -60,26 +60,26 @@ The Hekateros manipulator comes in either a 4DOF (articulated planar arm) or 5DO
   <td>5Mini</td>
   <td>5+1</td>
   <td>x</td>
-  <td>x</td>
+  <td>TBD</td>
   <td>no</td>
   <td>no</td>
-  <td>Power, USB2Dynabus</td>
+  <td>Power, USB2Dynabus<sup>3</sup></td>
 </tr>
 <tr>
   <td>4Mini</td>
   <td>4+1</td>
   <td>x</td>
-  <td>x</td>
+  <td>TBD</td>
   <td>no</td>
   <td>no</td>
   <td>Power, USB2Dynabus</td>
 </tr>
 </table>
 
-**&#8658; Note:**
+
 EE = End Effector, which may have 0, 1, or more DOFs.
 
-**&#8658; Note:**
+
 USB2Dynabus is a RoadNarrows product that provides communitcation with the Dynamixel 3-wire bus via USB.
 
 ***
