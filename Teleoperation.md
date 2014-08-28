@@ -1,4 +1,3 @@
-
 ***
 # Overview
 Teleoperation is the manual operation of a Hekateros at a distance. This is accomplished through a operator using a Human Interface Device (HID).
@@ -16,6 +15,27 @@ The Microsoft&reg; Xbox360&reg; gamepad is currently the only HID supported. Fut
 * Keyboard and mouse
 * 3D gesture capturing device
 
+## Teleoperation Framework
+### Pause
+Press the mapped **Pause** button to pause teleoperation. The Hekateros will transition to the Auto Robot Mode. When teleoperations are paused, all HID buttons are disabled except the mapped **Start** button.
+
+### Start/Resume
+Press the mapped **Start** button on the HID to begin or resume teleoperations. The Hekateros will transition to the Manual Robot Mode. Movement buttons are live. Be aware.
+
+**&#8658; Note:**
+Calibration is required prior to driving the Hekateros via manual control.
+
+### Control Modes
+The HID has several teleoperation control modes. When transitioning from pause to active control by pressing the mapped **Start** button, the First-Person Control Mode is initiated. Pressing the mapped **Mode** button toggles through the supported teleoperation modes.
+Supported control modes:
+* First-Person Control Mode
+* Individual Joint Control Mode
+* Calibration Control Mode (future)
+
+### ROS
+
+### Plug-N-Play
+
 ***
 # Xbox360&reg; Gamepad
 Included with the Hekateros arm are:
@@ -25,23 +45,16 @@ Included with the Hekateros arm are:
 
 The adapter and dongle should be plugged into the USB mini A/B port located at the base of the arm.
 
-## Pairing
+### Pairing
 When the dongle is plugged in, press and briefly hold the sync button on the dongle and on the gamepad simultaneously. This procedure should only be necessary when the pairing has been lost. The gamepad and dongle should come from the factory already paired.
 
-## Gamepad Auto-Sleep
+### Gamepad Auto-Sleep
 After a fixed time of unuse, the gamepad will autonomously go into sleep mode. The LEDs will turn off. To bring the gamepad out of sleep, press and hold the center Master button.
 
-## Teleoperation Framework
-### Pause
-Press the mapped **Pause** button to pause teleoperation. The Hekateros will transition to the Auto Robot Mode. When teleoperations are paused, all gamepad buttons are disabled except the mapped **Start** button.
-### Start/Resume
-Press the mapped **Start** button on the gamepad to begin teleoperations. The Hekateros will transition to the Manual Robot Mode. Movement buttons are live. Be aware.
-
-**&#8658; Note:**
-Calibration is required prior to driving the Hekateros via manual control.
-
-### Control Modes
-The gamepad has several teleoperation control modes. When first connected to the Hekateros and the Start button is pressed, the First-Person Mode is initiated. Pressing the mapped center **Master** button toggles through the supported teleoperation modes.
+### Mapped Control Buttons
+* **Pause** - Back button
+* **Start/Resume** - Start button
+* **Mode** - center Master button
 
 ## LED Patterns
 <table>
@@ -60,29 +73,29 @@ The gamepad has several teleoperation control modes. When first connected to the
 </tr>
 <tr>
   <td><img src="http://www.roadnarrows.com/distro/_res/images/hekateros/xboxleds_firstperson.gif" alt="leds_firstperson" width="64" width="64" /></td>
-  <td>First Person Mode teleoperation.</td>
+  <td>First-Person Control Mode.</td>
 </tr>
 <tr>
   <td><img src="http://www.roadnarrows.com/distro/_res/images/hekateros/xboxleds_joint_elbow.png" alt="leds_joint_elbow" width="64" width="64" /></td>
-  <td>Joint Mode: Elbow Selected teleoperation.</td>
+  <td>Individual Joint Control Mode: Elbow selected.</td>
 </tr>
 <tr>
   <td><img src="http://www.roadnarrows.com/distro/_res/images/hekateros/xboxleds_joint_shoulder.png" alt="leds_joint_shoulder" width="64" width="64" /></td>
-  <td>Joint Mode: Shoulder Selected teleoperation.</td>
+  <td>Individual Joint Control Mode: Shoulder selected.</td>
 </tr>
 </table>
 
-## First-Person Mode
-The First-Person Mode offers control from the perspective of the end-effector camera (similar to that of a first-person video game). The shoulder, elbow, and wrist pitch joints are coupled to a single joy stick motion.
+## First-Person Control Mode
+The First-Person Mode offers control from the perspective of the end-effector camera (similar to that of a first-person video game). The shoulder, elbow, and wrist pitch joints are coupled to a single joy stick motion. Changing the wrist pitch creates a new imaginary path in Shoulder-Elbow-Wrist plane.
 
 ![xbox360 fp mode](http://www.roadnarrows.com/distro/_res/images/hekateros/HekaterosControllerInFirstPersonMode.png)
 
-## Individual Joint Mode
+## Individual Joint Control Mode
 The Individual Joint Mode provides finer control of the individual joints.
 
 ![xbox360 fp mode](http://www.roadnarrows.com/distro/_res/images/hekateros/HekaterosControllerInJointMode.png)
 
-## Calibration Mode (future)
+## Calibration Control Mode (future)
 ![goat](http://www.roadnarrows.com/distro/+spool/chevre.gif)
 ### Design Sketch
 * LED pattern - alternate LEDs 2 and 4 (right side)
@@ -93,3 +106,5 @@ The Individual Joint Mode provides finer control of the individual joints.
 * X - release
 * A - freeze
 * B - emergency stop
+
+## ROS
