@@ -11,13 +11,13 @@ Hekateros platforms are ideal for applications and research in robotic control s
 The Hekateros manipulator comes in either a 4DOF (articulated planar arm) or 5DOF (articulated planar arm + rotating base) configuration and may have “long”, “short”, "mini", or custom-sized linkage lengths. Summary of features:
 <table>
 <tr>
-  <td>Model</td>
-  <td><b>DOF</b></td>
-  <td><b>Reach</b></td>
-  <td><b>Payload</b></td>
-  <td><b>Continuous Rotation</b></td>
-  <td><b>Processor</b></td>
-  <td width="20%"><b>Interfaces</b></td>
+  <th>Model</th>
+  <th>DOF</th>
+  <th>Reach</th>
+  <th>Payload</th>
+  <th>Continuous Rotation</th>
+  <th>Processor</th>
+  <th style="width:20%;">Interfaces</th>
 </tr>
 <tr>
   <td>5L</td>
@@ -26,7 +26,7 @@ The Hekateros manipulator comes in either a 4DOF (articulated planar arm) or 5DO
   <td>x</td>
   <td>base, wrist rotation</td>
   <td>yes</td>
-  <td width="20%">Power, Ethernet, WiFi, Bluetooth, USB host, console, Dynabus, LEDs</td>
+  <td>Power, Ethernet, WiFi, Bluetooth, USB host, console, Dynabus, LEDs</td>
 </tr>
 <tr>
   <td>5S</td>
