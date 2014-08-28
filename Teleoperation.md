@@ -33,6 +33,9 @@ Supported control modes:
 * Calibration Control Mode (future)
 
 ### ROS
+Hekateros teleoperation is ROSified. That means that all processes involved in teleoperation are ROS nodes. The nodes are a HID-specific node, **_hek_teleop_**, and **_hekateros_control_**. Their connectivity are illustrated below:
+
+![teleop nodes](http://www.roadnarrows.com/distro/_res/images/hekateros/teleopnodes_gen.png)
 
 ### Plug-N-Play
 
@@ -108,3 +111,4 @@ The Individual Joint Mode provides finer control of the individual joints.
 * B - emergency stop
 
 ## ROS
+![xbox teleop nodes](http://www.roadnarrows.com/distro/_res/images/hekateros/teleopnodes_xbox360.png)
