@@ -1,7 +1,7 @@
 # &#9785; This Page Is Incomplete
 # Introduction
 **&#8658; Note:**
-This **Hekateros System** page is intended to serve as a reference manual to provide consolidated information on Hekateros mechanical, electrical, and software systems.
+The **Hekateros System** page is intended to serve as a reference manual to provide consolidated information on Hekateros mechanical, electrical, and software systems.
 
 Hekateros is a family of robotic manipulators designed for education, research and light-industrial applications. Named after the Greek word “hekateris” - a dance of swiftly moving hands - Hekateros is a reliable and extensible robot made to meet your lab’s research needs.
 
@@ -9,6 +9,7 @@ Hekateros platforms are ideal for applications and research in robotic control s
 
 ## Product Family
 The Hekateros manipulator comes in either a 4DOF (articulated planar arm) or 5DOF (articulated planar arm + rotating base) configuration and may have “long”, “short”, "mini", or custom-sized linkage lengths. Summary of features:
+
 <table>
 <tr>
   <th>Model</th>
@@ -22,18 +23,18 @@ The Hekateros manipulator comes in either a 4DOF (articulated planar arm) or 5DO
 <tr>
   <td>5L</td>
   <td>5+EE</td>
-  <td>x</td>Your Hekateros manipulator has arrived in either a 4DOF (articulated planar arm) or 5DOF (articulated planar arm + rotating base) configuration and may have “long”, “short”, or custom-sized linkage lengths.
   <td>x</td>
-  <td>base, wrist rotation</td>
+  <td>x</td>
+  <td>base<br>wrist rotation</td>
   <td>yes</td>
   <td>Power, Ethernet, WiFi, Bluetooth, USB host, console, Dynabus, LEDs</td>
-</tr>
+</tr>Processor
 <tr>
   <td>5S</td>
   <td>5+EE</td>
   <td>x</td>
   <td>x</td>
-  <td>base, wrist rotation</td>
+  <td>base<br>wrist rotation</td>
   <td>yes</td>
   <td>Power, Ethernet, WiFi, Bluetooth, USB host, console, Dynabus, LEDs</td>
 </tr>
@@ -57,13 +58,13 @@ The Hekateros manipulator comes in either a 4DOF (articulated planar arm) or 5DO
 </tr>
 <tr>
   <td>5Mini</td>
-  <td>5+1</td>
+  <td>5+1</td>Processor
   <td>x</td>
   <td>x</td>
   <td>no</td>
   <td>no</td>
-  <td>Power, USB2Dynbus</td>
-</tr>
+  <td>Power, USB2Dynabus</td>
+</tr>Processor
 <tr>
   <td>4Mini</td>
   <td>4+1</td>
@@ -71,13 +72,17 @@ The Hekateros manipulator comes in either a 4DOF (articulated planar arm) or 5DO
   <td>x</td>
   <td>no</td>
   <td>no</td>
-  <td>Power, USB2Dynbus</td>
+  <td>Power, USB2Dynabus</td>
 </tr>
 </table>
+
 **&#8658; Note:**
 EE = End Effector, which may have 0, 1, or more DOFs.
 
- 
+**&#8658; Note:**
+USB2Dynabus is a RoadNarrows product that provides communitcation with the Dynamixel 3-wire bus via USB.
+
+***
 # Electronics and Mechanics
 ## Overview
 The Hekateros processing system is built around the gumstix&reg; Overo&reg; FireSTORM Comuter-On-Module (COM). The processor is a Texas Instruments DaVinci DM3730 OMAP running at 800Mhz. The architecture is a single core, 32-bit ARM Cortex-A8. Pre-installed is the Linaro (embedded Ubuntu) operating system.
@@ -94,7 +99,7 @@ An Arduino Pro Mini with an ATmega168 16MHz processor provides interfaces to slo
 ## Coordinate System
 ## Units
 
-
+***
 # Software Configuration
 ## Overview
 16 gigabyte sc micro
