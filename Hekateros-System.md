@@ -6,9 +6,10 @@ This **Hekateros System** page is intended to serve as a reference manual to pro
 Hekateros is a family of robotic manipulators designed for education, research and light-industrial applications. Named after the Greek word “hekateris” - a dance of swiftly moving hands - Hekateros is a reliable and extensible robot made to meet your lab’s research needs.
 
 ## Product Family
-The Hekateros manipulator comes in either a 4DOF (articulated planar arm) or 5DOF (articulated planar arm + rotating base) configuration and may have “long”, “short”, "mini", or custom-sized linkage lengths. Summary:
+The Hekateros manipulator comes in either a 4DOF (articulated planar arm) or 5DOF (articulated planar arm + rotating base) configuration and may have “long”, “short”, "mini", or custom-sized linkage lengths. Summary of features:
 <table>
-<tr><td><b>Name</b></td><td><b>Description</b></td><td><b>DOF</b></td><td><b>Acctuators</b></td><td><b>Processor</b></td><td><b>Continuous Rotation</b></td>
+<tr><td><b>Name</b></td></td><td><b>DOF</b></td><td><b>Actuators</b></td><td><b>Processor</b></td><td><b>Continuous Rotation</b></td></tr>
+<tr><td>Hekateros 5L</td><td>5+EE</td><td>6+EE</td><td>yes</td><td>base, wrist rotation</td></tr>
 </table>
 
 Your Hekateros manipulator has arrived in either a 4DOF (articulated planar arm) or 5DOF (articulated planar arm + rotating base) configuration and may have “long”, “short”, or custom-sized linkage lengths. Hekateros platforms are ideal for applications and research in robotic control systems, visual-servoing, machine intelligence, artistic installments, and light-manufacturing.
