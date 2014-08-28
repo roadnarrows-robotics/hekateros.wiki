@@ -5,26 +5,28 @@ This **Hekateros System** page is intended to serve as a reference manual to pro
 
 Hekateros is a family of robotic manipulators designed for education, research and light-industrial applications. Named after the Greek word “hekateris” - a dance of swiftly moving hands - Hekateros is a reliable and extensible robot made to meet your lab’s research needs.
 
+Hekateros platforms are ideal for applications and research in robotic control systems, visual-servoing, machine intelligence, artistic installments, and light-manufacturing.
+
 ## Product Family
 The Hekateros manipulator comes in either a 4DOF (articulated planar arm) or 5DOF (articulated planar arm + rotating base) configuration and may have “long”, “short”, "mini", or custom-sized linkage lengths. Summary of features:
 <table>
 <tr>
-  <th>Model</th>
-  <th><b>DOF</b></th>
-  <th><b>Reach</b></th>
-  <th><b>Payload</b></th>
-  <th><b>Continuous Rotation</b></th>
-  <th><b>Processor</b></th>
-  <th><b>Interfaces</b></th>
+  <td>Model</td>
+  <td><b>DOF</b></td>
+  <td><b>Reach</b></td>
+  <td><b>Payload</b></td>
+  <td><b>Continuous Rotation</b></td>
+  <td><b>Processor</b></td>
+  <td width="20%"><b>Interfaces</b></td>
 </tr>
 <tr>
   <td>5L</td>
   <td>5+EE</td>
-  <td>x</td>
+  <td>x</td>Your Hekateros manipulator has arrived in either a 4DOF (articulated planar arm) or 5DOF (articulated planar arm + rotating base) configuration and may have “long”, “short”, or custom-sized linkage lengths.
   <td>x</td>
   <td>base, wrist rotation</td>
   <td>yes</td>
-  <td>Power, Ethernet, WiFi, Bluetooth, USB host, console, Dynabus, LEDs</td>
+  <td width="20%">Power, Ethernet, WiFi, Bluetooth, USB host, console, Dynabus, LEDs</td>
 </tr>
 <tr>
   <td>5S</td>
@@ -73,9 +75,9 @@ The Hekateros manipulator comes in either a 4DOF (articulated planar arm) or 5DO
 </tr>
 </table>
 **&#8658; Note:**
-EE = End Effector
+EE = End Effector, which may have 0, 1, or more DOFs.
 
-Your Hekateros manipulator has arrived in either a 4DOF (articulated planar arm) or 5DOF (articulated planar arm + rotating base) configuration and may have “long”, “short”, or custom-sized linkage lengths. Hekateros platforms are ideal for applications and research in robotic control systems, visual-servoing, machine intelligence, artistic installments, and light-manufacturing.
+ 
 # Electronics and Mechanics
 ## Overview
 The Hekateros processing system is built around the gumstix&reg; Overo&reg; FireSTORM Comuter-On-Module (COM). The processor is a Texas Instruments DaVinci DM3730 OMAP running at 800Mhz. The architecture is a single core, 32-bit ARM Cortex-A8. Pre-installed is the Linaro (embedded Ubuntu) operating system.
@@ -85,9 +87,12 @@ An Arduino Pro Mini with an ATmega168 16MHz processor provides interfaces to slo
 ## Hek
 ## Main Processor
 ## SubProcessor
+## Actuators
 ## Joints
 ## Slip Rings
 ## Workspace
+## Coordinate System
+## Units
 
 
 # Software Configuration
