@@ -7,7 +7,7 @@ Hekateros is a family of robotic manipulators designed for education, research a
 Hekateros platforms are ideal for applications and research in robotic control systems, visual-servoing, machine intelligence, artistic installments, and light-manufacturing.
 
 ## Product Family
-The Hekateros manipulator comes in either a 4DOF (articulated planar arm) or 5DOF (articulated planar arm + rotating base) configuration and may have long, short, mini, or custom-sized linkage lengths. Summary of features:
+The Hekateros robotic manipulator comes in either a 4DOF (articulated planar arm) or 5DOF (articulated planar arm + rotating base) configuration and may have long, short, mini, or custom-sized linkage lengths. The Hekateros Standard models are the 5L, 5S, 4L, and 4S. The Hekateros Mini models are the 5Mini and 4Mini. Summary of features:
 
 <table>
 <tr>
@@ -93,23 +93,169 @@ Standard models are the Hekateros 5L, 5S, 4L, and 4S. The figure below highlight
 ### Hekateros Mini
 Mini models are the Hekateros 5Mini and 4Mini
 
-TBD
+TODO - insert diagram here
 
-The Hekateros processing system is built around the gumstix&reg; Overo&reg; FireSTORM Comuter-On-Module (COM). The processor is a Texas Instruments DaVinci DM3730 OMAP running at 800Mhz. The architecture is a single core, 32-bit ARM Cortex-A8. Pre-installed is the Linaro (embedded Ubuntu) operating system.
+## Workspace
+A workspace is the area the robot can reach to perform operations. It is a (sub)portion of the maximum reach space or maximum work envelope. The physical characteristics of the robot define the maximum reach space, including link lengths, joint types and movement ranges.
 
-An Arduino Pro Mini with an ATmega168 16MHz processor provides interfaces to slow, low-level hardware and performs system health monitoring.
+### Hekateros Standard
+The diagrams below describe the maximum reach space for the Standard 4DOF and 5DOF arms, as well as for the Long and Short models. The Long (Short) model dimensions are are annotated as X (Y).
+#### Side View
+![Hekateros Reach Side View](http://www.roadnarrows.com/distro/_res/images/hekateros/quickstart/HekaterosReachSideView.png)
 
-## Hek
+#### Top View (5L/5S Only)
+![Hekateros Reach Top View](http://www.roadnarrows.com/distro/_res/images/hekateros/quickstart/HekaterosReachOverheadView.png)
+
+### Hekateros Mini
+The diagrams below describe the maximum reach space for the Mini 4DOF and 5DOF arms.
+#### Side View
+TODO - insert diagram here
+
+#### Top View
+TODO - insert diagram here
 
 ## Actuators
-## Joints
+All of the Hekateros manipulators use the Robotis&reg; Dynamixel&reg; actuators (commonly referred to as servos). Key Dynamixel features:
+* Arm processor
+* Maxon motor
+* Metal gears
+* 4096 absolute postition  encoder
+* rugged casing
+
+The Dynamixels allow for the distributed processing of real-time critical operations.
+
+## Limit Switches
+Optical limit switches are installed on all of the Hekateros Standard joints to aid in calibration and safe operation of the arm. The limit switch on/off data are sent to the Hekateros Subprocessor.
+
+The end effector joint(s) and the Hekateros Mini joints have no optical limit switches. Calibration is done by torque limits. 
+
 ## Slip Rings
-## Workspace
+The Hekateros Standard models contain 360&deg; continuous rotation slip rings. These slip rings provide power and data across a continuous rotating joint. 
+* Base Rotation Slip Ring
+ * Provides base power and data connections between the electronics located in the Base Bay and the System Bay. 5DOF arms only. N/A for 4DOF arms.
+* Wrist Rotation Slip Ring
+  * Provides power and data connections between the electronics located in the System Bay and the End Effector.
+
 ## Coordinate System
+The coordinated system used by the Hekateros have the zero degree position when the arm is straight up and with the end effector completely closed. When viewed from the back facing forward, forward pitch is positive angle, back pitch is negative, counter-clockwise rotation is positive, clockwise rotation is negative, and end effector open is positive.
+
 ## Units
+<table>
+<tr>
+  <th>System</th>
+  <th>Position</th>
+  <th>Velocity</th>
+  <th>Acceleration</th>
+  <th>Torque</th>
+</tr>
+<tr>
+  <td>ROS Industrial</td>
+  <td>radians</td>
+  <td>radians/second</td>
+  <td>radians/second<sup>2</sup></td>
+  <td>?</td>
+</tr>
+<tr>
+  <td>Hekateros Embedded</td>
+  <td>radians</td>
+  <td>% of max<sup>&#8224;</sup></td>
+  <td>not used</td>
+  <td>unitless</td>
+</tr>
+<tr>
+  <td>Hekateros GUI</td>
+  <td>degrees</td>
+  <td>% of max<sup>&#8225;</sup></td>
+  <td>not used</td>
+  <td>unitless</td>
+</tr>
+</table>
+
+&#9135;&#9135;&#9135;&#9135;&#9135;
+
+&#8224; The goal is to migrate velocity units to radians/second to be more in-line with ROS industrial.
+
+&#8225; The goal is to migrate velocity units to degrees/second to be more in-line with ROS industrial.
+
+## Joints
+### Hekateros Standard
+<table>
+<tr>
+  <th>Name</th>
+  <th>Type</th>
+  <th>Servo<br>Model</th>
+  <th>&#35;</th>
+  <th>Servo<br>Ids</th>
+  <th>Gear<br>Ratio</th>
+  <th>Min</th>
+  <th>Max</th>
+</tr>
+<tr>
+  <td>base_rot<sup>1</sup></td>
+  <td>continuous</td>
+  <td>MX-64T</td>
+  <td>1</td>
+  <td>1</td>
+  <td>2.0</td>
+  <td>-&#8734;&deg;</td>
+  <td>+&#8734;&deg;</td>
+</tr>
+<tr>
+  <td>shoulder</td>
+  <td>revolute</td>
+  <td>MX-106T</td>
+  <td>2</td>
+  <td>2,3</td>
+  <td>2.0</td>
+  <td>-77.0&deg;</td>
+  <td>+120.0&deg;</td>
+</tr>
+<tr>
+  <td>elbow</td>
+  <td>revolute</td>
+  <td>MX-106T</td>
+  <td>1</td>
+  <td>4</td>
+  <td>4.0</td>
+  <td>-135.0&deg;</td>
+  <td>+135.0&deg;</td>
+</tr>
+<tr>
+  <td>wrist_pitch</td>
+  <td>revolute</td>
+  <td>MX-28T</td>
+  <td>1</td>
+  <td>5</td>
+  <td>1.5</td>
+  <td>-114.0&deg;</td>
+  <td>+114.0&deg;</td>
+</tr>
+<tr>
+  <td>wrist_rot</td>
+  <td>continuous</td>
+  <td>MX-28T</td>
+  <td>1</td>
+  <td>6</td>
+  <td>1.5</td>
+  <td>-&#8734;&deg;</td>
+  <td>+&#8734;&deg;</td>
+</tr>
+</table>  
+
+&#9135;&#9135;&#9135;&#9135;&#9135;
+
+1. Only for 5DOF arms.
+
+### Hekateros Mini
+TODO
+
 ## System Bay
+
 ### Main Processor
-### SubProcessor
+The Hekateros processing system is built around the gumstix&reg; Overo&reg; FireSTORM Comuter-On-Module (COM). The processor is a Texas Instruments DaVinci DM3730 OMAP running at 800Mhz. The architecture is a single core, 32-bit ARM Cortex-A8. Pre-installed is the Linaro (embedded Ubuntu) operating system.
+
+### Subprocessor
+An Arduino Pro Mini with an ATmega168 16MHz processor provides interfaces to slow, low-level hardware and performs system health monitoring.
 
 ***
 # Software Configuration
