@@ -1,4 +1,3 @@
-***
 # Overview
 Teleoperation is the manual operation of a Hekateros at a distance. This is accomplished through a operator using a Human Interface Device (HID).
 
@@ -118,6 +117,17 @@ The Individual Joint Mode provides finer control of the individual joints.
 ## ROS
 ![xbox teleop nodes](http://www.roadnarrows.com/distro/_res/images/hekateros/teleopnodes_xbox360.png)
 
-Example host computer controlled teleoperation:
+### Example host computer controlled teleoperation
+
+#### 1. Plug in the Xbox360 dongle in host USB host receptacle.
+#### 2. Open two terminal windows.
+#### 3. First window
 ```bash
+user@host:~$ export ROS_MASTER_URI=http://hekateros:11311
+user@host:~$ rosrun hid xbox_360
+```
+#### 4. Second window
+```bash
+user@host:~$ export ROS_MASTER_URI=http://hekateros:11311
+user@host:~$ rosrun hekateros_control hek_teleop
 ```
