@@ -28,16 +28,21 @@ Calibration is required prior to driving the Hekateros via manual control.
 ### Control Modes
 The HID has several teleoperation control modes. When transitioning from pause to active control by pressing the mapped **Start** button, the First-Person Control Mode is initiated. Pressing the mapped **Mode** button toggles through the supported teleoperation modes.
 Supported control modes:
-* First-Person Control Mode
-* Individual Joint Control Mode
-* Calibration Control Mode (future)
+<table>
+<tr><td>First-Person Control Mode</td><td>Teleop control from the perspective of the end-effector camera</td></tr>
+<tr><td>Individual Joint Control Mode</td><td>Teleop control of the individual joints</td></tr>
+<tr><td>Calibration Control Mode (future)</td><td>Calibration, freeze, and release operations.</td></tr>
+</table>
 
 ### ROS
-Hekateros teleoperation is ROSified. That means that all processes involved in teleoperation are ROS nodes. The nodes are a HID-specific node, **_hek_teleop_**, and **_hekateros_control_**. Their connectivity are illustrated below:
+Hekateros teleoperation is ROSified. That means that all processes involved in teleoperation are ROS nodes. The nodes are the HID-specific node, **_hek_teleop_**, and **_hekateros_control_**. Their connectivity are illustrated below:
 
 ![teleop nodes](http://www.roadnarrows.com/distro/_res/images/hekateros/teleopnodes_gen.png)
 
+Being ROS nodes, the user has flexibility on where to teleop the Hekateros. The HID-specific and **_hek_teleop_** nodes may run on the Hekateros target or on a Hekateros configured host client. Only the **_hekateros_control_** is required to run on target. An operator may have a gamepad plugged into her Hekateros host computer and control a Hekateros from halfway around the world. The only requirement is end-to-end network availability.
+
 ### Plug-N-Play
+On target, the HID-specific application is a daemon process that automatically transitions into the ROS node when the corresponding HID is discovered, usually on one of the Hekateros USB host ports. This feature allows for plug-n-play teleoperation.
 
 ***
 # Xbox360&reg; Gamepad
@@ -89,7 +94,7 @@ After a fixed time of unuse, the gamepad will autonomously go into sleep mode. T
 </table>
 
 ## First-Person Control Mode
-The First-Person Mode offers control from the perspective of the end-effector camera (similar to that of a first-person video game). The shoulder, elbow, and wrist pitch joints are coupled to a single joy stick motion. Changing the wrist pitch creates a new imaginary path in Shoulder-Elbow-Wrist plane.
+The First-Person Mode offers control from the perspective of the end-effector camera (similar to that of a first-person video game). The shoulder, elbow, and wrist pitch joints are coupled to a single joy stick motion. Changing the wrist pitch creates a new imaginary path in Shoulder-Elbow-Wrist plane to follow.
 
 ![xbox360 fp mode](http://www.roadnarrows.com/distro/_res/images/hekateros/HekaterosControllerInFirstPersonMode.png)
 
@@ -112,3 +117,7 @@ The Individual Joint Mode provides finer control of the individual joints.
 
 ## ROS
 ![xbox teleop nodes](http://www.roadnarrows.com/distro/_res/images/hekateros/teleopnodes_xbox360.png)
+
+Example host computer controlled teleoperation:
+```bash
+```
