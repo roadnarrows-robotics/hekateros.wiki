@@ -16,7 +16,7 @@ The Hekateros manipulator comes in either a 4DOF (articulated planar arm) or 5DO
   <th>Reach</th>
   <th>Payload</th>
   <th>Continuous Rotation</th>
-  <th>Processor</th>
+  <th>&mu;P</th>
   <th style="width:20%;">Interfaces</th>
 </tr>
 <tr>
