@@ -1,6 +1,5 @@
 # &#9785; This Page Is Incomplete
 # Introduction
-**&#8658; Note:**
 The **Hekateros System** page is intended to serve as a reference manual to provide consolidated information on Hekateros mechanical, electrical, and software systems.
 
 Hekateros is a family of robotic manipulators designed for education, research and light-industrial applications. Named after the Greek word “hekateris” - a dance of swiftly moving hands - Hekateros is a reliable and extensible robot made to meet your lab’s research needs.
@@ -76,11 +75,12 @@ The Hekateros manipulator comes in either a 4DOF (articulated planar arm) or 5DO
 </tr>
 </table>
 
+&#9135;&#9135;&#9135;&#9135;&#9135;
 
-EE = End Effector, which may have 0, 1, or more DOFs.
+1. EE = End Effector. The long and short models support various end effectors, which may have 0, 1, or more DOFs.
 
-
-USB2Dynabus is a RoadNarrows product that provides communitcation with the Dynamixel 3-wire bus via USB.
+2. The Dynabus is a 3-wire serial, half-duplex bus used to power and communicate with the Robotis&reg; Dynamixel&reg; actuators.
+3. USB2Dynabus is a RoadNarrows product that provides communitcation with the Dynamixel 3-wire bus via USB.
 
 ***
 # Electronics and Mechanics
