@@ -1,3 +1,4 @@
+# &#9785; This Page Is Incomplete
 # Introduction
 
 # Electronics and Mechanics
@@ -5,6 +6,13 @@
 The Hekateros processing system is built around the gumstix&reg; Overo&reg; FireSTORM Comuter-On-Module (COM). The processor is a Texas Instruments DaVinci DM3730 OMAP running at 800Mhz. The architecture is a single core, 32-bit ARM Cortex-A8. Pre-installed is the Linaro (embedded Ubuntu) operating system.
 
 An Arduino Pro Mini with an ATmega168 16MHz processor provides interfaces to slow, low-level hardware and performs system health monitoring.
+
+## Hek
+## Main Processor
+## SubProcessor
+## Joints
+## Workspace
+
 
 # Software Configuration
 ## Overview
