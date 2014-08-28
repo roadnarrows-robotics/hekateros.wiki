@@ -85,6 +85,11 @@ The Hekateros manipulator comes in either a 4DOF (articulated planar arm) or 5DO
 ***
 # Mechanics and Electronics
 ## Overview
+### Hekateros Large
+![Hekateros_5L](http://www.roadnarrows.com/distro/_res/images/hekateros/quickstart/HekaterosPortsAndPhysicalOverview-1.3.png)
+### Hekateros Mini
+TBD
+
 The Hekateros processing system is built around the gumstix&reg; Overo&reg; FireSTORM Comuter-On-Module (COM). The processor is a Texas Instruments DaVinci DM3730 OMAP running at 800Mhz. The architecture is a single core, 32-bit ARM Cortex-A8. Pre-installed is the Linaro (embedded Ubuntu) operating system.
 
 An Arduino Pro Mini with an ATmega168 16MHz processor provides interfaces to slow, low-level hardware and performs system health monitoring.
