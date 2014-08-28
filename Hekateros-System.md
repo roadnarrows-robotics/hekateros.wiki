@@ -8,9 +8,72 @@ Hekateros is a family of robotic manipulators designed for education, research a
 ## Product Family
 The Hekateros manipulator comes in either a 4DOF (articulated planar arm) or 5DOF (articulated planar arm + rotating base) configuration and may have “long”, “short”, "mini", or custom-sized linkage lengths. Summary of features:
 <table>
-<tr><td><b>Name</b></td></td><td><b>DOF</b></td><td><b>Actuators</b></td><td><b>Processor</b></td><td><b>Continuous Rotation</b></td></tr>
-<tr><td>Hekateros 5L</td><td>5+EE</td><td>6+EE</td><td>yes</td><td>base, wrist rotation</td></tr>
+<tr>
+  <th>Model</th>
+  <th><b>DOF</b></th>
+  <th><b>Reach</b></th>
+  <th><b>Payload</b></th>
+  <th><b>Continuous Rotation</b></th>
+  <th><b>Processor</b></th>
+  <th><b>Interfaces</b></th>
+</tr>
+<tr>
+  <td>5L</td>
+  <td>5+EE</td>
+  <td>x</td>
+  <td>x</td>
+  <td>base, wrist rotation</td>
+  <td>yes</td>
+  <td>Power, Ethernet, WiFi, Bluetooth, USB host, console, Dynabus, LEDs</td>
+</tr>
+<tr>
+  <td>5S</td>
+  <td>5+EE</td>
+  <td>x</td>
+  <td>x</td>
+  <td>base, wrist rotation</td>
+  <td>yes</td>
+  <td>Power, Ethernet, WiFi, Bluetooth, USB host, console, Dynabus, LEDs</td>
+</tr>
+<tr>
+  <td>4L</td>
+  <td>4+EE</td>
+  <td>x</td>
+  <td>x</td>
+  <td>wrist rotation</td>
+  <td>yes</td>
+  <td>Power, Ethernet, WiFi, Bluetooth, USB host, console, Dynabus, LEDs</td>
+</tr>
+<tr>
+  <td>4S</td>
+  <td>4+EE</td>
+  <td>x</td>
+  <td>x</td>
+  <td>wrist rotation</td>
+  <td>yes</td>
+  <td>Power, Ethernet, WiFi, Bluetooth, USB host, console, Dynabus, LEDs</td>
+</tr>
+<tr>
+  <td>5Mini</td>
+  <td>5+1</td>
+  <td>x</td>
+  <td>x</td>
+  <td>no</td>
+  <td>no</td>
+  <td>Power, USB2Dynbus</td>
+</tr>
+<tr>
+  <td>4Mini</td>
+  <td>4+1</td>
+  <td>x</td>
+  <td>x</td>
+  <td>no</td>
+  <td>no</td>
+  <td>Power, USB2Dynbus</td>
+</tr>
 </table>
+**&#8658; Note:**
+EE = End Effector
 
 Your Hekateros manipulator has arrived in either a 4DOF (articulated planar arm) or 5DOF (articulated planar arm + rotating base) configuration and may have “long”, “short”, or custom-sized linkage lengths. Hekateros platforms are ideal for applications and research in robotic control systems, visual-servoing, machine intelligence, artistic installments, and light-manufacturing.
 # Electronics and Mechanics
