@@ -83,21 +83,23 @@ The Hekateros manipulator comes in either a 4DOF (articulated planar arm) or 5DO
 3. USB2Dynabus is a RoadNarrows product that provides communitcation with the Dynamixel 3-wire bus via USB.
 
 ***
-# Electronics and Mechanics
+# Mechanics and Electronics
 ## Overview
 The Hekateros processing system is built around the gumstix&reg; Overo&reg; FireSTORM Comuter-On-Module (COM). The processor is a Texas Instruments DaVinci DM3730 OMAP running at 800Mhz. The architecture is a single core, 32-bit ARM Cortex-A8. Pre-installed is the Linaro (embedded Ubuntu) operating system.
 
 An Arduino Pro Mini with an ATmega168 16MHz processor provides interfaces to slow, low-level hardware and performs system health monitoring.
 
 ## Hek
-## Main Processor
-## SubProcessor
+
 ## Actuators
 ## Joints
 ## Slip Rings
 ## Workspace
 ## Coordinate System
 ## Units
+## System Bay
+### Main Processor
+### SubProcessor
 
 ***
 # Software Configuration
