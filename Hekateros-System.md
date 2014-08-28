@@ -16,7 +16,7 @@ The Hekateros manipulator comes in either a 4DOF (articulated planar arm) or 5DO
   <th>DOF</th>
   <th>Reach</th>
   <th>Payload</th>
-  <th>Continuous Rotation</th>
+  <th>Continuous<br>Rotation</th>
   <th>&mu;P</th>
   <th style="width:20%;">Interfaces</th>
 </tr>
@@ -28,7 +28,7 @@ The Hekateros manipulator comes in either a 4DOF (articulated planar arm) or 5DO
   <td>base<br>wrist rotation</td>
   <td>yes</td>
   <td>Power, Ethernet, WiFi, Bluetooth, USB host, console, Dynabus, LEDs</td>
-</tr>Processor
+</tr>
 <tr>
   <td>5S</td>
   <td>5+EE</td>
@@ -58,13 +58,13 @@ The Hekateros manipulator comes in either a 4DOF (articulated planar arm) or 5DO
 </tr>
 <tr>
   <td>5Mini</td>
-  <td>5+1</td>Processor
+  <td>5+1</td>
   <td>x</td>
   <td>x</td>
   <td>no</td>
   <td>no</td>
   <td>Power, USB2Dynabus</td>
-</tr>Processor
+</tr>
 <tr>
   <td>4Mini</td>
   <td>4+1</td>
