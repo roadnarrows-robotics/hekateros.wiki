@@ -347,7 +347,7 @@ The coordinated system used by the Hekateros have the zero degree position when 
   <td>reverse<br>mimic</td>
   <td>MX-28T</td>
   <td>1</td>
-  <td>1</td>
+  <td>10</td>
   <td>2.0</td>
   <td>0.0&deg;</td>
   <td>+60.0&deg;</td>
@@ -358,18 +358,16 @@ The coordinated system used by the Hekateros have the zero degree position when 
   <td>reverse<br>mimic</td>
   <td>MX-28T</td>
   <td>1</td>
-  <td>1</td>
+  <td>10</td>
   <td></td>
   <td></td>
   <td></td>
 </tr>
 </table>
 
-### Hekateros Mini
-TODO
+## Base Bay Electronics
 
-## System Bay
-## Base Bay
+## System Bay Electronics
 
 ### Main Processor
 The Hekateros processing system is built around the gumstix&reg; Overo&reg; FireSTORM Comuter-On-Module (COM). The processor is a Texas Instruments DaVinci DM3730 OMAP running at 800Mhz. The architecture is a single core, 32-bit ARM Cortex-A8. Pre-installed is the Linaro (embedded Ubuntu) operating system.
@@ -377,7 +375,7 @@ The Hekateros processing system is built around the gumstix&reg; Overo&reg; Fire
 ### Subprocessor
 An Arduino Pro Mini with an ATmega168 16MHz processor provides interfaces to slow, low-level hardware and performs system health monitoring.
 
-## End Effector Interface
+## End Effector Electronics
 
 ***
 # Software Configuration
