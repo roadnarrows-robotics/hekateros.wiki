@@ -379,7 +379,7 @@ Reading left to right, the interfaces are:
 <tr><th>Interface</th><th>Description</th></tr>
 <tr>
   <td>Dynabus</td>
-<td>Receptacle to add more Dynamixel 12V, 3-wire servos. The added servos will be connected the same Dynabus, but treated in software as a separate kinematic chain.</td>
+<td>Receptacle to add more Dynamixel 12V, 3-wire servos. The added servos will be connected to the same Dynabus, but treated in software as a separate kinematic chain.</td>
 </tr>
 <tr>
   <td>Status LED</td>
@@ -418,7 +418,7 @@ on - Line power is provided to electronics and servos.
 The System Bay holds the "_brains_" of the Hekateros. All electrical signals from terminate in the System Bay.
 
 #### Main Processor
-The Hekateros processing system is built around the gumstix&reg; Overo&reg; FireSTORM Comuter-On-Module (COM). The processor is a Texas Instruments DaVinci DM3730 OMAP running at 800Mhz. The architecture is a single core, 32-bit ARM Cortex-A8. Pre-installed is the Linaro (embedded Ubuntu) operating system on a microSD card inserted into the microSD slote. The Overo is mounted onto a gumstix Tobi&reg; The Tobi provides Overo power and signal break-outs and Ethernet 10/100baseT.
+The Hekateros processing system is built around the gumstix&reg; Overo&reg; FireSTORM Comuter-On-Module (COM). The processor is a Texas Instruments DaVinci DM3730 OMAP running at 800Mhz. The architecture is a single core, 32-bit ARM Cortex-A8. Pre-installed is the Linaro (embedded Ubuntu) operating system on a microSD card inserted into the Overo microSD slot. The Overo is mounted onto a gumstix Tobi&reg; The Tobi provides Overo power and signal break-outs and Ethernet 10/100baseT.
 
 #### Subprocessor
 An Arduino Pro Mini with an ATmega168 16MHz processor provides interfaces to slow, low-level hardware and performs system health monitoring. Functions:
@@ -455,7 +455,7 @@ Reading left to right, the interfaces are:
 </tr>
 <tr>
   <td>Dynabus</td>
-<td>Receptacle to add more Dynamixel 12V, 3-wire servos. The added servos will be connected the same Dynabus, but treated in software as a separate kinematic chain.</td>
+<td>Receptacle to add more Dynamixel 12V, 3-wire servos. The added servos will be connected to the same Dynabus, but treated in software as a separate kinematic chain.</td>
 </tr>
 <tr>
   <td>USB Standard A(2)</td>
@@ -467,11 +467,35 @@ Reading left to right, the interfaces are:
 </tr>
 <tr>
   <td>Antennae</td>
-<td>WiFi 802.11b/g and Bluetooth</td>
+<td>WiFi 802.11b/g and Bluetooth.</td>
 </tr>
 </table>
 
-### End Effector Interface
+#### End Effector Interface
+The End Effector mechanical, electrical, and software interfaces are open. Hopefully, this will encourages researchers and designs to build (and share) their specific end effectors.
+
+##### Mechanical
+TODO add diagram(s) here
+
+##### Simple End Effector Board
+The RoadNarrows designed board terminates electrical power and signals. Future options will include a processor for "smart" end effectors.
+
+##### Interfaces
+<table>
+<tr><th>Interface</th><th>Description</th></tr>
+<tr>
+  <td>USB Standard A</td>
+<td>Powered USB 2.0 standard A receptacle.</td>
+</tr>
+<tr>
+  <td>Dynabus</td>
+<td>Receptacle to add end effector Dynamixel 12V, 3-wire servos. The added servos will be connected to the same Dynabus, but treated in software as a separate kinematic chain.</td>
+</tr>
+<tr>
+  <td>GPIO</td>
+<td>JST-ZH receptical with two, user-defined input or output GPIOs.</td>
+</tr>
+</table>
 
 ## Hekateros Mini
 TBD
