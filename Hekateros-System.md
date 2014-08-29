@@ -479,6 +479,7 @@ TODO add diagram(s) here
 
 ##### Simple End Effector Board
 The RoadNarrows designed board terminates electrical power and signals. Future options will include a processor for "smart" end effectors.
+TODO add diagram(s) here
 
 ##### Interfaces
 <table>
