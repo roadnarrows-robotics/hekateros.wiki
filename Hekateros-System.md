@@ -191,7 +191,7 @@ The coordinated system used by the Hekateros have the zero degree position when 
   <th>Max</th>
 </tr>
 <tr>
-  <td>base_rot<sup>1</sup></td>
+  <td>base_rot<sup>&#8224;</sup></td>
   <td>continuous</td>
   <td>MX-64T</td>
   <td>1</td>
@@ -241,21 +241,143 @@ The coordinated system used by the Hekateros have the zero degree position when 
   <td>+&#8734;&deg;</td>
 </tr>
 </table>  
-
+ 
 &#9135;&#9135;&#9135;&#9135;&#9135;
 
-1. Only for 5DOF arms.
+&#8224; Only for 5DOF arms.
+
+### Hekateros Mini
+<table>
+<tr>
+  <th>Name</th>
+  <th>Type</th>
+  <th>Servo<br>Model</th>
+  <th>&#35;</th>
+  <th>Servo<br>Ids</th>
+  <th>Gear<br>Ratio</th>
+  <th>Min</th>
+  <th>Max</th>
+</tr>
+<tr>
+  <td>base_rot<sup>&#8224;</sup></td>
+  <td>revolute</td>
+  <td>MX-28T</td>
+  <td>1</td>
+  <td>1</td> 
+&#9135;&#9135;&#9135;&#9135;&#9135;
+
+&#8224; Only for 5DOF arms.
+
+  <td>1.0</td>
+  <td></td>
+  <td></td>
+</tr>
+<tr>
+  <td>shoulder</td>
+  <td>revolute</td>
+  <td>MX-28T</td>
+  <td>1</td>
+  <td>2</td>
+  <td>1.0</td>
+  <td></td>
+  <td></td>
+</tr>
+<tr>
+  <td>elbow</td>
+  <td>revolute</td>
+  <td>MX-28T</td>
+  <td>1</td>
+  <td>4</td>
+  <td>1.0</td>
+  <td></td>
+  <td></td>
+</tr>
+<tr>
+  <td>wrist_pitch</td>
+  <td>revolute</td>
+  <td>MX-28T</td>
+  <td>1</td>
+  <td>5</td>
+  <td>1.0</td>
+  <td></td>
+  <td></td>
+</tr>
+<tr>
+  <td>wrist_rot</td>
+  <td>revolute</td>
+  <td>MX-28T</td>
+  <td>1</td>
+  <td>6</td>
+  <td>1.0</td>
+  <td></td>
+  <td></td>
+</tr>
+<tr>
+  <td>grip</td>
+  <td>reverse<br>mimic</td>
+  <td>MX-28T</td>
+  <td>1</td>
+  <td>10</td>
+  <td>1.0</td>
+  <td></td>
+  <td></td>
+</tr>
+</table>
+ 
+&#9135;&#9135;&#9135;&#9135;&#9135;
+
+&#8224; Only for 5DOF arms.
+
+### End Effector
+<table>
+<tr>
+  <th>Product</th>
+  <th>Name</th>
+  <th>Type</th>
+  <th>Servo<br>Model</th>
+  <th>&#35;</th>
+  <th>Servo<br>Ids</th>
+  <th>Gear<br>Ratio</th>
+  <th>Min</th>
+  <th>Max</th>
+</tr>
+<tr>
+  <td>Graboid</td>
+  <td>grip</sup></td>
+  <td>reverse<br>mimic</td>
+  <td>MX-28T</td>
+  <td>1</td>
+  <td>1</td>
+  <td>2.0</td>
+  <td>0.0&deg;</td>
+  <td>+60.0&deg;</td>
+</tr>
+<tr>
+  <td>Vise</td>
+  <td>grip</sup></td>
+  <td>reverse<br>mimic</td>
+  <td>MX-28T</td>
+  <td>1</td>
+  <td>1</td>
+  <td></td>
+  <td></td>
+  <td></td>
+</tr>
+</table>
 
 ### Hekateros Mini
 TODO
 
 ## System Bay
+## Base Bay
 
 ### Main Processor
 The Hekateros processing system is built around the gumstix&reg; Overo&reg; FireSTORM Comuter-On-Module (COM). The processor is a Texas Instruments DaVinci DM3730 OMAP running at 800Mhz. The architecture is a single core, 32-bit ARM Cortex-A8. Pre-installed is the Linaro (embedded Ubuntu) operating system.
 
 ### Subprocessor
 An Arduino Pro Mini with an ATmega168 16MHz processor provides interfaces to slow, low-level hardware and performs system health monitoring.
+
+## End Effector Interface
 
 ***
 # Software Configuration
