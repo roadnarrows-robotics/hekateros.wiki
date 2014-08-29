@@ -17,16 +17,16 @@ The Hekateros robotic manipulator comes in either a 4DOF (articulated planar arm
   <th>Payload</th>
   <th>Continuous<br>Rotation</th>
   <th>&mu;P</th>
-  <th style="width:20%;">Interfaces</th>
+  <th>Interfaces</th>
 </tr>
 <tr>
   <td>5L</td>
-  <td>5+EE<sup>1</sup></td>
+  <td>5+EE<sup>&#42;</sup></td>
   <td>863mm</td>
   <td>0.5Kg</td>
   <td>base<br>wrist rotation</td>
   <td>yes</td>
-  <td>Power, Ethernet, WiFi, Bluetooth, USB host, console, Dynabus<sup>2</sup>, LEDs</td>
+  <td>Power, Ethernet, WiFi, Bluetooth, USB host, console, Dynabus<sup>&#8224;</sup>, LEDs</td>
 </tr>
 <tr>
   <td>5S</td>
@@ -62,7 +62,7 @@ The Hekateros robotic manipulator comes in either a 4DOF (articulated planar arm
   <td>TBD</td>
   <td>no</td>
   <td>no</td>
-  <td>Power, USB2Dynabus<sup>3</sup></td>
+  <td>Power, USB2Dynabus<sup>&#8225;</sup></td>
 </tr>
 <tr>
   <td>4Mini</td>
@@ -77,10 +77,11 @@ The Hekateros robotic manipulator comes in either a 4DOF (articulated planar arm
 
 &#9135;&#9135;&#9135;&#9135;&#9135;
 
-1. EE = End Effector. The long and short models support various end effectors, which may have 0, 1, or more DOFs.
+&#42; EE = End Effector. The long and short models support various end effectors, which may have 0, 1, or more DOFs.
 
-2. The Dynabus is a 3-wire serial, half-duplex bus used to power and communicate with the Robotis&reg; Dynamixel&reg; actuators.
-3. USB2Dynabus is a RoadNarrows product that provides communitcation with the Dynamixel 3-wire bus via USB.
+&#8224; The Dynabus is a 3-wire serial, half-duplex bus used to power and communicate with the Robotis&reg; Dynamixel&reg; actuators.
+
+&#8225; USB2Dynabus is a RoadNarrows product that provides communitcation with the Dynamixel 3-wire bus via USB.
 
 ***
 # Mechanics and Electronics
@@ -115,12 +116,14 @@ TODO - insert diagram here
 TODO - insert diagram here
 
 ## Actuators
-All of the Hekateros manipulators use the Robotis&reg; Dynamixel&reg; actuators (commonly referred to as servos). Key Dynamixel features:
+All of the Hekateros robotic manipulators use the Robotis&reg; Dynamixel&reg; actuators (commonly referred to as servos). Key Dynamixel features:
 * Arm processor
 * Maxon motor
 * Metal gears
-* 4096 absolute postition  encoder
+* 4096 absolute position  encoder
 * rugged casing
+* bus topology (reduces wiring)
+* well-defined message protocol
 
 The Dynamixels allow for the distributed processing of real-time critical operations.
 
@@ -137,7 +140,7 @@ The Hekateros Standard models contain 360&deg; continuous rotation slip rings. T
   * Provides power and data connections between the electronics located in the System Bay and the End Effector.
 
 ## Coordinate System
-The coordinated system used by the Hekateros have the zero degree position when the arm is straight up and with the end effector completely closed. When viewed from the back facing forward, forward pitch is positive angle, back pitch is negative, counter-clockwise rotation is positive, clockwise rotation is negative, and end effector open is positive.
+The coordinated system used by the Hekateros defines the zero degree position for all joints when the arm is positioned straight up, facing forward, and with the end effector completely closed. When viewed from the back facing forward, forward pitch is positive angle, back pitch is negative, counter-clockwise rotation is positive, clockwise rotation is negative, and end effector open positions positive.
 
 ## Units
 <table>
@@ -173,9 +176,9 @@ The coordinated system used by the Hekateros have the zero degree position when 
 
 &#9135;&#9135;&#9135;&#9135;&#9135;
 
-&#8224; The goal is to migrate velocity units to radians/second to be more in-line with ROS industrial.
+&#8224; The goal is to migrate embedded velocity units to radians/second to be more in-line with ROS industrial.
 
-&#8225; The goal is to migrate velocity units to degrees/second to be more in-line with ROS industrial.
+&#8225; The goal is to migrate displayed velocity units to degrees/second to be more in-line with ROS industrial.
 
 ## Joints
 ### Hekateros Standard
@@ -230,7 +233,7 @@ The coordinated system used by the Hekateros have the zero degree position when 
   <td>-114.0&deg;</td>
   <td>+114.0&deg;</td>
 </tr>
-<tr>
+<tr> Pre-installed is the Linaro (embedded Ubuntu) operating system.
   <td>wrist_rot</td>
   <td>continuous</td>
   <td>MX-28T</td>
@@ -263,11 +266,7 @@ The coordinated system used by the Hekateros have the zero degree position when 
   <td>revolute</td>
   <td>MX-28T</td>
   <td>1</td>
-  <td>1</td> 
-&#9135;&#9135;&#9135;&#9135;&#9135;
-
-&#8224; Only for 5DOF arms.
-
+  <td>1</td>
   <td>1.0</td>
   <td></td>
   <td></td>
@@ -365,17 +364,117 @@ The coordinated system used by the Hekateros have the zero degree position when 
 </tr>
 </table>
 
-## Base Bay Electronics
+## Functional Blocks
+### Heketeros Standard
+#### Base
+The Hekateros Base provides a stationary point to mount the arm to a workspace surface, connect external electrical cables, and easily scan status. The base electrical interface is located at the back of the arm.
 
-## System Bay Electronics
+##### Base Board
+The RoadNarrows designed Base board, mounted internally, serves to route the external electrical interfaces between the Base and the System Bay.
 
-### Main Processor
-The Hekateros processing system is built around the gumstix&reg; Overo&reg; FireSTORM Comuter-On-Module (COM). The processor is a Texas Instruments DaVinci DM3730 OMAP running at 800Mhz. The architecture is a single core, 32-bit ARM Cortex-A8. Pre-installed is the Linaro (embedded Ubuntu) operating system.
+##### Interfaces
+Reading left to right, the interfaces are:
 
-### Subprocessor
-An Arduino Pro Mini with an ATmega168 16MHz processor provides interfaces to slow, low-level hardware and performs system health monitoring.
+<table>
+<tr><th>Interface</th><th>Description</th></tr>
+<tr>
+  <td>Dynabus</td>
+<td>Receptacle to add more Dynamixel 12V, 3-wire servos. The added servos will be connected the same Dynabus, but treated in software as a separate kinematic chain.</td>
+</tr>
+<tr>
+  <td>Status LED</td>
+<td>The blue LED indicates power and service status.</td>
+</tr>
+<tr>
+  <td>Power Rocker Button</td>
+<td>off - power is killed to all 5V electronics; Dynabus 12V power is killed.<br>
+on - Line power is provided to electronics and servos.
+</td>
+</tr>
+<tr>
+  <td>USB mini A/B</td>
+<td>Powered USB 2.0 mini A/B receptacle. Only the USB host interface is supported. Ideal location to plug in the gamepad </td>
+</tr>
+<tr>
+  <td>Ethernet</td>
+<td>RJ-45 receptacle for Ethernet 10/100baseT.<br>
+&#8658; Note: Although Ethernet should be plug-n-play, Linaro only checks during boot up.</td>
+</tr>
+<tr>
+  <td>Line Power LED</td>
+<td>The green/red LED indicates input power (green) or the circuit breaker is broken (red).</td>
+</tr>
+<tr>
+  <td>Line Power</td>
+<td>Barrel receptacle to plug the 12V power into the Hekateros.</td>
+</tr>
+<tr>
+  <td>Breaker Reset Button</td>
+<td>Push in to reset.</td>
+</tr>
+</table>
+ 
+### System Bay
+The System Bay holds the "_brains_" of the Hekateros. All electrical signals from terminate in the System Bay.
 
-## End Effector Electronics
+#### Main Processor
+The Hekateros processing system is built around the gumstix&reg; Overo&reg; FireSTORM Comuter-On-Module (COM). The processor is a Texas Instruments DaVinci DM3730 OMAP running at 800Mhz. The architecture is a single core, 32-bit ARM Cortex-A8. Pre-installed is the Linaro (embedded Ubuntu) operating system on a microSD card inserted into the microSD slote. The Overo is mounted onto a gumstix Tobi&reg; The Tobi provides Overo power and signal break-outs and Ethernet 10/100baseT.
+
+#### Subprocessor
+An Arduino Pro Mini with an ATmega168 16MHz processor provides interfaces to slow, low-level hardware and performs system health monitoring. Functions:
+* in-service/out-of-service monitoring
+* Alarm and Status LED management
+* Optical limit switch monitoring
+* GPIO to/from Overo
+* GPIO to/from End Effector interface
+
+#### Powered USB Hub
+The powered 7-port USB 2.0 hub expands the single Main Processor USB port into several internal and external ports.
+
+#### System Hub
+The RoadNarrows designed System Hub board provides:
+* DC/DC conversion
+* USB to Dynamixel protocol bridge
+* USB to Subprocessor communication
+* GPIO
+* power and signal routing between external and System Bay internal components. 
+
+### Equipment Decks
+The Equipment Decks provide mechanical and electrical attachment points for additional hardware that should be mounted within the dynamic workspace.
+The left Equipment Deck is located above the System Bay.
+The right Equipment Deck is on the opposite side at the base of the shoulder joint. The left Equipment Deck also contain electrical interfaces.
+
+##### Interfaces
+Reading left to right, the interfaces are:
+
+<table>
+<tr><th>Interface</th><th>Description</th></tr>
+<tr>
+  <td>Alarm LED</td>
+<td>The red LED indicates alarm and service status.</td>
+</tr>
+<tr>
+  <td>Dynabus</td>
+<td>Receptacle to add more Dynamixel 12V, 3-wire servos. The added servos will be connected the same Dynabus, but treated in software as a separate kinematic chain.</td>
+</tr>
+<tr>
+  <td>USB Standard A(2)</td>
+<td>Two powered USB 2.0 standard A receptacles.</td>
+</tr>
+<tr>
+  <td>USB Console</td>
+<td>USB mini B receptacle. The console provides low-level serial interface to the Overo.</td>
+</tr>
+<tr>
+  <td>Antennae</td>
+<td>WiFi 802.11b/g and Bluetooth</td>
+</tr>
+</table>
+
+### End Effector Interface
+
+## Hekateros Mini
+TBD
 
 ***
 # Software Configuration
