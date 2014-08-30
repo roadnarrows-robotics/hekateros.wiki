@@ -1,4 +1,3 @@
-# &#9785; This Page Is Incomplete
 # Introduction
 The **Hekateros System** page is intended to serve as a reference manual to provide consolidated information on Hekateros mechanical, electrical, and software systems.
 
@@ -233,7 +232,7 @@ The coordinated system used by the Hekateros defines the zero degree position fo
   <td>-114.0&deg;</td>
   <td>+114.0&deg;</td>
 </tr>
-<tr> Pre-installed is the Linaro (embedded Ubuntu) operating system.
+<tr>
   <td>wrist_rot</td>
   <td>continuous</td>
   <td>MX-28T</td>
@@ -504,7 +503,12 @@ TBD
 ***
 # Software Configuration
 ## Overview
-16 gigabyte sc micro
+The Hekateros Standard target software image is stored on a 16GB microSD card inserted into the Main Processor. The image includes:
+* Boot files
+* Linaro (embedded Ubuntu) operating system.
+* Device drivers
+* File system
+* Applications
 
 ## User Accounts
 The Hekateros comes configured with two user accounts:
