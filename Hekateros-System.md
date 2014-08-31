@@ -8,7 +8,7 @@ Hekateros platforms are ideal for applications and research in robotic control s
 ## Product Family
 The Hekateros robotic manipulator comes in either a 4DOF (articulated planar arm) or 5DOF (articulated planar arm + rotating base) configuration and may have long, short, mini, or custom-sized linkage lengths. The Hekateros Standard models are the 5L, 5S, 4L, and 4S. The Hekateros Mini models are the 5Mini and 4Mini. Summary of features:
 
-<table>
+<table style="font-size: 50%;">
 <tr>
   <th>Model</th>
   <th>DOF</th>
