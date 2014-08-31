@@ -14,7 +14,7 @@ Well any way you look at it... you're in luck! This wiki will help you learn eve
 * [**Calibration**](https://github.com/roadnarrows-robotics/hekateros/wiki/Calibraton)
 * [**Teleoperation**](https://github.com/roadnarrows-robotics/hekateros/wiki/Teleoperation)
 * [**Hekateros ROS**](https://github.com/roadnarrows-robotics/hekateros/wiki/Robot-Operating-System)
-* [**Hekateros System**](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-System)
+* [**Hekateros Reference**](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Reference)
 
 Enjoy!
 
