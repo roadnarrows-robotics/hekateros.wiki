@@ -1,5 +1,5 @@
 # Introduction
-The **Hekateros Reference** page is intended to serve as a reference manual to provide consolidated information on Hekateros mechanical, electrical, and software systems.
+The **Hekateros Reference** page provides consolidated, comprehensive information on Hekateros product family mechanical, electrical, and software systems.
 
 Hekateros is a family of robotic manipulators designed for education, research and light-industrial applications. Named after the Greek word “hekateris” - a dance of swiftly moving hands - Hekateros is a reliable and extensible robot made to meet your lab’s research needs.
 
