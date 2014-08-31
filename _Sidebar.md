@@ -21,7 +21,7 @@
  * [**hek_panel**](https://github.com/roadnarrows-robotics/hekateros/wiki/hek_panel)
  * [**hek_teleop**](https://github.com/roadnarrows-robotics/hekateros/wiki/hek_teleop)
  * [**xbox_360**](https://github.com/roadnarrows-robotics/hekateros/wiki/xbox_360)
-* [**Hekateros System**](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Reference)
+* [**Hekateros Reference**](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Reference)
  * [**Mechanics and Electronics**](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Reference#mechanics-and-electronics)
  * [**Sofware Configuration**](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Reference#software-configuration)
 * [**Examples**](https://github.com/roadnarrows-robotics/hekateros/wiki/ROS-Hekateros-Examples)
