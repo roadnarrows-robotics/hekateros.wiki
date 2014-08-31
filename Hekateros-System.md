@@ -14,7 +14,7 @@ The Hekateros robotic manipulator comes in either a 4DOF (articulated planar arm
   <th>DOF</th>
   <th>Reach<br>(mm)</th>
   <th>Payload<br>(Kg)</th>
-  <th>&gt;360&deg;</th>
+  <th>Joints &gt;360&deg;</th>
   <th>&mu;P</th>
   <th>Interfaces</th>
 </tr>
