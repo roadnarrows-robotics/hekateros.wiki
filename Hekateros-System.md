@@ -23,16 +23,16 @@ The Hekateros robotic manipulator comes in either a 4DOF (articulated planar arm
   <td>5+EE<sup>&#42;</sup></td>
   <td>863</td>
   <td>0.5</td>
-  <td>base<br>wrist rotation</td>
+  <td>base, wrist</td>
   <td>yes</td>
-  <td>Power, Ethernet, WiFi, Bluetooth, USB host, console, Dynabus<sup>&#8224;</sup>, LEDs</td>
+  <td>Power, Ethernet, WiFi, Bluetooth, USB, console, Dynabus<sup>&#8224;</sup>, LEDs</td>
 </tr>
 <tr>
   <td>5S</td>
   <td>5+EE</td>
   <td>579</td>
   <td>0.75</td>
-  <td>base<br>wrist rotation</td>
+  <td>base, wrist</td>
   <td>yes</td>
   <td>Power, Ethernet, WiFi, Bluetooth, USB host, console, Dynabus, LEDs</td>
 </tr>
@@ -41,7 +41,7 @@ The Hekateros robotic manipulator comes in either a 4DOF (articulated planar arm
   <td>4+EE</td>
   <td>863</td>
   <td>0.5</td>
-  <td>wrist rotation</td>
+  <td>wrist</td>
   <td>yes</td>
   <td>Power, Ethernet, WiFi, Bluetooth, USB host, console, Dynabus, LEDs</td>
 </tr>
@@ -50,7 +50,7 @@ The Hekateros robotic manipulator comes in either a 4DOF (articulated planar arm
   <td>4+EE</td>
   <td>579</td>
   <td>0.75</td>
-  <td>wrist rotation</td>
+  <td>wrist</td>
   <td>yes</td>
   <td>Power, Ethernet, WiFi, Bluetooth, USB host, console, Dynabus, LEDs</td>
 </tr>
