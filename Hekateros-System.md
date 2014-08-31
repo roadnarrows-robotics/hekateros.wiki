@@ -12,8 +12,8 @@ The Hekateros robotic manipulator comes in either a 4DOF (articulated planar arm
 <tr>
   <th>Model</th>
   <th>DOF</th>
-  <th>Reach</th>
-  <th>Payload</th>
+  <th>Reach<br>(mm)</th>
+  <th>Payload<br>(Kg)</th>
   <th>Continuous<br>Rotation</th>
   <th>&mu;P</th>
   <th>Interfaces</th>
@@ -21,8 +21,8 @@ The Hekateros robotic manipulator comes in either a 4DOF (articulated planar arm
 <tr>
   <td>5L</td>
   <td>5+EE<sup>&#42;</sup></td>
-  <td>863mm</td>
-  <td>0.5Kg</td>
+  <td>863</td>
+  <td>0.5</td>
   <td>base<br>wrist rotation</td>
   <td>yes</td>
   <td>Power, Ethernet, WiFi, Bluetooth, USB host, console, Dynabus<sup>&#8224;</sup>, LEDs</td>
@@ -30,8 +30,8 @@ The Hekateros robotic manipulator comes in either a 4DOF (articulated planar arm
 <tr>
   <td>5S</td>
   <td>5+EE</td>
-  <td>579mm</td>
-  <td>0.75Kg</td>
+  <td>579</td>
+  <td>0.75</td>
   <td>base<br>wrist rotation</td>
   <td>yes</td>
   <td>Power, Ethernet, WiFi, Bluetooth, USB host, console, Dynabus, LEDs</td>
@@ -39,8 +39,8 @@ The Hekateros robotic manipulator comes in either a 4DOF (articulated planar arm
 <tr>
   <td>4L</td>
   <td>4+EE</td>
-  <td>863mm</td>
-  <td>0.5Kg</td>
+  <td>863</td>
+  <td>0.5</td>
   <td>wrist rotation</td>
   <td>yes</td>
   <td>Power, Ethernet, WiFi, Bluetooth, USB host, console, Dynabus, LEDs</td>
@@ -48,8 +48,8 @@ The Hekateros robotic manipulator comes in either a 4DOF (articulated planar arm
 <tr>
   <td>4S</td>
   <td>4+EE</td>
-  <td>579mm</td>
-  <td>0.75Kg</td>
+  <td>579</td>
+  <td>0.75</td>
   <td>wrist rotation</td>
   <td>yes</td>
   <td>Power, Ethernet, WiFi, Bluetooth, USB host, console, Dynabus, LEDs</td>
@@ -57,7 +57,7 @@ The Hekateros robotic manipulator comes in either a 4DOF (articulated planar arm
 <tr>
   <td>5Mini</td>
   <td>5+1</td>
-  <td>x</td>
+  <td>TBD</td>
   <td>TBD</td>
   <td>no</td>
   <td>no</td>
@@ -66,7 +66,7 @@ The Hekateros robotic manipulator comes in either a 4DOF (articulated planar arm
 <tr>
   <td>4Mini</td>
   <td>4+1</td>
-  <td>x</td>
+  <td>TBD</td>
   <td>TBD</td>
   <td>no</td>
   <td>no</td>
