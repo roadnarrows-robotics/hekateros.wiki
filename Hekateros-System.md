@@ -8,18 +8,13 @@ Hekateros platforms are ideal for applications and research in robotic control s
 ## Product Family
 The Hekateros robotic manipulator comes in either a 4DOF (articulated planar arm) or 5DOF (articulated planar arm + rotating base) configuration and may have long, short, mini, or custom-sized linkage lengths. The Hekateros Standard models are the 5L, 5S, 4L, and 4S. The Hekateros Mini models are the 5Mini and 4Mini. Summary of features:
  
-Model  | DOF | Reach<br>(mm) | Payload |
------- | --- | -----         | ------- |
-Content Cell  | Content Cell | 1 | 2 |
-Content Cell  | Content Cell | 3 | 4 |
-
 <table>
 <tr>
   <th>Model</th>
   <th>DOF</th>
   <th>Reach<br>(mm)</th>
   <th>Payload<br>(Kg)</th>
-  <th>Continuous<br>Rotation</th>
+  <th>360&deg;<br>Rotation</th>
   <th>&mu;P</th>
   <th>Interfaces</th>
 </tr>
@@ -34,30 +29,30 @@ Content Cell  | Content Cell | 3 | 4 |
 </tr>
 <tr>
   <td>5S</td>
-  <td>5+EE</td>
+  <td>5+EE<sup>&#42;</sup></td>
   <td>579</td>
   <td>0.75</td>
   <td>base, wrist</td>
   <td>yes</td>
-  <td>Power, Ethernet, WiFi, Bluetooth, USB host, console, Dynabus, LEDs</td>
+  <td>Power, Ethernet, WiFi, Bluetooth, USB, console, Dynabus<sup>&#8224;</sup>, LEDs</td>
 </tr>
 <tr>
   <td>4L</td>
-  <td>4+EE</td>
+  <td>4+EE<sup>&#42;</sup></td>
   <td>863</td>
   <td>0.5</td>
   <td>wrist</td>
   <td>yes</td>
-  <td>Power, Ethernet, WiFi, Bluetooth, USB host, console, Dynabus, LEDs</td>
+  <td>Power, Ethernet, WiFi, Bluetooth, USB, console, Dynabus<sup>&#8224;</sup>, LEDs</td>
 </tr>
 <tr>
   <td>4S</td>
-  <td>4+EE</td>
+  <td>4+EE<sup>&#42;</sup></td>
   <td>579</td>
   <td>0.75</td>
   <td>wrist</td>
   <td>yes</td>
-  <td>Power, Ethernet, WiFi, Bluetooth, USB host, console, Dynabus, LEDs</td>
+  <td>Power, Ethernet, WiFi, Bluetooth, USB, console, Dynabus<sup>&#8224;</sup>, LEDs</td>
 </tr>
 <tr>
   <td>5Mini</td>
@@ -75,7 +70,7 @@ Content Cell  | Content Cell | 3 | 4 |
   <td>TBD</td>
   <td>no</td>
   <td>no</td>
-  <td>Power, USB2Dynabus</td>
+  <td>Power, USB2Dynabus<sup>&#8225;</sup></td>
 </tr>
 </table>
 
