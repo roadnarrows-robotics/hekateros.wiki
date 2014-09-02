@@ -14,7 +14,7 @@ The Hekateros robotic manipulator comes in either a 4DOF (articulated planar arm
   <th>DOF</th>
   <th>Reach<br>(mm)</th>
   <th>Payload<br>(Kg)</th>
-  <th>Joints &gt;360&deg;</th>
+  <th>Continuous<br>Rotation</th>
   <th>&mu;P</th>
   <th>Interfaces</th>
 </tr>
@@ -76,7 +76,7 @@ The Hekateros robotic manipulator comes in either a 4DOF (articulated planar arm
 
 &#9135;&#9135;&#9135;&#9135;&#9135;
 
-&#42; EE = End Effector. The long and short models support various end effectors, which may have 0, 1, or more DOFs.
+&#42; The Standard models support various End Effectors, which may have 0, 1, or more DOFs.
 
 &#8224; The Dynabus is a 3-wire serial, half-duplex bus used to power and communicate with the Robotis&reg; Dynamixel&reg; actuators.
 
