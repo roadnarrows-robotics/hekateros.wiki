@@ -76,7 +76,8 @@ The Individual Joint Mode provides finer control of the individual joints.
 ![xbox360 fp mode](http://www.roadnarrows.com/distro/_res/images/hekateros/HekaterosControllerInJointMode_1.3.png)
 
 ## Calibration Control Mode (future)
-&#128584; &amp;
+**&#8658; Note:**
+Work In Progress
 
 ### Design Interface Sketch
 * LED pattern - alternate LEDs 2 and 4 (right side)
