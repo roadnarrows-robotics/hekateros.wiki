@@ -58,10 +58,65 @@ When the dongle is plugged in, press and briefly hold the sync button on the don
 ### Gamepad Auto-Sleep
 After a fixed time of unuse, the gamepad will autonomously go into sleep mode. The LEDs will turn off. To bring the gamepad out of sleep, press and hold the center Master button.
 
-### Mapped Control Buttons
+### Required Framework Buttons
 * **Pause** - Back button
 * **Start/Resume** - Start button
 * **Mode** - center Master button
+
+
+## First-Person Control Mode
+The First-Person Mode offers control from the perspective of the end-effector camera (similar to that of a first-person video game). The shoulder, elbow, and wrist pitch joints are coupled to a single joy stick motion. Changing the wrist pitch creates a new imaginary path in Shoulder-Elbow-Wrist plane to follow.
+
+![xbox360 fp mode](http://www.roadnarrows.com/distro/_res/images/hekateros/HekaterosControllerInFirstPersonMode.png)
+
+
+## Individual Joint Control Mode
+The Individual Joint Mode provides finer control of the individual joints.
+
+![xbox360 fp mode](http://www.roadnarrows.com/distro/_res/images/hekateros/HekaterosControllerInJointMode.png)
+
+## Calibration Control Mode (future)
+![goat](http://www.roadnarrows.com/distro/+spool/chevre.gif)
+### Design Interface Sketch
+* LED pattern - alternate LEDs 2 and 4 (right side)
+* Back - pause
+* Start - start/resume
+* Master - mode toggle
+* Y - start calibration/cancel calibration
+* X - release
+* A - freeze
+* B - emergency stop
+
+### Button Map Reference
+Gamepad<br>Button | Control<br>Mode | Mapped<br>Function | Description
+------- | ------- | -------- | -----------
+Back | all | Pause | Pause teleoperation; Buttons are disabled; Hekateros in Auto Robot mode.
+Master | all | eleop Mode Toggle | Toggle through the various teleoperation control modes.
+Start | all | Start/Resume | Start or resume teleoperation; Buttons are enabled; Hekateros in Manual Robot mode.
+Left Trigger | FP,J | Gripper Open | Open gripper; Stops at full open; Rumble feedback.
+Right Trigger | FP,J | Gripper Close | Close gripper; Stops a full close or torque limit on grasped object; Rumble feedback.
+Left Bump | FP,J | Wrist Rotation (-) | Rotate wrist in negative direction.
+Right Bump | FP,J | Wrist Rotation (+) | Rotate wrist in positive direction.
+Left Joy Y | FP | First Person | Move shoulder, elbow, and wrist pitch in first-person mode in +/- direction.
+           | J | Selected Joint | Move selected joint in +/- direction.
+Left Joy X | FP,J | Base Rotation | Rotate base in +/- direction.
+Left Joy Click | FP,J | Fine Tune | Toggle between coarse and fine tune movement button sensitivity.
+D-Up | FP | unassigned | |
+     | J | Next Joint | Select next joint to control. |
+D-Right | FP,J | unassigned | |
+D-Left | FP,J | unassigned | |
+D-Down | FP | unassigned | |
+       | J | Previous Joint | Select previous joint to control. |
+Y | FP,J | Zero Point Position | Move to zero point canned position.
+B | EStop | FP,J | Emergency stop arm; Requires double click.
+X | FP,J | Parked Position | Move to parked canned position.
+A | FP,J | Balanced Position | Move to balanced canned position.
+Right Joy Y | FP,J | Wrist Pitch | Move wrist pitch in +/- direction.
+Right Joy X | FP,J | unassigned | 
+Right Joy Click | FP,J | Fine Tune | Toggle between coarse and fine tune movement button sensitivity.
+
+**&#8658; Note:**
+ Modes are: all = all modes, FP = First-Person, J = Individual Joint
 
 ## LED Patterns
 <table>
@@ -91,53 +146,6 @@ After a fixed time of unuse, the gamepad will autonomously go into sleep mode. T
   <td>Individual Joint Control Mode: Shoulder selected.</td>
 </tr>
 </table>
-
-## First-Person Control Mode
-The First-Person Mode offers control from the perspective of the end-effector camera (similar to that of a first-person video game). The shoulder, elbow, and wrist pitch joints are coupled to a single joy stick motion. Changing the wrist pitch creates a new imaginary path in Shoulder-Elbow-Wrist plane to follow.
-
-![xbox360 fp mode](http://www.roadnarrows.com/distro/_res/images/hekateros/HekaterosControllerInFirstPersonMode.png)
-
-### Button Map
-Gamepad | Function | Description
-------- | -------- | -----------
-Back | Pause | Pause teleoperation; Buttons are disabled; Hekateros in Auto Robot mode.
-Master | Teleop Mode Toggle | Toggle through the various teleoperation control modes.
-Start | Start/Resume | Start or resume teleoperation; Buttons are enabled; Hekateros in Manual Robot mode.
-Left Trigger | Gripper Open | Open gripper; Stops at full open; Rumble feedback.
-Right Trigger | Gripper Close | Close gripper; Stops a full close or torque limit on grasped object; Rumble feedback.
-Left Bump | Wrist Rotation (-) | Rotate wrist in negative direction.
-Right Bump | Wrist Rotation (+) | Rotate wrist in positive direction.
-Left Joy Y | First Person | Move shoulder, elbow, and wrist pitch in first-person mode in +/- direction.
-Left Joy X | Base Rotation | Rotate base in +/- direction.
-Left Joy Click | Fine Tune | Toggle between coarse and fine tune movement button sensitivity.
-D-Up | unassigned | |
-D-Right | unassigned | |
-D-Left | unassigned | |
-D-Down | unassigned | |
-Y | Zero Point Position | Move to zero point canned position.
-B | EStop | Emergency stop arm; Requires double click.
-X | Parked Position | Move to parked canned position.
-Y | Balanced Position | Move to balanced canned position.
-Right Joy Y | Wrist Pitch | Move wrist pitch in +/- direction.
-Right Joy X | unassigned | 
-Right Joy Click | Fine Tune | Toggle between coarse and fine tune movement button sensitivity.
-
-## Individual Joint Control Mode
-The Individual Joint Mode provides finer control of the individual joints.
-
-![xbox360 fp mode](http://www.roadnarrows.com/distro/_res/images/hekateros/HekaterosControllerInJointMode.png)
-
-## Calibration Control Mode (future)
-![goat](http://www.roadnarrows.com/distro/+spool/chevre.gif)
-### Design Interface Sketch
-* LED pattern - alternate LEDs 2 and 4 (right side)
-* Back - pause
-* Start - start/resume
-* Master - mode toggle
-* Y - start calibration/cancel calibration
-* X - release
-* A - freeze
-* B - emergency stop
 
 ## ROS
 ![xbox teleop nodes](http://www.roadnarrows.com/distro/_res/images/hekateros/teleopnodes_xbox360.png)
