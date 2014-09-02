@@ -87,33 +87,33 @@ The Individual Joint Mode provides finer control of the individual joints.
 * A - freeze
 * B - emergency stop
 
-### Button Map Reference
+## Button Map Table
 Gamepad<br>Button | Control<br>Mode | Mapped<br>Function | Description
 ------- | ------- | -------- | -----------
-Back | all | Pause | Pause teleoperation; Buttons are disabled; Hekateros in Auto Robot mode.
-Master | all | eleop Mode Toggle | Toggle through the various teleoperation control modes.
-Start | all | Start/Resume | Start or resume teleoperation; Buttons are enabled; Hekateros in Manual Robot mode.
-Left Trigger | FP,J | Gripper Open | Open gripper; Stops at full open; Rumble feedback.
-Right Trigger | FP,J | Gripper Close | Close gripper; Stops a full close or torque limit on grasped object; Rumble feedback.
-Left Bump | FP,J | Wrist Rotation (-) | Rotate wrist in negative direction.
-Right Bump | FP,J | Wrist Rotation (+) | Rotate wrist in positive direction.
-Left Joy Y | FP | First Person | Move shoulder, elbow, and wrist pitch in first-person mode in +/- direction.
+**Back** | all | Pause | Pause teleoperation; Buttons are disabled; Hekateros in Auto Robot mode.
+**Master** | all | Control Mode Toggle | Toggle through the various teleoperation control modes.
+**Start** | all | Start/Resume | Start or resume teleoperation; Buttons are enabled; Hekateros in Manual Robot mode.
+**Left Trigger** | FP,J | Gripper Open | Open gripper; Stops at full open; Rumble feedback.
+**Right Trigger** | FP,J | Gripper Close | Close gripper; Stops a full close or torque limit on grasped object; Rumble feedback.
+**Left Bump** | FP,J | Wrist Rotation (-) | Rotate wrist in negative direction.
+**Right Bump** | FP,J | Wrist Rotation (+) | Rotate wrist in positive direction.
+**Left Joy Y** | FP | First Person | Move shoulder, elbow, and wrist pitch in first-person mode in +/- direction.
            | J | Selected Joint | Move selected joint in +/- direction.
-Left Joy X | FP,J | Base Rotation | Rotate base in +/- direction.
-Left Joy Click | FP,J | Fine Tune | Toggle between coarse and fine tune movement button sensitivity.
-D-Up | FP | unassigned | |
+**Left Joy X** | FP,J | Base Rotation | Rotate base in +/- direction.
+**Left Joy Click** | FP,J | Fine Tune | Toggle between coarse and fine movement teleoperation.
+**D-Up** | FP | unassigned | |
      | J | Next Joint | Select next joint to control. |
-D-Right | FP,J | unassigned | |
-D-Left | FP,J | unassigned | |
-D-Down | FP | unassigned | |
+**D-Right** | FP,J | unassigned | |
+**D-Left** | FP,J | unassigned | |
+**D-Down** | FP | unassigned | |
        | J | Previous Joint | Select previous joint to control. |
-Y | FP,J | Zero Point Position | Move to zero point canned position.
-B | EStop | FP,J | Emergency stop arm; Requires double click.
-X | FP,J | Parked Position | Move to parked canned position.
-A | FP,J | Balanced Position | Move to balanced canned position.
-Right Joy Y | FP,J | Wrist Pitch | Move wrist pitch in +/- direction.
-Right Joy X | FP,J | unassigned | 
-Right Joy Click | FP,J | Fine Tune | Toggle between coarse and fine tune movement button sensitivity.
+**Y** | FP,J | Zero Point Position | Move to zero point canned position.
+**B** | FP,J | EStop | Emergency stop arm; Requires double click.
+**X** | FP,J | Parked Position | Move to parked canned position.
+**A** | FP,J | Balanced Position | Move to balanced canned position.
+**Right Joy Y** | FP,J | Wrist Pitch | Move wrist pitch in +/- direction.
+**Right Joy X** | FP,J | unassigned | 
+**Right Joy Click** | FP,J | Fine Tune | Toggle between coarse and fine movement teleoperation.
 
 **&#8658; Note:**
  Modes are: all = all modes, FP = First-Person, J = Individual Joint
