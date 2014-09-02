@@ -50,7 +50,7 @@ Included with the Hekateros arm are:
 * the gamepad USB dongle
 * the USB Standard A to mini A/B adapter
 
-The adapter and dongle should be plugged into the USB mini A/B port located at the base of the arm.
+When teleoperating directly from the Hekateros, the adapter and dongle should be plugged into the USB mini A/B port located at the base of the arm.
 
 ### Pairing
 When the dongle is plugged in, press and briefly hold the sync button on the dongle and on the gamepad simultaneously. This procedure should only be necessary when the pairing has been lost. The gamepad and dongle should come from the factory already paired.
@@ -76,7 +76,8 @@ The Individual Joint Mode provides finer control of the individual joints.
 ![xbox360 fp mode](http://www.roadnarrows.com/distro/_res/images/hekateros/HekaterosControllerInJointMode_1.3.png)
 
 ## Calibration Control Mode (future)
-![goat](http://www.roadnarrows.com/distro/+spool/chevre.gif)
+&#128584; &amp;
+
 ### Design Interface Sketch
 * LED pattern - alternate LEDs 2 and 4 (right side)
 * Back - pause
