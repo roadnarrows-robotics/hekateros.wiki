@@ -97,6 +97,31 @@ The First-Person Mode offers control from the perspective of the end-effector ca
 
 ![xbox360 fp mode](http://www.roadnarrows.com/distro/_res/images/hekateros/HekaterosControllerInFirstPersonMode.png)
 
+### Button Map
+Gamepad | Function | Description
+------- | -------- | -----------
+Back | Pause | Pause teleoperation; Buttons are disabled; Hekateros in Auto Robot mode.
+Master | Teleop Mode Toggle | Toggle through the various teleoperation control modes.
+Start | Start/Resume | Start or resume teleoperation; Buttons are enabled; Hekateros in Manual Robot mode.
+Left Trigger | Gripper Open | Open gripper; Stops at full open; Rumble feedback.
+Right Trigger | Gripper Close | Close gripper; Stops a full close or torque limit on grasped object; Rumble feedback.
+Left Bump | Wrist Rotation (-) | Rotate wrist in negative direction.
+Right Bump | Wrist Rotation (+) | Rotate wrist in positive direction.
+Left Joy Y | First Person | Move shoulder, elbow, and wrist pitch in first-person mode in +/- direction.
+Left Joy X | Base Rotation | Rotate base in +/- direction.
+Left Joy Click | Fine Tune | Toggle between coarse and fine tune movement button sensitivity.
+D-Up | unassigned | |
+D-Right | unassigned | |
+D-Left | unassigned | |
+D-Down | unassigned | |
+Y | Zero Point Position | Move to zero point canned position.
+B | EStop | Emergency stop arm; Requires double click.
+X | Parked Position | Move to parked canned position.
+Y | Balanced Position | Move to balanced canned position.
+Right Joy Y | Wrist Pitch | Move wrist pitch in +/- direction.
+Right Joy X | unassigned | 
+Right Joy Click | Fine Tune | Toggle between coarse and fine tune movement button sensitivity.
+
 ## Individual Joint Control Mode
 The Individual Joint Mode provides finer control of the individual joints.
 
@@ -104,7 +129,7 @@ The Individual Joint Mode provides finer control of the individual joints.
 
 ## Calibration Control Mode (future)
 ![goat](http://www.roadnarrows.com/distro/+spool/chevre.gif)
-### Design Sketch
+### Design Interface Sketch
 * LED pattern - alternate LEDs 2 and 4 (right side)
 * Back - pause
 * Start - start/resume
