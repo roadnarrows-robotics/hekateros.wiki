@@ -67,13 +67,13 @@ After a fixed time of unuse, the gamepad will autonomously go into sleep mode. T
 ## First-Person Control Mode
 The First-Person Mode offers control from the perspective of the end-effector camera (similar to that of a first-person video game). The shoulder, elbow, and wrist pitch joints are coupled to a single joy stick motion. Changing the wrist pitch creates a new imaginary path in Shoulder-Elbow-Wrist plane to follow.
 
-![xbox360 fp mode](http://www.roadnarrows.com/distro/_res/images/hekateros/HekaterosControllerInFirstPersonMode.png)
+![xbox360 fp mode](http://www.roadnarrows.com/distro/_res/images/hekateros/HekaterosControllerInFirstPersonMode_1.3.png)
 
 
 ## Individual Joint Control Mode
 The Individual Joint Mode provides finer control of the individual joints.
 
-![xbox360 fp mode](http://www.roadnarrows.com/distro/_res/images/hekateros/HekaterosControllerInJointMode.png)
+![xbox360 fp mode](http://www.roadnarrows.com/distro/_res/images/hekateros/HekaterosControllerInJointMode_1.3.png)
 
 ## Calibration Control Mode (future)
 ![goat](http://www.roadnarrows.com/distro/+spool/chevre.gif)
