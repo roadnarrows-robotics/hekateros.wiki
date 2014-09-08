@@ -1,7 +1,5 @@
-<!-- ![Hekateros](http://www.roadnarrows.com/r-and-d/Hekateros/img/hek_git.png) -->
-
 ***
-![Hekateros Graphic Right](http://www.roadnarrows.com/distro/_res/images/hekateros/quickstart/HekaterosRight.png)
+![Hekateros Graphic Right](https://github.com/roadnarrows-robotics/hekateros/wiki/images/HekaterosBannerRight.png)
 <br>
 <br>
 <br>
@@ -11,10 +9,10 @@
 <br>
 <br>
 <br>
-![Hekateros Graphic Left](http://www.roadnarrows.com/distro/_res/images/hekateros/quickstart/HekaterosLeft.png)
+![Hekateros Graphic Left](https://github.com/roadnarrows-robotics/hekateros/wiki/images/HekaterosBannerLeft.png)
 <br>
 <br>
-![RNLogo](http://www.roadnarrows.com/distro/_res/images/hekateros/RNLogo48.png)
+![RNLogo](https://github.com/roadnarrows-robotics/hekateros/wiki/images/RNLogo48.png)
 &copy;2014 RoadNarrows LLC
 
 ***
@@ -36,7 +34,7 @@ RoadNarrows LLC reserves the right to make changes to this document at any time 
 ***
 ## Warnings and Disclaimers
 BEFORE YOU BEGIN: Working with robotics and machinery involves powered, moving parts that can present hazards to users and observers of the robot. RoadNarrows LLC is not responsible for any injury or damages caused by the Hekateros Robotic Manipulator Arm nor by any component thereof.
-![Hekateros Warnings](http://www.roadnarrows.com/distro/_res/images/hekateros/quickstart/HekaterosWarningLabelsAndIcons.png)
+![Hekateros Warnings](https://github.com/roadnarrows-robotics/hekateros/wiki/images/WarningLabelsAndIcons.png)
 
 ***
 ## Contents
@@ -80,7 +78,7 @@ More detailed documentation is available online at:
  * RoadNarrows R&amp;D page
 
 ### What is a “Hekateros”?
-![Hekateros Logo](http://www.roadnarrows.com/distro/_res/images/hekateros/icon_hek_logo.png) Hekateros is a family of robotic manipulators designed for research and light-industrial applications.  Named after the Greek word “hekateris” - a dance of swiftly moving hands - Hekateros is a reliable and extensible robot made to meet your lab’s research needs.
+![Hekateros Logo](https://github.com/roadnarrows-robotics/hekateros/wiki/images/icons/icon_hek_logo.png) Hekateros is a family of robotic manipulators designed for research and light-industrial applications.  Named after the Greek word “hekateris” - a dance of swiftly moving hands - Hekateros is a reliable and extensible robot made to meet your lab’s research needs.
 
 Your Hekateros manipulator has arrived in either a 4DOF (articulated planar arm) or 5DOF (articulated planar arm + rotating base) configuration and may have “long”, “short”, or custom-sized linkage lengths. Hekateros platforms are ideal for applications and research in robotic control systems, visual-servoing, machine intelligence, artistic installments, and light-manufacturing.
 
@@ -89,7 +87,7 @@ The following manual will discuss how to set up your Hekateros in an appropriate
 ***
 ## Inventory
 Your new Hekateros will arrive packaged and pre-assembled, arranged in the following manner:
-![Hekateros Inventory](http://www.roadnarrows.com/distro/_res/images/hekateros/quickstart/HekaterosLayoutInPackaging.png)
+![Hekateros Inventory](https://github.com/roadnarrows-robotics/hekateros/wiki/images/HekaterosLayoutInPackaging.png)
 
 1. Hekateros Arm
 2. Extra Manipulators (optional)
@@ -101,7 +99,7 @@ Your new Hekateros will arrive packaged and pre-assembled, arranged in the follo
 ***
 ## Out of the Box
 Standard Hekateros models are available in 4DOF and 5DOF configurations. The figure below highlights the key hardware components and features of Hekateros:
-![Hekateros Out Of The Box](http://www.roadnarrows.com/distro/_res/images/hekateros/quickstart/HekaterosPortsAndPhysicalOverview-1.3.png)
+![Hekateros Out Of The Box](https://github.com/roadnarrows-robotics/hekateros/wiki/images/HekaterosPortsAndPhysicalOverview-1.3.png)
 
 ***
 ## Installation
@@ -113,12 +111,12 @@ Hekateros requires a clear, well-defined workspace in which to operate. This wor
 #### Side View (for all Hekateros Standard models):
 Annotated dimensions: Long (Short)
 
-![Hekateros Reach Side View](http://www.roadnarrows.com/distro/_res/images/hekateros/quickstart/HekaterosReachSideView.png)
+![Hekateros Reach Side View](https://github.com/roadnarrows-robotics/hekateros/wiki/images/HekaterosReachSideView.png)
 
 #### Top View (for 5DOF Hekateros Standard models only):
 Annotated dimensions: Long (Short)
 
-![Hekateros Reach Top View](http://www.roadnarrows.com/distro/_res/images/hekateros/quickstart/HekaterosReachOverheadView.png)
+![Hekateros Reach Top View](https://github.com/roadnarrows-robotics/hekateros/wiki/images/HekaterosReachOverheadView.png)
 
 ### Power
 The robotic arm is powered by a 12VDC 7 Amp Power Adapter, included with the Hekateros package. This adapter, which plugs into the base panel of the arm using a 2.5mm barrel connector jack, provides power to all of Hekateros’ systems. When the AC adapter is connected to Hekateros and supplying power, the green<sup>1</sup> Line Power LED (shown in the “Out Of The Box” figure) will illuminate. While this indicates that power is plugged in, no power is being supplied to the arm’s motors or embedded Computer on Module (COM). Power for the system components is switched on/off using the small, black Power Toggle (Rocker) Button located on the base panel.  When the Power Button is toggled on, the blue Status LED and the Alarm LED will flash, indicating that power is supplied to the system components which will automatically boot the COM. Please note that the boot sequence of the embedded COM  takes approximately 30 seconds. After full robotic services are established, the Status LED will turn solid on and the Alarms LED will turn off.
@@ -156,7 +154,7 @@ The Host Computer should be running Ubuntu 12.04 LTS and ROS Groovy for maximum 
 
 ### Ethernet
 Hekateros is configured to use DHCP and DNS for a default Ethernet connection. If these services are available on your network (and they should be available in most default configurations), Hekateros will appear on the network under the hostname _hekateros_. Connect Hekateros to your Ethernet infrastructure equipment such as a router, switch, or hub, as shown in the following diagram:
-![Ethernet DHCP](http://roadnarrows.com/distro/_res/images/hekateros/HekaterosWiredConnection.png)
+![Ethernet DHCP](https://github.com/roadnarrows-robotics/hekateros/wiki/images/HekaterosWiredConnection.png)
 
 **&#8658; Note:**
 Skip this step if you are connecting to a WiFi network.
@@ -175,7 +173,7 @@ When no Ethernet network is present, it will take approximately two extra minute
 ### Console
 Console access provides a low-level interface to your Hekateros Arm. This connection mode is useful when configuring the Ethernet and WiFi connections, or when troubleshooting difficult software issues. Console access is provided using serial communication over USB. To initiate a console connection, connect the USB Console port on the Hekateros Equipment deck to a USB port on your Host Computer.
 
-![USB Console](http://roadnarrows.com/distro/_res/images/hekateros/HekaterosUSBConsoleAccess.png)
+![USB Console](https://github.com/roadnarrows-robotics/hekateros/wiki/images/HekaterosUSBConsoleAccess.png)
 
 Once the USB connection has been made, a USB device will be available on your Host Computer (for example /dev/ttyUSB0). Use a terminal emulator program to open the console connection with serial configuration settings set to 115200/8-N-1, with no hw/sw flow control. We recommend using picocom:
 ```bash
@@ -190,7 +188,7 @@ To terminate the picocom session use the control sequence: **ctrl-A + ctrl-X.**
 ### WiFi
 An alternative network interface to Ehternet is WiFi. These instructions should work well for many default wireless network configurations. 
 
-![WiFi Managed](http://roadnarrows.com/distro/_res/images/hekateros/HekaterosWiFiConnection.png)
+![WiFi Managed](https://github.com/roadnarrows-robotics/hekateros/wiki/images/HekaterosWiFiConnection.png)
 
 To enable your WiFi connection, log in to the embedded COM using the console port.
 
@@ -282,7 +280,7 @@ user@host:~$ rosrun hekateros_control hek_panel
 ```
 When the **_hek_panel_** has launched, the following window will appear with most of the button options inactive. (See the [hek_panel](https://github.com/roadnarrows-robotics/hekateros/wiki/hek_panel) page on the Hekateros github [wiki](https://github.com/roadnarrows-robotics/hekateros/wiki) for detailed information.)
 
-![hek_panel](http://www.roadnarrows.com/distro/_res/images/hekateros/hek_panel_uncalibrated.png)
+![hek_panel](https://github.com/roadnarrows-robotics/hekateros/wiki/images/hek_panel_uncalibrated.png)
 
 The **_hek_panel_** is divided into 6 frames (from top to bottom): Title frame, Left and Right Button trays, Robot Status, Joint State, and Message Status Bar.
 
@@ -305,7 +303,7 @@ Calibration is required prior to driving the Hekateros via manual control.
 
 The following graphic depicts the gamepad button mapping in "First-Person Mode". Take a test drive.
 
-![xbox first person](http://www.roadnarrows.com/distro/_res/images/hekateros/HekaterosControllerInFirstPersonMode.png)
+![xbox first person](https://github.com/roadnarrows-robotics/hekateros/wiki/images/hekateros/HekaterosControllerInFirstPersonMode_1.3.png)
 
 ### Calibration
 Before the arm can be used, the calibration action must be run to completion. To start the calibration process, ensure that the Hekateros workspace is clear of obstacles - the arm will self-discover its limits and must not be disrupted by objects that interfere with its movement. Once the calibration is completed, Hekateros is safe and ready for operation.  Calibration is held until termination of the **_hekateros_control_** node, either through user termination or when the system is rebooted or power cycled.
@@ -335,7 +333,7 @@ Hekateros’ control software includes five default “canned” positions, sele
 
 The following figure shows the **Parked**, **Zero Point**, and **Balanced** positions, along with mapped lettered buttons on the game controller.
 
-![preset positions](http://www.roadnarrows.com/distro/_res/images/hekateros/HekaterosPresetPositions.png)
+![preset positions](https://github.com/roadnarrows-robotics/hekateros/wiki/images/HekaterosPresetPositions.png)
 
 ### Powering Down
 The power-down sequence helps to protect Hekateros and it’s internal electronics from damaging power surges and possible file corruption. First, Hekateros must be placed in a safe, stable position - powering down the servos will cause the arm to fall. The **Parked Position** is the recommended safe position. Next, use the following command to begin the halt process for the COM:
@@ -352,26 +350,26 @@ Then toggle the Power Button to the off position. Only the green Line Power LED 
 Several LEDs can be used to signal various problems.
 
 #### Line Power LED
-![Off](http://www.roadnarrows.com/distro/_res/images/hekateros/icon_led_dark_16.png)![spacer](http://www.roadnarrows.com/distro/_res/images/hekateros/spacer_16.png) Off: No input power is supplied. Check Power connection.
+![Off](https://github.com/roadnarrows-robotics/hekateros/wiki/images/icons/icon_led_dark_16.png)![spacer](https://github.com/roadnarrows-robotics/hekateros/wiki/images/icons/spacer_16.png) Off: No input power is supplied. Check Power connection.
 
-![Green](http://www.roadnarrows.com/distro/_res/images/hekateros/icon_led_green_16.png)![spacer](http://www.roadnarrows.com/distro/_res/images/hekateros/spacer_16.png) Green: Power is being supplied.
+![Green](https://github.com/roadnarrows-robotics/hekateros/wiki/images/icons/icon_led_green_16.png)![spacer](https://github.com/roadnarrows-robotics/hekateros/wiki/images/icons/spacer_16.png) Green: Power is being supplied.
 
-![Red](http://www.roadnarrows.com/distro/_res/images/hekateros/icon_led_red_16.png)![spacer](http://www.roadnarrows.com/distro/_res/images/hekateros/spacer_16.png) Red: Power is supplied, however the circuit breaker has been thrown. To reset, push the circuit Breaker Reset tab.
+![Red](https://github.com/roadnarrows-robotics/hekateros/wiki/images/icons/icon_led_red_16.png)![spacer](https://github.com/roadnarrows-robotics/hekateros/wiki/images/icons/spacer_16.png) Red: Power is supplied, however the circuit breaker has been thrown. To reset, push the circuit Breaker Reset tab.
 **&#9888; Warning:** If the circuit breaker continues to trigger, you may have a serious electrical issue that needs immediate attention.
 
 #### Status LED
-![dark](http://www.roadnarrows.com/distro/_res/images/hekateros/icon_led_dark_16.png)![spacer](http://www.roadnarrows.com/distro/_res/images/hekateros/spacer_16.png) Off: System components (i.e. the embedded COM, Dynamixel Chain, and other electronics) are unpowered.
+![dark](https://github.com/roadnarrows-robotics/hekateros/wiki/images/icons/icon_led_dark_16.png)![spacer](https://github.com/roadnarrows-robotics/hekateros/wiki/images/icons/spacer_16.png) Off: System components (i.e. the embedded COM, Dynamixel Chain, and other electronics) are unpowered.
 
-![dark](http://www.roadnarrows.com/distro/_res/images/hekateros/icon_led_dark_16.png)![blue](http://www.roadnarrows.com/distro/_res/images/hekateros/icon_led_blue_16.png) Flashing: No service (booting up, power off, fatal errors).
+![dark](https://github.com/roadnarrows-robotics/hekateros/wiki/images/icons/icon_led_dark_16.png)![blue](https://github.com/roadnarrows-robotics/hekateros/wiki/images/icons/icon_led_blue_16.png) Flashing: No service (booting up, power off, fatal errors).
 
-![blue](http://www.roadnarrows.com/distro/_res/images/hekateros/icon_led_blue_16.png)![spacer](http://www.roadnarrows.com/distro/_res/images/hekateros/spacer_16.png) Blue: System components are powered - fully operational.
+![blue](https://github.com/roadnarrows-robotics/hekateros/wiki/images/icons/icon_led_blue_16.png)![spacer](https://github.com/roadnarrows-robotics/hekateros/wiki/images/icons/spacer_16.png) Blue: System components are powered - fully operational.
 
 #### Alarm LED
-![dark](http://www.roadnarrows.com/distro/_res/images/hekateros/icon_led_dark_16.png)![spacer](http://www.roadnarrows.com/distro/_res/images/hekateros/spacer_16.png) Off: No alarms.
+![dark](https://github.com/roadnarrows-robotics/hekateros/wiki/images/icons/icon_led_dark_16.png)![spacer](https://github.com/roadnarrows-robotics/hekateros/wiki/images/icons/spacer_16.png) Off: No alarms.
 
-![dark](http://www.roadnarrows.com/distro/_res/images/hekateros/icon_led_dark_16.png)![red](http://www.roadnarrows.com/distro/_res/images/hekateros/icon_led_red_16.png) Flashing: No service  (**_hekateros_control_** stopped, booting up, fatal errors).
+![dark](https://github.com/roadnarrows-robotics/hekateros/wiki/images/icons/icon_led_dark_16.png)![red](https://github.com/roadnarrows-robotics/hekateros/wiki/images/icons/icon_led_red_16.png) Flashing: No service  (**_hekateros_control_** stopped, booting up, fatal errors).
 
-![red](http://www.roadnarrows.com/distro/_res/images/hekateros/icon_led_red_16.png)![spacer](http://www.roadnarrows.com/distro/_res/images/hekateros/spacer_16.png) Red: Either 1 or more servos are alarmed or the Hekateros has been emergency stopped.
+![red](https://github.com/roadnarrows-robotics/hekateros/wiki/images/icons/icon_led_red_16.png)![spacer](https://github.com/roadnarrows-robotics/hekateros/wiki/images/icons/spacer_16.png) Red: Either 1 or more servos are alarmed or the Hekateros has been emergency stopped.
 
 #### Diagnostic Serial Access
 The user may connect to the on-board computer using the USB Console Port at the top of the Equipment Deck. Connection may be made using a terminal emulator such as _picocom_. 
