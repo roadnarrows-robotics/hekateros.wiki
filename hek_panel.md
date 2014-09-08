@@ -63,7 +63,7 @@ The Hekateros Joint State is an extension of the ROS Industrial Joint State.
 <tr>
  <td><img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/icons/icon_calib.png" alt="calib" /></td>
  <td>Calibrate</td><td>Initiate Hekateros calibration.<br>
-     <b>&#9888; Warning:</b>  the arm should be placed near the zero point and the workspace cleared of obstructions.</td>
+     <b>&#9888; Warning:</b>  The arm should be placed near the zero point and the workspace cleared of obstructions.</td>
 </tr>
 <tr>
  <td><img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/icons/icon_calib_cancel.png" alt="cancel calib" /></td>
@@ -150,6 +150,8 @@ The Hekateros Joint State is an extension of the ROS Industrial Joint State.
 A **_hek_panel_** screen shot of Hekateros uncalibrated.
 
 ![Uncalibrated](https://github.com/roadnarrows-robotics/hekateros/wiki/images/hek_panel_uncalibrated.png)
+
+[Enlarge](https://github.com/roadnarrows-robotics/hekateros/wiki/images/hek_panel_uncalibrated.png)
 
 ### Hekateros Calibrating
 A **_hek_panel_** screen shot of Hekateros as it is being calibrated.
