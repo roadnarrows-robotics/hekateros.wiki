@@ -29,7 +29,7 @@ root@hekateros:~#        # target via console port
 user@host:~$             # host
 ```
 
-**&#8658; Note:**
+**&#9755; Note:**
 The shell prompt strings are used to indicate which node the commands are to be executed. The actual prompts may differ.
  
 **&#8658; Note:**

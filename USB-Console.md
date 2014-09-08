@@ -10,4 +10,4 @@ A successful console connection will result in the Hekateros root command prompt
 ```bash
 root@hekateros:~#
 ```
-To terminate the picocom session use the control sequence: **ctrl-A + ctrl-X.**
+To terminate the picocom session use the control sequence: **ctrl-A + ctrl-X**.
