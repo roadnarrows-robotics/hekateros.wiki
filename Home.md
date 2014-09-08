@@ -18,4 +18,4 @@ Well any way you look at it... you're in luck! This wiki will help you learn eve
 
 Enjoy!
 
-![Hekateros](http://www.roadnarrows.com/r-and-d/Hekateros/img/hek_git.png)
+![Hekateros](https://github.com/roadnarrows-robotics/hekateros/wiki/images/HekaterosProdBanner.png)
