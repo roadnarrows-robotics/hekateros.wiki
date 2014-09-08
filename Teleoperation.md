@@ -36,7 +36,7 @@ Supported control modes:
 ### ROS
 Hekateros teleoperation is ROSified. That means that all processes involved in teleoperation are ROS nodes. The nodes are the HID-specific node, **_hek_teleop_**, and **_hekateros_control_**. Their connectivity are illustrated below:
 
-![teleop nodes](https://github.com/roadnarrows-robotics/wiki/images/teleopnodes_gen.png)
+![teleop nodes](https://github.com/roadnarrows-robotics/hekateros/wiki/images/teleopnodes_gen.png)
 
 Being ROS nodes, the user has flexibility on where to teleop the Hekateros. The HID-specific and **_hek_teleop_** nodes may run on the Hekateros target or on a Hekateros configured host client. Only the **_hekateros_control_** is required to run on target. An operator may have a gamepad plugged into her Hekateros host computer and control a Hekateros from halfway around the world. The only requirement is end-to-end network availability.
 
@@ -74,9 +74,9 @@ The First-Person Mode offers control from the perspective of the end-effector ca
 ## Individual Joint Control Mode
 The Individual Joint Mode provides finer control of the individual joints.
 
-![xbox360 fp mode](https://github.com/roadnarrows-robotics/hekateros/wiki/images/HekaterosControllerInJointMode.3.png)
+![xbox360 fp mode](https://github.com/roadnarrows-robotics/hekateros/wiki/images/HekaterosControllerInJointMode_1.3.png)
 
-[Enlarge](https://github.com/roadnarrows-robotics/hekateros/wiki/images/HekaterosControllerInJointMode.3.png)
+[Enlarge](https://github.com/roadnarrows-robotics/hekateros/wiki/images/HekaterosControllerInJointMode_1.3.png)
 
 ## Calibration Control Mode (future)
 **&#8658; Note:**
@@ -126,34 +126,34 @@ Gamepad<br>Button | Control<br>Mode | Mapped<br>Function | Description
 ## LED Patterns
 <table>
 <tr>
-  <td><img src="https://github.com/roadnarrows-robotics/wiki/images/xboxleds_off.png" alt="leds_off" width="64" width="64" /></td>
+  <td><img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/xboxleds_off.png" alt="leds_off" width="64" width="64" /></td>
   <td>Xbox360 in auto-sleep mode or no power (e.g. batteries dead).</td>
 </tr>
 <tr>
-  <td><img src="https://github.com/roadnarrows-robotics/wiki/images/xboxleds_on.gif" alt="leds_on" width="64" width="64" /></td>
+  <td><img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/xboxleds_on.gif" alt="leds_on" width="64" width="64" /></td>
   <td>Linked with USB dongle but no communication with <b><em>hek_teleop</em></b>.</td>
 </tr>
 <tr>
-  <td><img src="https://github.com/roadnarrows-robotics/wiki/images/xboxleds_pause.gif" alt="leds_pause" 
+  <td><img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/xboxleds_pause.gif" alt="leds_pause" 
  width="64" width="64" /></td>
   <td>Paused or EStopped.</td>
 </tr>
 <tr>
-  <td><img src="https://github.com/roadnarrows-robotics/wiki/images/xboxleds_firstperson.gif" alt="leds_firstperson" width="64" width="64" /></td>
+  <td><img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/xboxleds_firstperson.gif" alt="leds_firstperson" width="64" width="64" /></td>
   <td>First-Person Control Mode.</td>
 </tr>
 <tr>
-  <td><img src="https://github.com/roadnarrows-robotics/wiki/images/xboxleds_joint_elbow.png" alt="leds_joint_elbow" width="64" width="64" /></td>
+  <td><img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/xboxleds_joint_elbow.png" alt="leds_joint_elbow" width="64" width="64" /></td>
   <td>Individual Joint Control Mode: Elbow selected.</td>
 </tr>
 <tr>
-  <td><img src="https://github.com/roadnarrows-robotics/wiki/images/xboxleds_joint_shoulder.png" alt="leds_joint_shoulder" width="64" width="64" /></td>
+  <td><img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/xboxleds_joint_shoulder.png" alt="leds_joint_shoulder" width="64" width="64" /></td>
   <td>Individual Joint Control Mode: Shoulder selected.</td>
 </tr>
 </table>
 
 ## ROS
-![xbox teleop nodes](https://github.com/roadnarrows-robotics/wiki/images/teleopnodes_xbox360.png)
+![xbox teleop nodes](https://github.com/roadnarrows-robotics/hekateros/wiki/images/teleopnodes_xbox360.png)
 
 ### Example host computer controlled teleoperation
 
