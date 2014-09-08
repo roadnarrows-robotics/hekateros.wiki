@@ -158,10 +158,14 @@ A **_hek_panel_** screen shot of Hekateros as it is being calibrated.
 
 ![Calibrating](https://github.com/roadnarrows-robotics/hekateros/wiki/images/hek_panel_calibrating.png)
 
+[Enlarge](https://github.com/roadnarrows-robotics/hekateros/wiki/images/hek_panel_calibrating.png)
+
 ### Hekateros Calibrated
 A **_hek_panel_** screen shot after the Hekateros has been calibrated. The arm is ready for action.
 
 ![Calibrated](https://github.com/roadnarrows-robotics/hekateros/wiki/images/hek_panel_calibrated.png)
+
+[Enlarge](https://github.com/roadnarrows-robotics/hekateros/wiki/images/hek_panel_calibrated.png)
 
 ### About Dialog
 The About Dialog provides information about the connected Hekateros.
@@ -187,3 +191,5 @@ The Hekateros has two modes of operation:
 The screen shot shows the functions available after a user has taken manual control.
 
 ![Manual Mode](https://github.com/roadnarrows-robotics/hekateros/wiki/images/hek_panel_manual_mode.png)
+
+[Enlarge](https://github.com/roadnarrows-robotics/hekateros/wiki/images/hek_panel_manual_mode.png)
