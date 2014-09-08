@@ -101,6 +101,8 @@ Your new Hekateros will arrive packaged and pre-assembled, arranged in the follo
 Standard Hekateros models are available in 4DOF and 5DOF configurations. The figure below highlights the key hardware components and features of Hekateros:
 ![Hekateros Out Of The Box](https://github.com/roadnarrows-robotics/hekateros/wiki/images/HekaterosPortsAndPhysicalOverview-1.3.png)
 
+[Enlarge](https://github.com/roadnarrows-robotics/hekateros/wiki/images/HekaterosPortsAndPhysicalOverview-1.3.png)
+
 ***
 ## Installation
 ### Mounting
