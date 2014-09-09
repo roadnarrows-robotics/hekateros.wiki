@@ -1,4 +1,4 @@
-## ![RNLogo](http://www.roadnarrows.com/distro/_res/images/hekateros/RNLogo48.png)  Welcome to the Hekateros ROS wiki!
+## ![RNLogo](https://github.com/roadnarrows-robotics/hekateros/wiki/images/RNLogo48.png)  Welcome to the Hekateros ROS wiki!
 If you've found yourself on this page:
 
 * **A)** You've just purchased a Hekateros robotic manipulator, and you want to learn how to use the Hekateros ROS interface.

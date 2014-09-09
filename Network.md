@@ -10,7 +10,7 @@ Hekateros also has Bluetooth and USB. Both can be configured, with work, as a ne
 # Configure Hekateros Networking
 #### "Typical" Organization Network
 Although networks have many, often complex, configurations, the functional components depicted in the cartoon graphic below are typically present. The Hekateros default network configuration should allow plug-n-play within this network.
-![Typical Network](http://roadnarrows.com/distro/_res/images/hekateros/NetworkTypical.png)
+![Typical Network](https://github.com/roadnarrows-robotics/hekateros/wiki/images/NetworkTypical.png)
 #### Relevant Configuration Files
 <table>
 <tr><td>/etc/hostname</td><td>The computer network host name.</td></tr>
@@ -37,7 +37,7 @@ Users should have a basic understanding of Linux, _bash_ shell, and a text edito
 
 ***
 ## &#9733; Default Configuration
-![Ethernet DHCP](http://roadnarrows.com/distro/_res/images/hekateros/HekaterosWiredConnection.png)
+![Ethernet DHCP](https://github.com/roadnarrows-robotics/hekateros/wiki/images/HekaterosWiredConnection.png)
 By default, the Hekateros is configured with:
 * the WiFi interface disabled
 * the Ethernet interface automatically enabled
@@ -62,7 +62,7 @@ robot@hekateros:~$
 
 ***
 ## &#10687; Configure for WiFi Managed
-![WiFi Managed](http://roadnarrows.com/distro/_res/images/hekateros/HekaterosWiFiConnection.png)
+![WiFi Managed](https://github.com/roadnarrows-robotics/hekateros/wiki/images/HekaterosWiFiConnection.png)
 ### &#9654; 1. Save a backup of wpa_supplicant.conf file
 ```bash
 root@hekateros:~# cp /etc/wpa_supplicant.conf /etc/wpa_supplicant.conf.sav
@@ -102,7 +102,7 @@ user@host$
 
 ***
 ## &#10687; Configure for WiFi Ad Hoc
-![WiFi Ad Hoc](http://roadnarrows.com/distro/_res/images/hekateros/HekaterosWiFiAdHocConnection.png)
+![WiFi Ad Hoc](https://github.com/roadnarrows-robotics/hekateros/wiki/images/HekaterosWiFiAdHocConnection.png)
 
 In the following example, the Hekateros and host client wireless LAN nodes will be configured as a ad-hoc network with static IP addressing.
 
@@ -210,7 +210,7 @@ user@host:~$
 
 ***
 ## &#10687; Configure for Ethernet Point to Point
-![Ethernet P2P](http://roadnarrows.com/distro/_res/images/hekateros/HekaterosWiredP2PConnection.png)
+![Ethernet P2P](https://github.com/roadnarrows-robotics/hekateros/wiki/images/HekaterosWiredP2PConnection.png)
 
 **&#8658; Note:**
 Target software updates are not possible unless the host provides DNS and gateway services.
@@ -304,7 +304,7 @@ user@host:~$
 
 ***
 ## &#10687; Configure for Standalone
-![Standalone](http://roadnarrows.com/distro/_res/images/hekateros/HekaterosPos2.png)
+![Standalone](https://github.com/roadnarrows-robotics/hekateros/wiki/images/HekaterosPos2.png)
 
 **&#8658; Note:**
 Only console access is possible in standalone mode.
@@ -356,7 +356,7 @@ root@hekateros:~#
 
 ***
 ## &#10687; Change Host Name
-![Hekateros Red and Blue](http://roadnarrows.com/distro/_res/images/hekateros/HekaterosRedAndBlue.png)
+![Hekateros Red and Blue](https://github.com/roadnarrows-robotics/hekateros/wiki/images/HekaterosRedAndBlue.png)
 
 Host names must be unique on a network. Assume you have two Hekateros (Hekaterii?) you wish to connect on the same (sub)network. One is red, the other blue in color, and you wish to change their host names to _hek-red_ and _hek-blue_, respectively.
 There are two files per Hekateros that require editing.
