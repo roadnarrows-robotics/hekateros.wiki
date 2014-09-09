@@ -14,13 +14,13 @@ From an odometer position and resolution along with the known joint gear ratio, 
 TODO Insert Image Here
 
 ## Optical Limit Switches
-The Hekateros optical limit switches are optoelectronic devices that have an infrared LED emitter on one side of an air gap with a photodector facing the emitter on the opposite side. When the photodetector sees the infrared beam, an output signal is pulled up to reference voltage (logical 1) and pulled down to ground (logical 0) when occluded. Occlusion bands are built into the Hekateros to mark joint limits or joint top-dead-center locations.
+The Hekateros optical limit switches are optoelectronic devices that have an infrared LED emitter on one side of an air gap and a photodetector facing the emitter on the opposite side. When the photodetector senses the infrared beam, an output signal is pulled up to reference voltage (logical 1) and pulled down to ground (logical 0) when occluded. Occlusion bands are built into the Hekateros to mark joint limits or joint top-dead-center locations.
 
 ## Joint Types
 Joint Type | Description
 ---------- | -----------
 revolute | Limited rotation joint. Examples are roughly your knee and that door that hit you on the way out.
-continuous | Unlimited rotation joint. An example is a car's wheel attached to the axle.
+continuous | Unlimited rotation joint. An example is your car's wheels spinning crazy as you attempt the death defying jump.
 reverse mimic | One joint with 2+ links that move in the opposite direction. Common examples are pliers and scissors.
 
 ## Calibration Techniques
