@@ -2,24 +2,52 @@
 
 # Overview
 ## Why Calibrate
-The Hekateros actuators all have 4096 position absolute encoders giving 0.088&deg; resolution.
-However, this position is at the motor, not at the **joint**, which is the critical measurment for
-all robots. All Hekateros' joints are gear reduced to encrease torque, slow movement, and increase
-accuracy and precision. Gear reductions gives rise to encoder ambiguity. For example, a joint gear
-ratio of 2:1 will have some or all of the encoder positions map to 2 different physical position.
-Therefore, calibration is required.
+The Hekateros actuators all have 4096 position absolute encoders giving 0.088&deg; resolution.  However, this position is at the motor, not at the **joint**, which is the critical measurment for all robots. All Hekateros' joints are gear reduced to encrease torque, slow movement, and increase accuracy and precision. Gear reductions gives rise to encoder ambiguity. For example, a joint gear ratio of 2:1 will have some or all of the encoder positions map to 2 different physical position.  Therefore, calibration is required.
+
+Because of the encoder ambiguity, once calibrated, the data cannot not be saved to non-volatile stoare (e.g. an YAML file) to be read back on power-up.
+
+## Encoders vs. Odometers
+The 360&deg; absolute encoder marks the position of an actuator. The embedded hekateros library keeps a software contructed odometer in sync with the encoder during operation. Think of unrolling the encoder an infinite number of rolls onto an x-axis where negative values are clockwise rotations and positive values are counter-clockwise rotations. After calibration the odometers are reset so that 0aligns with 0&deg; joint position.
+
+From an odometer position and resolution along with the known joint gear ratio, its simple math to determine joint angle.
+
+## Optical Limit Switches
+The Hekateros optical limit switches are optoelectronic devices that have an infrared LED emitter on one side of an air gap with a photodector facing the emitter on the opposite side. When the photodetector sees the infrared beam, the one signal wire is pulled high voltage (1) and pulled to ground (0) when the beam is occluded. Occlusion bands are built into the Hekateros to mark joint limits or joint top-dead-center locations.
 
 ## Joint Types
+Joint Type | Description
+---------- | -----------
+revolute | Limited rotation joint. Examples are roughly your knee and that door that hit you on the way out.
+continuous | Unlimited rotation joint. An examples is a car's wheel fixed to its axle.
+reverse mimic | One joint with 2+ links that move in the opposite direction. Common examples are pliers and scissors.
+
+## Calibration Techniques
+Three software techniques are used to calibrate the Hekateros:
+
+Calibration<br>Technique | Description
+-----------              | -----------
+optical limit | The occlusion band marks the limits of the joint.
+optical tdc | The occlusion band marks know positions such as top-dead-center
+torque limit | Motor torque is used to find the joint physical limits.
+
 The _off-the-shelf_ version of the Hekateros comes with three types of joints and calibration techniques:
 
 Joint<br>Name | Joint<br>Type | Calibration<br>Technique | Description &amp; Notes
 -----         | -----         | -----------              | -----------
-base_rot | continuous | Optical Limit Switches (2) | The base joint has continuous rotation. There
-are two optical limit switches placed 180&deg; apart to minimize rotation during calibaration
+base_rot | continuous | optical tdc | There are two optical limit switches placed at 0&deg; and 180&deg; to minimize rotation during calibaration.
+shoulder | revolute | optical limit | Limits range of rotation.
+elbow | revolute | optical limit | Limits range of rotation.
+wrist_pitch | revolute | optical limits | Limits range of rotation.
+wrist_rot | continuous | optical limits | The wrist supports continuous rotation
+grip | reverse mimic | torque limit | The standard gripper.
+
+## Special Wrist Joints
+The wrist pitch and rotation joints are partially coupled mechanically. The requirement that Hekateros support continuous rotation of the wrist joint while supporting wrist pitch forced a design using beveled gears. The side effects are that wrist pitch effects wrist rotation, but not vice versa.
+
+Software automatically "decouples" the joints by counter-rotating the wrist rotation to offset wrist pitch.
 
 
 # How Calibraion Works
-## Odometers vs. Encoders
 
-
-
+# How-To Video
+TODO 
