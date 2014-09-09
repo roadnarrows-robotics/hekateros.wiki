@@ -51,9 +51,16 @@ Software automatically "_decouples_" the wrist joints by counter-rotating the wr
 
 
 # How to Calibrate
-![zeropt pos](https://github.com/roadnarrows-robotics/hekateros/wiki/images/HekaterosPosZeroPt.png) Hekateros can be calibrated starting at nearly all starting positions, but it is strongly advise to start near the Zero Point position as illustrated below.
+<table>
+<tr><td>![zeropt pos](https://github.com/roadnarrows-robotics/hekateros/wiki/images/HekaterosPosZeroPt.png)</td>
+<td> Hekateros can be calibrated starting at nearly all starting positions, but it is strongly advise to start near the Zero Point position as illustrated below.
+
 The calibration sequence starts from the end effector and procedes down to the base. The workspace must remain unobstructed. 
+
 Calibration holds along as the **_hekateros_control_** ROS node runs. Multi-week uptime has been observed.
+</td></tr>
+</table>
+
 
 ## Hekateros Panel
 From the graphical user interface presented by the **_hek_panel_** ROS node:
@@ -96,10 +103,10 @@ The elbow calibration uses optical limits to determine the minimum and maximum j
 The shoulder calibration uses optical limits to determine the minimum and maximum joint range. Since the shoulder has a very large moment, the calibrated elbow joint moves in sync with the shoulder to reduce inertia and to reduce calibration workspace requirements. Once calibrated, the shoulder is pitched to the calibrated 0&deg; position.
 
 ### 7. Base Rotation
-The base rotation<sup>&#8224;</sub> calibration finds either the optical 0&deg; or 180&deg; top-dead-center position . Once calibrated, the base is rotated to the calibrated 0&deg; position.
+The base rotation<sup>&#8224;</sup> calibration finds either the optical 0&deg; or 180&deg; top-dead-center position . Once calibrated, the base is rotated to the calibrated 0&deg; position.
 
 ### 8. Zero Point
-Once all joints are successfully calibrated, Hekateros is move to the pre-defined Zero Point position. It should already be at this position, but calibration may have cause some joints to move slightly.
+Once all joints are successfully calibrated, Hekateros will move to the pre-defined Zero Point position. It should already be at this position. However calibration may have cause some joints to move slightly.
 
 # How-To Video
 TODO 
