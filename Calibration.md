@@ -49,7 +49,7 @@ The wrist pitch and rotation joints are partially coupled mechanically. The requ
 Software automatically "_decouples_" the wrist joints by counter-rotating the wrist rotation to offset wrist pitch movement.
 
 
-# How Calibration Works
+# How to Calibrate
 Hekateros can be calibrated starting at nearly all starting positions, but it is strongly advise to start near the Zero Point position as illustrated below.
 
 TODO insert image here
@@ -59,21 +59,51 @@ The calibration sequence starts from the end effector and procedes down to the b
 Calibration holds along as the **_hekateros_control_** ROS node runs. Multi-week uptime has been observed.
 
 ## Hekateros Panel
-From the **_hek_panel_** ROS node graphical user interface push the calibrate button ![calib](https://github.com/roadnarrows-robotics/hekateros/wiki/images/icons/icon_calib.png). Press Cancel Calibrate IMG or EStop at any time to abort calibration.
+From the graphical user interface presented by the **_hek_panel_** ROS node:
+
+Click the calibrate button ![calib](https://github.com/roadnarrows-robotics/hekateros/wiki/images/icons/icon_calib.png) to begin the calibration sequence.
+
+Click the cancel button ![calib](https://github.com/roadnarrows-robotics/hekateros/wiki/images/icons/icon_calib_cancel.png) to safely stop calibration.
+
+Click the EStop button ![estop](https://github.com/roadnarrows-robotics/hekateros/wiki/images/icons/icon_estop.png) abort calibration. 
+
+When successfully completed, the **_hek_panel_** should display something like the following:
+
+![hek_panel_calib](https://github.com/roadnarrows-robotics/hekateros/wiki/images/hek_panel_calibrated.png).
 
 See the [hek_panel](https://github.com/roadnarrows-robotics/hekateros/wiki/hek_panel) page on the Hekateros github [wiki](https://github.com/roadnarrows-robotics/hekateros/wiki/) for more information.
 
 
 ## Calibration Sequence
+The software automatic calibration sequence is listed in the next subsections.
+
+**Note:**
+If the arm was already calibrated, the initiating recalibration forces the arm into the _uncalibrated_ state.
 
 ### 1. Freeze
+The arm is frozen at the current position. All motors are driven. This action prevents the arm from falling.
+
 ### 2. Gripper
+The gripper calibration is by torque limits to determine the fully closed and open positions. Once calibrated, the gripper is position near the 2&deg; position.
+
 ### 3. Wrist Pitch
+Wrist pitch is calibrated before the wrist rotation since rotation is coupled to pitch. The calibration is by optical limits. Once calibrated, the wrist pitch is moved to the calibrated 0&deg; position.
+
 ### 4. Wrist Rotation
+Wrist rotation is calibrated after the wrist pitch since rotation is coupled to pitch. The calibration is by optical tdc. Once calibrated, the wrist rotation is moved to the calibrated 0&deg; position.
+
 ### 5. Elbow
+The elbow calibration is by optical limits. Once calibrated, the elbow is moved to the calibrated 0&deg; position.
+
+
 ### 6. Shoulder
+The shoulder calibration is by optical limits. Since the shoulder has a very large moment, the calibrated elbow joint moves in sync with the shoulder to reduce inertia and reduce workspace requirements. Once calibrated, the shoulder is moved to the calibrated 0&deg; position.
+
 ### 7. Base Rotation
+The base rotation calibration is by optical tdc. Once calibrated, the base rotation is moved to the calibrated 0&deg; position.
+
 ### 8. Zero Point
+Once all joints are successfully calibrated, Hekateros is move to the defined Zero Point position. It should already be at this position, but calibration may have cause some joints to move slightly.
 
 
 # How-To Video
