@@ -5,19 +5,19 @@ Before starting, you must re-configure the hekateros_moveit package using the Mo
 
 This will launch the MoveIt setup assistant.
 ***
-![Move It Setup Assistant](http://roadnarrows.com/r-and-d/Hekateros/img/moveit_wiz1_thumb.png)
+![Move It Setup Assistant](https://github.com/roadnarrows-robotics/hekateros/wiki/images/moveit_wiz1_thumb.png)
 
-View the full-sized image [here](http://roadnarrows.com/r-and-d/Hekateros/img/moveit_wiz1.png)
+[Enlarge](https://github.com/roadnarrows-robotics/hekateros/wiki/images/moveit_wiz1.png)
 ***
 
 ***
-![Move It Setup Assistant](http://roadnarrows.com/r-and-d/Hekateros/img/moveit_wiz2_thumb.png)
+![Move It Setup Assistant](https://github.com/roadnarrows-robotics/hekateros/wiki/images/moveit_wiz2_thumb.png)
 
-View the full-sized image [here](http://roadnarrows.com/r-and-d/Hekateros/img/moveit_wiz2.png)
+[Enlarge](https://github.com/roadnarrows-robotics/hekateros/wiki/images/moveit_wiz2.png)
 ***
 
 ***
-![Move It Setup Assistant](http://roadnarrows.com/r-and-d/Hekateros/img/moveit_wiz3_thumb.png)
+![Move It Setup Assistant](https://github.com/roadnarrows-robotics/hekateros/wiki/images/moveit_wiz3_thumb.png)
 
-View the full-sized image [here](http://roadnarrows.com/r-and-d/Hekateros/img/moveit_wiz3.png)
+[Enlarge](https://github.com/roadnarrows-robotics/hekateros/wiki/images/moveit_wiz3.png)
 ***
