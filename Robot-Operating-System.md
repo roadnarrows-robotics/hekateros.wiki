@@ -43,7 +43,7 @@ The RoadNarrows developed ROS packages specific to Hekateros are open source. Us
 
 ### Screen Shots
 #### Node Graph: hekateros_control
-![Node Graph of hekateros_control](http://roadnarrows.com/distro/_res/images/hekateros/rqt_graph_hek_control.png)
+![Node Graph of hekateros_control](https://github.com/roadnarrows-robotics/hekateros/wiki/images/rqt_graph_hek_control.png)
 
 #### Node Graph: hekateros_control, hek_panel, xbox_360, hek_teleop
-![Node Graph: hekateros_control, hek_panel, xbox_360, hek_teleop](http://roadnarrows.com/distro/_res/images/hekateros/rqt_graph_hek_control_panel_teleop.png)
+![Node Graph: hekateros_control, hek_panel, xbox_360, hek_teleop](https://github.com/roadnarrows-robotics/hekateros/wiki/images/rqt_graph_hek_control_panel_teleop.png)
