@@ -51,10 +51,10 @@ Software automatically "_decouples_" the wrist joints by counter-rotating the wr
 
 
 # How to Calibrate
-<table>
+<table style="border:0;">
 <tr>
-<td><img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/HekaterosPosZeroPt.png" alt="zero pt" height="50%" />/td>
-<td>Hekateros can be calibrated starting at nearly all starting positions, but it is strongly advise to start near the Zero Point position as illustrated below.
+<td><img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/HekaterosPosZeroPt.png" alt="zero pt" height="25%" /></td>
+<td style="valign:top;">Hekateros can be calibrated starting at nearly all starting positions, but it is strongly advise to start near the Zero Point position as illustrated below.
 <br><br>
 The calibration sequence starts from the end effector and procedes down to the base. The workspace must remain unobstructed. 
 <br><br>
