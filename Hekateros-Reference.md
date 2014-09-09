@@ -88,7 +88,9 @@ The Hekateros robotic manipulator comes in either a 4DOF (articulated planar arm
 ### Hekateros Standard
 Standard models are the Hekateros 5L, 5S, 4L, and 4S. The figure below highlights the key hardware components and features of Hekateros Standard:
  
-![Hekateros_5L](http://www.roadnarrows.com/distro/_res/images/hekateros/quickstart/HekaterosPortsAndPhysicalOverview-1.3.png)
+![Hekateros_5L](https://github.com/roadnarrows-robotics/hekateros/wiki/images/HekaterosPortsAndPhysicalOverview-1.3.png)
+
+[Enlarge](https://github.com/roadnarrows-robotics/hekateros/wiki/images/HekaterosPortsAndPhysicalOverview-1.3.png)
 
 ### Hekateros Mini
 Mini models are the Hekateros 5Mini and 4Mini
@@ -101,10 +103,10 @@ A workspace is the area the robot can reach to perform operations. It is a (sub)
 ### Hekateros Standard
 The diagrams below describe the maximum reach space for the Standard 4DOF and 5DOF arms, as well as for the Long and Short models. The Long (Short) model dimensions are are annotated as X (Y).
 #### Side View
-![Hekateros Reach Side View](http://www.roadnarrows.com/distro/_res/images/hekateros/quickstart/HekaterosReachSideView.png)
+![Hekateros Reach Side View](https://github.com/roadnarrows-robotics/hekateros/wiki/images/HekaterosReachSideView.png)
 
 #### Top View (5L/5S Only)
-![Hekateros Reach Top View](http://www.roadnarrows.com/distro/_res/images/hekateros/quickstart/HekaterosReachOverheadView.png)
+![Hekateros Reach Top View](https://github.com/roadnarrows-robotics/hekateros/wiki/images/HekaterosReachOverheadView.png)
 
 ### Hekateros Mini
 The diagrams below describe the maximum reach space for the Mini 4DOF and 5DOF arms.
