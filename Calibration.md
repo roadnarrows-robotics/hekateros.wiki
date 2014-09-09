@@ -2,9 +2,9 @@
 
 # Overview
 ## Why Calibrate
-The Hekateros actuators all have 4096 position absolute encoders giving 0.088&deg; resolution.  However, this position is at the motor, not at the **joint**, which is the critical measurment for all robots. All Hekateros' joints are gear reduced to encrease torque, slow movement, and increase accuracy and precision. Gear reduction gives rise to encoder ambiguity. For example, a joint gear ratio of 2:1 will have some or all of the encoder positions map to 2 different physical position.  Therefore, calibration is required.
+The Hekateros actuators all have 4096 position absolute encoders giving 0.088&deg; resolution.  However, this position is at the motor, not at the **joint**, which is the critical measurment for all robots. All Hekateros' joints are gear reduced to encrease torque, slow movement, and increase accuracy and precision. Gear reduction gives rise to encoder ambiguity. For example, a joint gear ratio of 2:1 will have some or all of the encoder positions map to 2 different physical positions.  Therefore, calibration is required.
 
-Because of the encoder ambiguity, once calibrated, the data cannot not be saved to non-volatile stoare (e.g. an YAML file) to be read back on power-up.
+Because of the encoder ambiguity, once calibrated, the data cannot not be saved to non-volatile store (e.g. an YAML file) to be read back on power-up.
 
 ## Encoders vs. Odometers
 The 360&deg; absolute encoder marks the position of an actuator. While in operation, the embedded Hekateros library keeps a software contructed odometer in sync with the encoder. Think of unrolling the encoder an infinite number of rolls onto an x-axis where negative values are clockwise rotations and positive values are counter-clockwise rotations. After calibration the odometers are reset so that zero aligns with 0&deg; joint position.
@@ -32,7 +32,7 @@ optical limit | The occlusion band marks the limits of the joint.
 optical tdc | The occlusion band marks know positions such as 0&deg; top-dead-center
 torque limit | Motor torque is used to find the joint physical limits.
 
-The _off-the-shelf_ version of the Hekateros comes with three types of joints and calibration techniques:
+The _off-the-shelf_ version of the Hekateros Standard comes with three types of joints and calibration techniques:
 
 Joint<br>Name | Joint<br>Type | Calibration<br>Technique | Description &amp; Notes
 -----         | -----         | -----------              | -----------
@@ -40,7 +40,7 @@ base_rot | continuous | optical tdc | There are two optical limit switches place
 shoulder | revolute | optical limit | Limits range of rotation.
 elbow | revolute | optical limit | Limits range of rotation.
 wrist_pitch | revolute | optical limits | Limits range of rotation.
-wrist_rot | continuous | optical limits | The wrist supports continuous rotation.
+wrist_rot | continuous | optical tdc | 0&deg; top-dead-center.
 grip | reverse mimic | torque limit | The standard gripper.
 
 ## Special Wrist Joints
