@@ -1,3 +1,5 @@
+# &#9785; This Page Is Incomplete and Requires Updates
+
 ## Configuring the MoveIt packages
 Before starting, you must re-configure the hekateros_moveit package using the MoveIt setup assistant.
 * Step One - the MoveIt ros package must be re-generated using the moveit_setup_assistant

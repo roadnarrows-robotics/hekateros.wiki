@@ -11,7 +11,7 @@ Well any way you look at it... you're in luck! This wiki will help you learn eve
 * [**Installation Guide**](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Installation-Guide)
 * [**Console**](https://github.com/roadnarrows-robotics/hekateros/wiki/USB-Console)
 * [**Network**](https://github.com/roadnarrows-robotics/hekateros/wiki/Network)
-* [**Calibration**](https://github.com/roadnarrows-robotics/hekateros/wiki/Calibraton)
+* [**Calibration**](https://github.com/roadnarrows-robotics/hekateros/wiki/Calibration)
 * [**Teleoperation**](https://github.com/roadnarrows-robotics/hekateros/wiki/Teleoperation)
 * [**Hekateros ROS**](https://github.com/roadnarrows-robotics/hekateros/wiki/Robot-Operating-System)
 * [**Hekateros Reference**](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Reference)

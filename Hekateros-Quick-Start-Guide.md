@@ -354,9 +354,9 @@ Several LEDs can be used to signal various problems.
 #### Line Power LED
 ![Off](https://github.com/roadnarrows-robotics/hekateros/wiki/images/icons/icon_led_dark_16.png)![spacer](https://github.com/roadnarrows-robotics/hekateros/wiki/images/icons/spacer_16.png) Off: No input power is supplied. Check Power connection.
 
-![Green](https://github.com/roadnarrows-robotics/hekateros/wiki/images/icons/icon_led_green_16.png)![spacer](https://github.com/roadnarrows-robotics/hekateros/wiki/images/icons/spacer_16.png) Green: Power is being supplied.
+![Green](https://github.com/roadnarrows-robotics/hekateros/wiki/images/icons/icon_led_green_16.png)![spacer](https://github.com/roadnarrows-robotics/hekateros/wiki/images/icons/spacer_16.png) Solid Green: Power is being supplied.
 
-![Red](https://github.com/roadnarrows-robotics/hekateros/wiki/images/icons/icon_led_red_16.png)![spacer](https://github.com/roadnarrows-robotics/hekateros/wiki/images/icons/spacer_16.png) Red: Power is supplied, however the circuit breaker has been thrown. To reset, push the circuit Breaker Reset tab.
+![Red](https://github.com/roadnarrows-robotics/hekateros/wiki/images/icons/icon_led_red_16.png)![spacer](https://github.com/roadnarrows-robotics/hekateros/wiki/images/icons/spacer_16.png) Solid Red: Power is supplied, however the circuit breaker has been thrown. To reset, push the circuit Breaker Reset tab.
 **&#9888; Warning:** If the circuit breaker continues to trigger, you may have a serious electrical issue that needs immediate attention.
 
 #### Status LED
@@ -364,19 +364,19 @@ Several LEDs can be used to signal various problems.
 
 ![dark](https://github.com/roadnarrows-robotics/hekateros/wiki/images/icons/icon_led_dark_16.png)![blue](https://github.com/roadnarrows-robotics/hekateros/wiki/images/icons/icon_led_blue_16.png) Flashing: No service (booting up, power off, fatal errors).
 
-![blue](https://github.com/roadnarrows-robotics/hekateros/wiki/images/icons/icon_led_blue_16.png)![spacer](https://github.com/roadnarrows-robotics/hekateros/wiki/images/icons/spacer_16.png) Blue: System components are powered - fully operational.
+![blue](https://github.com/roadnarrows-robotics/hekateros/wiki/images/icons/icon_led_blue_16.png)![spacer](https://github.com/roadnarrows-robotics/hekateros/wiki/images/icons/spacer_16.png) Solid Blue: System components are powered - fully operational.
 
 #### Alarm LED
 ![dark](https://github.com/roadnarrows-robotics/hekateros/wiki/images/icons/icon_led_dark_16.png)![spacer](https://github.com/roadnarrows-robotics/hekateros/wiki/images/icons/spacer_16.png) Off: No alarms.
 
 ![dark](https://github.com/roadnarrows-robotics/hekateros/wiki/images/icons/icon_led_dark_16.png)![red](https://github.com/roadnarrows-robotics/hekateros/wiki/images/icons/icon_led_red_16.png) Flashing: No service  (**_hekateros_control_** stopped, booting up, fatal errors).
 
-![red](https://github.com/roadnarrows-robotics/hekateros/wiki/images/icons/icon_led_red_16.png)![spacer](https://github.com/roadnarrows-robotics/hekateros/wiki/images/icons/spacer_16.png) Red: Either 1 or more servos are alarmed or the Hekateros has been emergency stopped.
+![red](https://github.com/roadnarrows-robotics/hekateros/wiki/images/icons/icon_led_red_16.png)![spacer](https://github.com/roadnarrows-robotics/hekateros/wiki/images/icons/spacer_16.png) Solid Red: Either 1 or more servos are alarmed or the Hekateros has been emergency stopped.
 
 #### Diagnostic Serial Access
 The user may connect to the on-board computer using the USB Console Port at the top of the Equipment Deck. Connection may be made using a terminal emulator such as _picocom_. 
 
-See the page [Console](https://github.com/roadnarrows-robotics/wiki/Console) on the Hekateros github [wiki](https://github.com/roadnarrows-robotics/wiki) for more details.
+See the page [Console](https://github.com/roadnarrows-robotics/hekateros/wiki/Console) on the Hekateros github [wiki](https://github.com/roadnarrows-robotics/wiki) for more details.
 
 #### Ping to Hekateros Failed (Connecting without DNS)
 Initiate a serial connection as described in USB Console Access, and run the _ifconfig_ command
