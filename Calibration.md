@@ -12,9 +12,9 @@ From an odometer position and resolution along with the known joint gear ratio, 
 ### Example
 ![odometer normal](https://github.com/roadnarrows-robotics/hekateros/wiki/images/odometer_normal.png)
 The above exmple diagram illustrates the relationship between the servo encoder, the software odometer,and the physical joint position. In the example:
-* Z is the encoder postition that aligns with the odometer zero value. If calibrated, the zero valueis also the joint 0&deg; position
-* D is either "normal" or reverse. It specifies whether the odometer reverses the sense of rotation from encoder values. Needed if a servo is mounted in a location such that clockwise negative rotation maps to positive joint rotation.
-* M is the external joint gear ratio. For a 2:0 ration (2.0), two complete rotations of the servo translates to one complete rotation of the joint.
+* **Z** is the encoder postition that aligns with the odometer zero value. If calibrated, the zero value is also the joint 0&deg; position.
+* **D** is either <tt>normal</tt> or **reverse**. It specifies whether the odometer reverses the sense of rotation from that of the encoder values. It's needed if a servo is mounted in a location such that clockwise negative rotation maps to positive joint rotation.
+* **M** is the external joint gear ratio. For a 2.0 ratio, two complete rotations of the servo translates to one complete rotation of the joint.
 
 ## Optical Limit Switches
 The Hekateros optical limit switches are optoelectronic devices that have an infrared LED emitter on one side of an air gap and a photodetector facing the emitter on the opposite side. When the photodetector senses the infrared beam, an output signal is pulled up to reference voltage (logical 1) and pulled down to ground (logical 0) when occluded. Occlusion bands are built into the Hekateros to mark joint limits or joint top-dead-center locations.
