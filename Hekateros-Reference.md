@@ -117,7 +117,7 @@ TODO - insert diagram here
 TODO - insert diagram here
 
 ## Actuators
-![dynamixel](https://github.com/roadnarrows-robotics/hekateros/images/dynamixel.png)
+![dynamixel](https://github.com/roadnarrows-robotics/hekateros/wiki/images/dynamixel.png)
 All of the Hekateros robotic manipulators use the Robotis&reg; Dynamixel&reg; actuators (commonly referred to as servos). Key Dynamixel features:
 * Arm processor
 * Maxon motor
