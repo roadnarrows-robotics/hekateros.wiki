@@ -376,7 +376,7 @@ Several LEDs can be used to signal various problems.
 #### Diagnostic Serial Access
 The user may connect to the on-board computer using the USB Console Port at the top of the Equipment Deck. Connection may be made using a terminal emulator such as _picocom_. 
 
-See the page [Console](https://github.com/roadnarrows-robotics/hekateros/wiki/Console) on the Hekateros github [wiki](https://github.com/roadnarrows-robotics/wiki) for more details.
+See the page [Console](https://github.com/roadnarrows-robotics/hekateros/wiki/USB-Console) on the Hekateros github [wiki](https://github.com/roadnarrows-robotics/wiki) for more details.
 
 #### Ping to Hekateros Failed (Connecting without DNS)
 Initiate a serial connection as described in USB Console Access, and run the _ifconfig_ command
