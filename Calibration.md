@@ -48,7 +48,7 @@ wrist_rot | continuous | optical tdc | 0&deg; top-dead-center.
 grip | reverse mimic | torque limit | The standard gripper.
 
 ### Special Wrist Joints
-The wrist pitch and rotation joints are partially coupled mechanically. The requirement that Hekateros support continuous rotation of the wrist joint while supporting wrist pitch pushed the design using shared beveled gears. The side effects are that wrist pitch effects wrist rotation, but not vice versa.
+The wrist pitch and rotation joints are partially coupled mechanically. The requirement that Hekateros support continuous rotation of the wrist joint while supporting wrist pitch pushed the Hekateros design to use shared beveled gears at the wrist. The side effects are that wrist pitch effects wrist rotation, but not vice versa.
 
 Software automatically "_decouples_" the wrist joints by counter-rotating the wrist rotation to offset wrist pitch movement.
 
@@ -87,7 +87,7 @@ See the [hek_panel](https://github.com/roadnarrows-robotics/hekateros/wiki/hek_p
 
 
 ## Calibration Sequence
-The software automatic calibration sequence is listed in the next subsections. The calibration can be performed through either a ROS service or a ROS action server from the client application to **_hekateros_control_**.
+The automatic calibration sequence is described in the following subsections. The calibration can be initiated by a client application through either a ROS service or a ROS action server procedure executed by **_hekateros_control_**.
 
 **&#8658; Note:**
 If the arm was already calibrated, initiating calibration forces the arm into the _Uncalibrated_ state prior to recalibration.
