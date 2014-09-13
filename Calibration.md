@@ -57,7 +57,7 @@ Software automatically "_decouples_" the wrist joints by counter-rotating the wr
 <table>
 <tr>
   <td>
-    <img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/HekaterosPosZeroPt.png" alt="zero pt" />
+    <img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/HekaterosPosZeroPtSmall.png" alt="zero pt" />
   </td>
 <td>Hekateros can be calibrated starting at nearly any position, but it is strongly advise to start near the Zero Point position as illustrated to the left. If the arm is frozen at a non-optimal position, release the arm and reposition. Make sure you are in position to catch the arm after release.
 <br><br>
