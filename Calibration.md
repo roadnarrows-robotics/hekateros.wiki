@@ -2,7 +2,7 @@
 ## Why Calibrate
 The Hekateros actuators all have 4096 position absolute encoders giving 0.088&deg; resolution.  However, this position is at the motor, not at the **joint**, which is the critical measurment for all robots. All Hekateros' joints are gear reduced to encrease torque, slow movement, and increase accuracy and precision. Gear reduction gives rise to encoder ambiguity. For example, a joint gear ratio of 2:1 will have some or all of the encoder positions map to 2 different physical positions.  Therefore, calibration is required.
 
-Because of the encoder ambiguity, once calibrated, the data cannot not be saved to non-volatile store (e.g. a YAML file) to be read back on power-up.
+Because of the encoder ambiguity, once calibrated, the data cannot not be saved to non-volatile store (e.g. a YAML file) to be read back on power-up. There is no way to determine how the arm was positioned during the power off state.
 
 ## Encoders vs. Odometers
 The 360&deg; absolute encoder marks the position of an actuator. While in operation, the embedded Hekateros library keeps a software contructed odometer in sync with the encoder. Think of unrolling the encoder an infinite number of rolls onto an x-axis where negative values are clockwise rotations and positive values are counter-clockwise rotations. After calibration the odometers are reset so that zero aligns with 0&deg; joint position.
@@ -48,7 +48,7 @@ wrist_rot | continuous | optical tdc | 0&deg; top-dead-center.
 grip | reverse mimic | torque limit | The standard gripper.
 
 ### Special Wrist Joints
-The wrist pitch and rotation joints are partially coupled mechanically. The requirement that Hekateros support continuous rotation of the wrist joint while supporting wrist pitch forced a design using beveled gears. The side effects are that wrist pitch effects wrist rotation, but not vice versa.
+The wrist pitch and rotation joints are partially coupled mechanically. The requirement that Hekateros support continuous rotation of the wrist joint while supporting wrist pitch pushed the design using shared beveled gears. The side effects are that wrist pitch effects wrist rotation, but not vice versa.
 
 Software automatically "_decouples_" the wrist joints by counter-rotating the wrist rotation to offset wrist pitch movement.
 
@@ -59,7 +59,9 @@ Software automatically "_decouples_" the wrist joints by counter-rotating the wr
   <td width="100px" height="300px">
     <img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/HekaterosPosZeroPtSmall.png" alt="zero pt" />
   </td>
-<td>Hekateros can be calibrated starting at nearly any position, but it is strongly advise to start near the Zero Point position as illustrated to the left. If the arm is frozen at a non-optimal position, release the arm and reposition. Make sure you are in position to catch the arm after release.
+  <td>Hekateros can be calibrated starting at nearly any position, but it is strongly advise to start near the Zero Point position as illustrated to the left. If the arm is frozen at a non-optimal position, release the arm and reposition.
+<br><br>
+<b>&#9888; Warning:</b> Make sure you are in position to catch the arm after release.
 <br><br>
 The calibration sequence starts from the end effector and procedes down to the base. The workspace must remain unobstructed. 
 <br><br>
@@ -88,7 +90,7 @@ See the [hek_panel](https://github.com/roadnarrows-robotics/hekateros/wiki/hek_p
 The software automatic calibration sequence is listed in the next subsections. The calibration can be performed through either a ROS service or a ROS action server from the client application to **_hekateros_control_**.
 
 **&#8658; Note:**
-If the arm was already calibrated, then initiating recalibration forces the arm into the _Uncalibrated_ state.
+If the arm was already calibrated, initiating calibration forces the arm into the _Uncalibrated_ state prior to recalibration.
 
 ### 1. Freeze
 The arm is frozen at the current position. All motors are driven. This action prevents the arm from falling.
