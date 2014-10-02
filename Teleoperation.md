@@ -157,12 +157,12 @@ Gamepad<br>Button | Control<br>Mode | Mapped<br>Function | Description
 
 ## Examples
 ### Host Controlled Teleoperation
-The embedded target Hekateros processor is heavily loaded controlling the real-time physical components of arm. When teleoperating Hekateros with the Xbox360 directly plugged into the arm, addition processing loads are added. Some movements may becomed more jerky as the control loops become longer. 
+The embedded target Hekateros processor is heavily loaded controlling the real-time physical components of the arm. When teleoperating Hekateros with the Xbox360 directly plugged into the arm, additional processing loads are added. Some movements may becomed jerky as the control loops become longer. 
 
-An alternative (in which I prefer), is to teleoperate the arm via a Hekateros configure host computer.
+An alternative (the one I prefer), is to teleoperate the arm via a Hekateros configured host computer.
 
-### &#9654; 1. Unplug the Xbox360 dongle from the Hekateros (if needed).
-### &#9654; 2. Log onto the Hekateros (ssh or console).
+### &#9654; 1. Unplug the Xbox360 dongle from the Hekateros.
+### &#9654; 2. Log into the Hekateros (ssh or console).
 ### &#9654; 3. Kill the teleop services.
 ```base
 robot@hekateros$ sudo service hek_teleop stop
