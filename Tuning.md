@@ -3,55 +3,80 @@ The Hekateros can be tuned for optimization of performance and for ease of use w
 * The `/etc/profile.d/hekateros.sh` startup _shell_ script.
 * The `/etc/hek_tuning.conf` real-time tuning XML document.
 
-# Startup Tuning
-By factory default, four ROS nodes (the **_rosmaster_** is actually a set of nodes and services) are automatically started during Hekateros boot up.
+# &#10687; Startup Tuning
+By factory default, ROS **_roscore_** and three Hekateros specific ROS nodes are automatically started during Hekateros boot up.
 
 ![On-Target Nodes](https://github.com/roadnarrows-robotics/hekateros/wiki/images/ontgt_ros_nodes.png)
 
-* **_rosmaster_** - The ROS Master provides registrations services for all ROS nodes, is the Parameter Server, and starts system-wide logging services (**_rosout_**).
+* **_roscore_** - The ROS prerequisites including the ROS Master which provides registrations services for all ROS nodes, the ROS Parameter Server, and the ROS node **_rosout_** that provides system-wide logging services.
 * **_hekateros_control_** - The Hekateros central ROS node that provides the real-time control of the Hekateros.
 * **_hek_teleop_** - The ROS Node that provides teleoperation services.
 * **_xbox_360_** - The ROS Node that provides interfaces to the Xbox360 controller family.
-
-## Motivation
-If the Hekateros is situated within a site with multiple, inter-communicating robots, then the **_rosmaster_** services are best started on a server that can handle the service load and provide network access to all ROS nodes.
-
-Likewise, if extensive publish/subscribe services need registration, or the Parameter Server is heavily queried, or copious logging is required, a ROS node start up time can be serverely impacted and Hekateros real-time performance adversely effected.
-
-In either of these cases, move the **_rosmaster_** to a host server external to the Hekateros.
 
 ## Edit File
 `/etc/profile.d/hekateros.sh`
 
 ### ROS_MASTER_URI 
-This environment variable determines where the ROS Master services are located on the network, and whether **_rosmaster_** should be automatically started on-target.
+This environment variable determines where the ROS core services are located on the network, and whether **_roscore_** should be automatically started on-target.
+
+#### Motivation
+If the Hekateros is situated within a site with multiple, inter-communicating robots, then the **_roscore_** services are best started on a server that can handle the service load and provide network access to all ROS nodes.
+
+Likewise, if extensive publish/subscribe services need registration, or the Parameter Server is heavily queried, or copious logging is required, ROS node start up times can be serverely impacted and the Hekateros real-time performance adversely effected.
+
+In either of these cases, move the **_roscore_** to a host server external to the Hekateros.
+
 #### Syntax:
 ```
-ROS_MASTER_URI ::= http://host[:port]
+ROS_MASTER_URI=uri
 
+uri  ::= http://host[:port]
 host ::= domain_name | ip_addr
 port ::= NUMBER
 ```
 #### Rule:
-IF **ROS_MASTER_URI** is set AND<br.
-&nbsp;  host &#8800; localhost AND<br.
-&nbsp;  host &#8800; hostname AND<br.
-&nbsp;  host &#8800; inet_addr<br.
-THEN<br.
-&nbsp;  Do not start the rosmaster on-target<br.
-ELSE<br.
-&nbsp;  Automatically start rosmaster on-target<br.
-<br.
-WHERE:<br.
-&nbsp;  hostname is the network name of the Hekateros<br.
+IF **ROS_MASTER_URI** is set AND<br>
+&nbsp;  host &#8800; localhost AND<br>
+&nbsp;  host &#8800; hostname AND<br>
+&nbsp;  host &#8800; inet_addr<br>
+THEN<br>
+&nbsp;  Do not start the automatically roscore on-target<br>
+ELSE<br>
+&nbsp;  Automatically start roscore on-target<br>
+<br>
+WHERE:<br>
+&nbsp;  hostname is the network name of the Hekateros<br>
 &nbsp;  inet_addr is the assigned IP address of Hekateros
 #### Default:
-**ROS_MASTER_URI** is unset &#8801; `http://localhost:11311`.
+**ROS_MASTER_URI** is unset &#8801; `ROS_MASTER_URI=http://localhost:11311`.
 
-remote teleop
-- real-time performance
+### HEK_REMOTE_TELEOP 
+This environment variable determines whether to automatically start the teleoperation related ROS nodes on target on boot up.
 
-# Embedded Real-Time Tuning
+#### Motivation
+The USB host port on the embedded processor is dedicated to the communication with all of the joint actuators, with health monitoring subprocessor, and with receiving the end effector camera video streaming. When an Xbox360 controller is plugged directly into a USB port on the Hekateros, additional USB communication and processor load is added. The results may cause critical control loops to widen resulting in jerky, unsmooth motions.
+
+If remote teleoperation is the desired or required method to teleoperate one or more arms, then conflict between the host and target ROS teleop nodes will arrise if the nodes are automatically started on-target.
+
+In either of these cases, disable automatic start up on-target.
+
+#### Syntax:
+```
+HEK_REMOTE_TELEOP=state
+
+state ::= 0 | 1 | false | true
+```
+#### Rule:
+IF **HEK_REMOTE_TELEOP** is set AND<br>
+&nbsp;  state = 1 OR state = true<br>
+THEN<br>
+&nbsp;  Do not automatically start the teleop related nodes on-target.<br>
+ELSE<br>
+&nbsp;  Automatically start th eteleop related nodes.<br>
+#### Default:
+**HEK_REMOTE_TELEOP** is unset &#8801; `HEK_REMOTE_TELEOP=false`.
+
+# &#10687; Embedded Real-Time Tuning
 /usr/local/share/Hekateros/etc/hek_tune.conf for a template.
 
 ## Global Tuning
