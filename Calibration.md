@@ -48,7 +48,7 @@ wrist_rot | continuous | optical tdc | 0&deg; top-dead-center.
 grip | reverse mimic | torque limit | The standard gripper.
 
 ### Special Wrist Joints
-The wrist pitch and rotation joints are partially coupled mechanically. The requirement that Hekateros support continuous rotation of the wrist joint while supporting wrist pitch pushed the Hekateros design to use shared beveled gears at the wrist. The side effects are that wrist pitch effects wrist rotation, but not vice versa.
+The wrist pitch and rotation joints are partially coupled mechanically. The requirement that Hekateros support continuous rotation of the wrist joint while supporting wrist pitch pushed the Hekateros design of using shared beveled gears at the wrist. The results are that wrist pitch effects wrist rotation, but not vice versa.
 
 Software automatically "_decouples_" the wrist joints by counter-rotating the wrist rotation to offset wrist pitch movement.
 
