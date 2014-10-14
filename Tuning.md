@@ -1,12 +1,11 @@
-# Overview
-![USB Console](https://github.com/roadnarrows-robotics/hekateros/wiki/images/tuning_fork.png)
+# Overview ![USB Console](https://github.com/roadnarrows-robotics/hekateros/wiki/images/tuning_fork.png)
 The Hekateros can be tuned to optimize performance and ease of use in on-site installations. 
 
 # ROS Nodes
 /etc/profile.d/hekateros.sh
 ROS_MASTER_URI set and not localhost and not hostname and not localip
-HEK_LOCAL_TELEOP set and true
-Digrams
+HEK_REMOTE_TELEOP set and true
+Diagrams
 
 remote ros master
 - mutliple ROS robots
