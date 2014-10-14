@@ -4,11 +4,11 @@ The Hekateros can be tuned for optimization of performance and for ease of use w
 * The `/etc/hek_tuning.conf` real-time tuning XML document.
 
 # &#10687; Startup Tuning
-By factory default, ROS **_roscore_** and three Hekateros specific ROS nodes are automatically started during Hekateros boot up.
+By factory default, **_roscore_** and three Hekateros specific ROS nodes are automatically started during Hekateros boot up.
 
-![On-Target Nodes](https://github.com/roadnarrows-robotics/hekateros/wiki/images/ontgt_ros_nodes.png)
+![On-Target ROS](https://github.com/roadnarrows-robotics/hekateros/wiki/images/on_tgt_ros.png)
 
-* **_roscore_** - The ROS prerequisites including the ROS Master which provides registrations services for all ROS nodes, the ROS Parameter Server, and the ROS node **_rosout_** that provides system-wide logging services.
+* **_roscore_** - The ROS prerequisite core including the ROS Master which provides registrations services for all ROS nodes, the ROS Parameter Server, and the ROS node **_rosout_** that provides system-wide logging services.
 * **_hekateros_control_** - The Hekateros central ROS node that provides the real-time control of the Hekateros.
 * **_hek_teleop_** - The ROS Node that provides teleoperation services.
 * **_xbox_360_** - The ROS Node that provides interfaces to the Xbox360 controller family.
@@ -37,16 +37,16 @@ port ::= NUMBER
 #### Rule:
 IF **ROS_MASTER_URI** is set AND<br>
 &nbsp;  host &#8800; localhost AND<br>
-&nbsp;  host &#8800; hostname AND<br>
-&nbsp;  host &#8800; inet_addr<br>
+&nbsp;  host &#8800; _hostname_ AND<br>
+&nbsp;  host &#8800; _inet_addr_<br>
 THEN<br>
-&nbsp;  Do not start the automatically roscore on-target<br>
+&nbsp;  Do not automatically start **_roscore_** on-target.<br>
 ELSE<br>
-&nbsp;  Automatically start roscore on-target<br>
+&nbsp;  Automatically start **_roscore_** on-target.<br>
 <br>
 WHERE:<br>
-&nbsp;  hostname is the network name of the Hekateros<br>
-&nbsp;  inet_addr is the assigned IP address of Hekateros
+&nbsp;  _hostname_ is the network name of the Hekateros.<br>
+&nbsp;  _inet_addr_ is the assigned IP address of Hekateros.
 #### Default:
 **ROS_MASTER_URI** is unset &#8801; `ROS_MASTER_URI=http://localhost:11311`.
 
