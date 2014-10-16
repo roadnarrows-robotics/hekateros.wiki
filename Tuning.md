@@ -118,6 +118,7 @@ Global parameters are child elements of the `<global>` XML element.
 <global>
 ...
 </global>
+```
 #### `<kinematic_hz>`
 Kinematic thread cycle rate. The embedded real-time _libhekateros.so_ library runs a thread to sense the current joint dynamics and applies control of goal kinematics and current torque.
 
@@ -180,13 +181,14 @@ Examples are MoveIt! that describes a set of waypoints to the end position.
   <norm>L_ENUM</norm>
   <epsilon>DIST_DEG</epsilon>
 </trajectory>
+```
 
 ##### `<norm>`
 Trajectory distance norm used to find distance to waypoint from the current position.
 <table>
 <tr><td>Units:</td><td>enum</td></tr>
-<tr><td>Default:</td><td>Linf</td></tr>
-<tr><td>Range:</td><td>L1 L2 Linf</td></tr>
+<tr><td>Default:</td><td>L<sub>inf</sub></td></tr>
+<tr><td>Range:</td><td>L<sub>1</sub> L<sub>2</sub> L<sub>inf</sub></td></tr>
 </table>
 
 ##### `<epsilon>`
