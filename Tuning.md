@@ -1,7 +1,8 @@
 # ![USB Console](https://github.com/roadnarrows-robotics/hekateros/wiki/images/tuning_fork.png) Overview
 The Hekateros can be tuned for optimization of performance and for ease of use within on-site installations. The tuning is accomplished by editing one or both on-target text files:
-* [Startup Tuning: ](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#-embedded-real-time-tuning) The `/etc/profile.d/hekateros.sh` startup _shell_ script.
-* The `/etc/hek_tuning.conf` real-time tuning XML document.
+* [Startup Tuning: ](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#-startup-tuning) The `/etc/profile.d/hekateros.sh` startup _shell_ script.
+* [Real-Time Tuning: ](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#-real-time-tuning) The `/etc/profile.d/hekateros.sh` startup _shell_ script.
+The `/etc/hek_tuning.conf` real-time tuning XML document.
 
 # &#10687; Startup Tuning
 By factory default, **_roscore_** and three Hekateros specific ROS nodes are automatically started during Hekateros boot up.
@@ -76,13 +77,24 @@ ELSE<br>
 #### Default:
 **HEK_REMOTE_TELEOP** is unset &#8801; `HEK_REMOTE_TELEOP=false`.
 
-# &#10687; Embedded Real-Time Tuning
-The tuning parameters effect the real-time performance of the Hekateros. The parameters are applied to the real-time embedded libraries
-  _libhekateros.so_ and _libDynamixel.so_, and to the embedded **_hekateros_control_** ROS node.
+# &#10687; Real-Time Tuning
+These tuning parameters effect the real-time performance of the Hekateros. The parameters are applied to the real-time embedded libraries _libhekateros.so_ and _libDynamixel.so_, and to the embedded **_hekateros_control_** ROS node.
 
-  Any parameter not specified is set to the compiled in default.
-/usr/local/share/Hekateros/etc/hek_tune.conf for a template.
+If `/etc/hek_tune.conf' does not exist, a template is provided to serve as a starting point.
+```bash
+robot@hekateros$ sudo cp /usr/local/share/Hekaters-<x>.<y><z>/etc/hek_tune.conf /etc/hek_tune.conf
+```
+where <x>.<y>.<z. is the latest version.
 
-## Global Tuning
+Any parameter not specified in the tune file is set to the compiled in default.
 
-## Per Joint Tuning
+## Edit File
+`/etc/hek_tune.conf`
+
+### Global Tuning
+
+### Per Joint Tuning
+
+### hek_tune.conf
+```
+```
