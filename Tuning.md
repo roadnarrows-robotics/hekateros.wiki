@@ -116,20 +116,24 @@ Global tuning parameters apply to the Hekateros behavior as a whole, as opposed 
 Global parameters are child elements of the `<global>` XML element.
 ```
 <global>
-...
+  <kinematic_hz>HZ</kinematic_hz>
+  <clear_torque_offset>OFFSET_PCT</clear_torque_offset>
+  <velocity_derate>DERATE_PCT</velocity_derate>
+  <trajectory>
+    ...
+  </trajectory>
 </global>
 ```
 #### `<kinematic_hz>`
 Kinematic thread cycle rate. The embedded real-time _libhekateros.so_ library runs a thread to sense the current joint dynamics and applies control of goal kinematics and current torque.
 
 Each cycle is divided into tasks.
-```tex
-\sum_{x=0}^n f(x)
-```
 ```
 kin_hz = kinematic_hz
 T_task = 1/kin_hz * 1/(num_of_joints + 1)
 ```
+where each joint dynamics is monitored and controlled each cycle and the extra
+task is for health monitoring.
 <table>
 <tr><td>Units:</td><td>Hertz</td></tr>
 <tr><td>Default:</td><td>30.0</td></tr>
@@ -155,7 +159,7 @@ clear_over_torque_cond_th = over_torque_th * clear_torque_offset
 </table>
 
 #### `<velocity_derate>`
-Hekateros robot velocity derate.(% of goal velocities).
+Hekateros robot velocity derate.
 
 When a new move command is received, all of the goal velocities are
 multiplied by this derated value.
@@ -183,18 +187,19 @@ Examples are MoveIt! that describes a set of waypoints to the end position.
 </trajectory>
 ```
 
-##### `<norm>`
+#### `<norm>`
 Trajectory distance norm used to find distance to waypoint from the current position.
 <table>
 <tr><td>Units:</td><td>enum</td></tr>
-<tr><td>Default:</td><td>L<sub>inf</sub></td></tr>
-<tr><td>Range:</td><td>L<sub>1</sub> L<sub>2</sub> L<sub>inf</sub></td></tr>
+<tr><td>Default:</td><td>Linf</td></tr>
+<tr><td>Range:</td><td>L1 L2 Linf</td></tr>
 </table>
 
-##### `<epsilon>`
+#### `<epsilon>`
 Trajectory trajectory distance epsilon.
 
-Trajectory waypoints distances within epsilon are considered reached.
+Trajectory waypoints distances within epsilon are considered reached. The final
+goal point is excluded from the calculation.
 
 The working value is converted to radians internally.
 ```
@@ -202,17 +207,34 @@ epsilon = deg_to_rad(epsilon)
 
 ||WP-P|| < epsilon <==> waypoint reached
 ```
-Where WP is the vector of joint waypoint positions and P is the vector
+where WP is the vector of joint waypoint positions and P is the vector
 of current joint positions.
 <table>
-<tr><td>Units:</td><td>detrees</td></tr>
+<tr><td>Units:</td><td>degrees</td></tr>
 <tr><td>Default:</td><td>1.0&deg;</td></tr>
 <tr><td>Range:</td><td>&ge; 0.0&deg;</td></tr>
 </table>
 
 ### Per Joint Tuning
-Tuning parameters that apply specifically to the given joint. There can be one '<joint>' element per each joint. Joints not specified have default values. Tuning of joints not found in the operation of the arm are ignored.
-
-### Template hek_tune.conf
+Tuning parameters that apply specifically to the given joint. There can be
+one '<joint>' element per each joint. Joints not specified have default values.
+Tuning parameters for joints not found during operation are ignored.
 ```
+<joint name="JOINT_NAME">
+  <position_tolerance>HZ</position_tolerance>
+  <velocity_tolerance>OFFSET_PCT</velocity_tolerance>
+  <over_torque_th>DERATE_PCT</over_torque_th>
+  <pid>
+    ...
+  </pid>
+</joint>
 ```
+Core JOINT_NAMEs:
+<table>
+<tr><td>base_rot</td><td>base rotation joint (5DoF only)</td></tr>
+<tr><td>shoulder</td><td>shoulderjoint </td></tr>
+<tr><td>elbow</td><td>elbow joint</td></tr>
+<tr><td>wrist_pitch</td><td>wrist pitch joint</td></tr>
+<tr><td>wrist_rot</td><td>wrist rotation joint</td></tr>
+<tr><td>grip</td><td>end effector simple gripper joint</td></tr>
+</table>
