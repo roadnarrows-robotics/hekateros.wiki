@@ -1,6 +1,6 @@
 # ![USB Console](https://github.com/roadnarrows-robotics/hekateros/wiki/images/tuning_fork.png) Overview
 The Hekateros can be tuned for optimization of performance and for ease of use within on-site installations. The tuning is accomplished by editing one or both on-target text files:
-* The `/etc/profile.d/hekateros.sh` startup _shell_ script.
+* [Startup Tuning: ](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#-embedded-real-time-tuning) The `/etc/profile.d/hekateros.sh` startup _shell_ script.
 * The `/etc/hek_tuning.conf` real-time tuning XML document.
 
 # &#10687; Startup Tuning
@@ -8,7 +8,7 @@ By factory default, **_roscore_** and three Hekateros specific ROS nodes are aut
 
 ![On-Target ROS](https://github.com/roadnarrows-robotics/hekateros/wiki/images/on_tgt_ros.png)
 
-* **_roscore_** - The ROS prerequisite core including the ROS Master which provides registrations services for all ROS nodes, the ROS Parameter Server, and the ROS node **_rosout_** that provides system-wide logging services.
+* **_roscore_** - The ROS prerequisite core includes the ROS Master which provides registrations services for all ROS nodes and the Parameter Server, and the ROS node **_rosout_** that provides system-wide logging services.
 * **_hekateros_control_** - The Hekateros central ROS node that provides the real-time control of the Hekateros.
 * **_hek_teleop_** - The ROS Node that provides teleoperation services.
 * **_xbox_360_** - The ROS Node that provides interfaces to the Xbox360 controller family.
@@ -51,12 +51,12 @@ WHERE:<br>
 **ROS_MASTER_URI** is unset &#8801; `ROS_MASTER_URI=http://localhost:11311`.
 
 ### HEK_REMOTE_TELEOP 
-This environment variable determines whether to automatically start the teleoperation related ROS nodes on target on boot up.
+This environment variable determines whether to automatically start the teleoperation related ROS nodes on target during boot up.
 
 #### Motivation
-The USB host port on the embedded processor is dedicated to the communication with all of the joint actuators, with health monitoring subprocessor, and with receiving the end effector camera video streaming. When an Xbox360 controller is plugged directly into a USB port on the Hekateros, additional USB communication and processor load is added. The results may cause critical control loops to widen resulting in jerky, unsmooth motions.
+The USB host port on the embedded Linux processor is the dedicated communication channel between all of the joint actuators, the health monitoring subprocessor, and the end effector camera. When an Xbox360 controller is plugged directly into a USB port on the Hekateros, additional USB communication and processor load is added. The results may cause critical control loops to widen, resulting in jerky, unsmooth motions.
 
-If remote teleoperation is the desired or required method to teleoperate one or more arms, then conflict between the host and target ROS teleop nodes will arrise if the nodes are automatically started on-target.
+If remote teleoperation is the desired or required method to teleoperate one or more arms, then conflict between the host and target ROS teleop nodes will arise if the nodes are running on-target.
 
 In either of these cases, disable automatic start up on-target.
 
@@ -77,6 +77,10 @@ ELSE<br>
 **HEK_REMOTE_TELEOP** is unset &#8801; `HEK_REMOTE_TELEOP=false`.
 
 # &#10687; Embedded Real-Time Tuning
+The tuning parameters effect the real-time performance of the Hekateros. The parameters are applied to the real-time embedded libraries
+  _libhekateros.so_ and _libDynamixel.so_, and to the embedded **_hekateros_control_** ROS node.
+
+  Any parameter not specified is set to the compiled in default.
 /usr/local/share/Hekateros/etc/hek_tune.conf for a template.
 
 ## Global Tuning
