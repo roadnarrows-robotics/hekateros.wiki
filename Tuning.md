@@ -28,7 +28,7 @@ In either of these cases, move the **_roscore_** to a host server external to th
 
 #### Syntax:
 ```
-ROS_MASTER_URI=uri
+export ROS_MASTER_URI=uri
 
 uri  ::= http://host[:port]
 host ::= domain_name | ip_addr
@@ -62,7 +62,7 @@ In either of these cases, disable automatic start up on-target.
 
 #### Syntax:
 ```
-HEK_REMOTE_TELEOP=state
+export HEK_REMOTE_TELEOP=state
 
 state ::= 0 | 1 | false | true
 ```
@@ -72,7 +72,7 @@ IF **HEK_REMOTE_TELEOP** is set AND<br>
 THEN<br>
 &nbsp;  Do not automatically start the teleop related nodes on-target.<br>
 ELSE<br>
-&nbsp;  Automatically start th eteleop related nodes.<br>
+&nbsp;  Automatically start the teleop related nodes.<br>
 #### Default:
 **HEK_REMOTE_TELEOP** is unset &#8801; `HEK_REMOTE_TELEOP=false`.
 
@@ -199,7 +199,7 @@ Trajectory distance norm used to find distance to waypoint from the current posi
 Trajectory trajectory distance epsilon.
 
 Trajectory waypoints distances within epsilon are considered reached. The final
-goal point is excluded from the calculation.
+goal point is excluded from this test.
 
 The working value is converted to radians internally.
 ```
