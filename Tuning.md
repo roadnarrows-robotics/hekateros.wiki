@@ -92,7 +92,7 @@ All tuning parameters are specified within the `<tuning>` XML child element of t
 ## Edit File
 `/etc/hek_tune.conf`
 
-### Global Tuning
+### Global Tuning <global>
 Global tuning parameters apply to the Hekateros behavior as a whole, as opposed to tuning parameters that apply to specific sub-components, such as joints.
 
 Global parameters are child elements of the `<global>` XML element.
@@ -112,6 +112,7 @@ T_task = 1/kin_hz * 1/(num_of_joints + 1)
 <tr><td>Default:</td><td>30.0</td></tr>
 <tr><td>Range:</td><td>&ge; 0.1</td></tr>
 </table>
+
 #### `<clear_torque_offset>`
 Clear torque condition hysteresis threshhold offset.
 
@@ -121,17 +122,35 @@ does not clear until torque is below the clear torque threshold.
 
 The working value is converted to raw motor load values internally.
 ```
-clear_torque_offset = tune_clear_torque_offset / 100.0
+clear_torque_offset = clear_torque_offset / 100.0
 clear_over_torque_cond_th = over_torque_th * clear_torque_offset
 ```
 <table>
-<tr><td>Units:</td><td>% of over torque threshold</td></tr>
-<tr><td>Default:</td><td>95.0%</td></tr>
-<tr><td>Range:</td><td>[10% - 99.5%]</td></tr>
+<tr><td>Units:</td><td>% of over torque threshold</td>
+<td>Default:</td><td>95.0%</td>
+<td>Range:</td><td>10% - 99.5%</td></tr>
+</table>
+
+#### `<velocity_derate>`
+Hekateros robot velocity derate.(% of goal velocities).
+
+When a new move command is received, all of the goal velocities are
+multiplied by this derated value.
+
+The working value is converted to a normalized value internally.
+
+```
+velocity_derate = velocity_derate / 100.0
+joint_goal_vel = joint_goal_vel * velocity_derate
+```
+<table>
+<tr><td>Units:</td><td>% of goal velocities</td></tr>
+<tr><td>Default:</td><td>100.0%</td></tr>
+<tr><td>Range:</td><td>10.0% - 100.0%</td></tr>
 </table>
 
 
-### Per Joint Tuning
+### Per Joint Tuning <joint>
 Tuning parameters that apply specifically to the given joint. There can be one '<joint>' element per each joint. Joints not specified have default values. Tuning of joints not found in the operation of the arm are ignored.
 
 ### Template hek_tune.conf
