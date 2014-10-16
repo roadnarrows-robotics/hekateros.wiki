@@ -124,7 +124,7 @@ Global parameters are child elements of the `<global>` XML element.
   </trajectory>
 </global>
 ```
-#### `<kinematic_hz>`
+#### <kinematic_hz>
 Kinematic thread cycle rate. The embedded real-time _libhekateros.so_ library runs a thread to sense the current joint dynamics and applies control of goal kinematics and current torque.
 
 Each cycle is divided into tasks.
