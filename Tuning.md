@@ -216,25 +216,116 @@ of current joint positions.
 </table>
 
 ### Per Joint Tuning
-Tuning parameters that apply specifically to the given joint. There can be
-one '<joint>' element per each joint. Joints not specified have default values.
-Tuning parameters for joints not found during operation are ignored.
+These are tuning parameters that apply specifically to the given joint.
+There can be one `<joint>` element per each joint.
+Joints not specified have default values.
+Tuning parameters for any joints not found during operation are ignored.
 ```
 <joint name="JOINT_NAME">
-  <position_tolerance>HZ</position_tolerance>
-  <velocity_tolerance>OFFSET_PCT</velocity_tolerance>
-  <over_torque_th>DERATE_PCT</over_torque_th>
+  <position_tolerance>POS_TOL_DEG</position_tolerance>
+  <velocity_tolerance>VEL_TOL_DEG_PER_SEC</velocity_tolerance>
+  <over_torque_th>OVER_TORQUE_TH_PCT</over_torque_th>
   <pid>
     ...
   </pid>
 </joint>
 ```
-Core JOINT_NAMEs:
+Reserved JOINT_NAME names:
 <table>
 <tr><td>base_rot</td><td>base rotation joint (5DoF only)</td></tr>
-<tr><td>shoulder</td><td>shoulderjoint </td></tr>
+<tr><td>shoulder</td><td>shoulder joint </td></tr>
 <tr><td>elbow</td><td>elbow joint</td></tr>
 <tr><td>wrist_pitch</td><td>wrist pitch joint</td></tr>
 <tr><td>wrist_rot</td><td>wrist rotation joint</td></tr>
 <tr><td>grip</td><td>end effector simple gripper joint</td></tr>
+</table>
+
+#### `<position_tolerance>`
+The joint position control tolerance.
+
+A joint goal position that is within the position tolerance of the current
+joint position is considered identical. If the joint was moving to the 
+goal position, the joint will be automatically stopped.
+
+The working value is converted to radians internally.
+```
+tol_pos = deg_to_rad(tol_pos)
+|joint_goal_pos - joint_cur_pos| < tol_pos <==> same position.
+```
+<table>
+<tr><td>Units:</td><td>degrees</td></tr>
+<tr><td>Default:</td><td>0.1&deg;</td></tr>
+<tr><td>Range:</td><td>&ge; 0.0&deg;</td></tr>
+</table>
+
+#### `<velocity_tolerance>`
+A joint velocity control tolerance.
+
+A joint goal velocity that is within the velocity tolerance of the current
+joint velocity is considered identical. No speed updates will be written
+to the servo contoller.
+
+The working value is converted to radians/second internally.
+```
+tol_vel = deg_to_rad(tol_vel)
+|joint_goal_vel - joint_cur_vel| < tol_vel <==> same velocity.
+```
+<table>
+<tr><td>Units:</td><td>degrees/second</td></tr>
+<tr><td>Default:</td><td>1.0&deg;/s</td></tr>
+<tr><td>Range:</td><td>&ge; 0.0&deg;/s</td></tr>
+</table>
+
+#### `<over_torque_threshold>`
+The joint over torque threshold.
+
+**&#8658; Note:**
+The actual defaults are specified in the compiled product spec on a per joint
+basis.
+
+The working value is converted to raw motor load values internally.
+
+```
+over_torque_th = over_torque_th / 100.0 * max_motor_load(joint)
+```
+
+<table>
+<tr><td>Units:</td><td>% of maximum torque</td></tr>
+<tr><td>Default (arm):</td><td>80.0%</td></tr>
+<tr><td>Default (end effector):</td><td>40.0%</td></tr>
+<tr><td>Range:</td><td>10.0% - 100.0%</td></tr>
+</table>
+
+#### `<pid>`
+Joint position and velocity PID K constants.
+```
+<pid>
+  <Kp>FPN</Kp>
+  <Ki>FPN</Ki>
+  <Kd>FPN</Kd>
+</pid>
+```
+
+#### `<Kp>`
+Joint PID proportional constant.
+<table>
+<tr><td>Units:</td><td>FPN</td></tr>
+<tr><td>Default:</td><td>0.5</td></tr>
+<tr><td>Range:</td><td>&ge; 0.0</td></tr>
+</table>
+
+#### `<Ki>`
+Joint PID integral constant.
+<table>
+<tr><td>Units:</td><td>FPN</td></tr>
+<tr><td>Default:</td><td>0.0</td></tr>
+<tr><td>Range:</td><td>&ge; 0.0</td></tr>
+</table>
+
+#### `<Kd>`
+Joint PID deriviative constant.
+<table>
+<tr><td>Units:</td><td>FPN</td></tr>
+<tr><td>Default:</td><td>0.005</td></tr>
+<tr><td>Range:</td><td>&ge; 0.0</td></tr>
 </table>
