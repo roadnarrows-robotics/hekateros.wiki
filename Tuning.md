@@ -140,7 +140,7 @@ task is for health monitoring.
 <tr><td>Range:</td><td>&ge; 0.1</td></tr>
 </table>
 
-#### `<clear_torque_offset>`
+#### &lt;clear_torque_offset&gt;
 Clear torque condition hysteresis threshhold offset.
 
 The fraction is of the joint's over torque threshold. Once the servos
@@ -158,7 +158,7 @@ clear_over_torque_cond_th = over_torque_th * clear_torque_offset
 <tr><td>Range:</td><td>10% - 99.5%</td></tr>
 </table>
 
-#### `<velocity_derate>`
+#### &lt;velocity_derate&gt;
 Hekateros robot velocity derate.
 
 When a new move command is received, all of the goal velocities are
@@ -176,7 +176,7 @@ joint_goal_vel = joint_goal_vel * velocity_derate
 <tr><td>Range:</td><td>10.0% - 100.0%</td></tr>
 </table>
 
-#### `<trajectory>`
+#### &lt;trajectory&gt;
 Multi-Point Trajectory Tuning
 
 Examples are MoveIt! that describes a set of waypoints to the end position.
@@ -187,7 +187,7 @@ Examples are MoveIt! that describes a set of waypoints to the end position.
 </trajectory>
 ```
 
-#### `<norm>`
+#### &lt;norm&gt;
 Trajectory distance norm used to find distance to waypoint from the current position.
 <table>
 <tr><td>Units:</td><td>enum</td></tr>
@@ -195,7 +195,7 @@ Trajectory distance norm used to find distance to waypoint from the current posi
 <tr><td>Range:</td><td>L1 L2 Linf</td></tr>
 </table>
 
-#### `<epsilon>`
+#### &lt;epsilon&gt;
 Trajectory trajectory distance epsilon.
 
 Trajectory waypoints distances within epsilon are considered reached. The final
@@ -240,7 +240,7 @@ Reserved JOINT_NAME names:
 <tr><td>grip</td><td>end effector simple gripper joint</td></tr>
 </table>
 
-#### `<position_tolerance>`
+#### &lt;position_tolerance&gt;
 The joint position control tolerance.
 
 A joint goal position that is within the position tolerance of the current
@@ -258,7 +258,7 @@ tol_pos = deg_to_rad(tol_pos)
 <tr><td>Range:</td><td>&ge; 0.0&deg;</td></tr>
 </table>
 
-#### `<velocity_tolerance>`
+#### &lt;velocity_tolerance&gt;
 A joint velocity control tolerance.
 
 A joint goal velocity that is within the velocity tolerance of the current
@@ -276,7 +276,7 @@ tol_vel = deg_to_rad(tol_vel)
 <tr><td>Range:</td><td>&ge; 0.0&deg;/s</td></tr>
 </table>
 
-#### `<over_torque_threshold>`
+#### &lt;over_torque_threshold&gt;
 The joint over torque threshold.
 
 **&#8658; Note:**
@@ -296,7 +296,7 @@ over_torque_th = over_torque_th / 100.0 * max_motor_load(joint)
 <tr><td>Range:</td><td>10.0% - 100.0%</td></tr>
 </table>
 
-#### `<pid>`
+#### &lt;pid&gt;
 Joint position and velocity PID K constants.
 ```
 <pid>
@@ -306,7 +306,7 @@ Joint position and velocity PID K constants.
 </pid>
 ```
 
-#### `<Kp>`
+#### &lt;Kp&gt;
 Joint PID proportional constant.
 <table>
 <tr><td>Units:</td><td>FPN</td></tr>
@@ -314,7 +314,7 @@ Joint PID proportional constant.
 <tr><td>Range:</td><td>&ge; 0.0</td></tr>
 </table>
 
-#### `<Ki>`
+#### &lt;Ki&gt;
 Joint PID integral constant.
 <table>
 <tr><td>Units:</td><td>FPN</td></tr>
@@ -322,7 +322,7 @@ Joint PID integral constant.
 <tr><td>Range:</td><td>&ge; 0.0</td></tr>
 </table>
 
-#### `<Kd>`
+#### &lt;Kd&gt;
 Joint PID deriviative constant.
 <table>
 <tr><td>Units:</td><td>FPN</td></tr>
