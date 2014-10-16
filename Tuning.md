@@ -1,8 +1,7 @@
 # ![USB Console](https://github.com/roadnarrows-robotics/hekateros/wiki/images/tuning_fork.png) Overview
 The Hekateros can be tuned for optimization of performance and for ease of use within on-site installations. The tuning is accomplished by editing one or both on-target text files:
 * [Startup Tuning: ](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#-startup-tuning) The `/etc/profile.d/hekateros.sh` startup _shell_ script.
-* [Real-Time Tuning: ](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#-real-time-tuning) The `/etc/profile.d/hekateros.sh` startup _shell_ script.
-The `/etc/hek_tuning.conf` real-time tuning XML document.
+* [Real-Time Tuning: ](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#-real-time-tuning) The `/etc/hek_tune.conf` real-time tuning XML document.
 
 # &#10687; Startup Tuning
 By factory default, **_roscore_** and three Hekateros specific ROS nodes are automatically started during Hekateros boot up.
@@ -88,13 +87,26 @@ where <x>.<y>.<z. is the latest version.
 
 Any parameter not specified in the tune file is set to the compiled in default.
 
+All tuning parameters are specified within the `<tuning>` XML child element of the top-level `<hekateros>` root XML element.
+
 ## Edit File
 `/etc/hek_tune.conf`
 
 ### Global Tuning
+Global tuning parameters apply to the Hekateros behavior as a whole, as opposed to tuning parameters that apply to specific sub-components, such as joints.
+
+Global parameters are child elements of the `<global>` XML element.
+#### `<kinematic_hz>`
+Kinematic thread cycle rate.<br>
+<table>
+<tr><td>Units:</td><td>Hertz</td></tr>
+<tr><td>Default:</td><td>30.0</td></tr>
+<tr><td>Minimum:</td><td>0.1</td></tr>
+</table>
 
 ### Per Joint Tuning
+Tuning parameters that apply specifically to the given joint. There can be one '<joint>' element per each joint. Joints not specified have default values. Tuning of joints not found in the operation of the arm are ignored.
 
-### hek_tune.conf
+### Template hek_tune.conf
 ```
 ```
