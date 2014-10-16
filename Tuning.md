@@ -103,18 +103,31 @@ Each cycle is divided into tasks.
 ```tex
 \sum_{x=0}^n f(x)
 ```
+```
+kin_hz = kinematic_hz
+T_task = 1/kin_hz * 1/(num_of_joints + 1)
+```
 <table>
 <tr><td>Units:</td><td>Hertz</td></tr>
 <tr><td>Default:</td><td>30.0</td></tr>
-<tr><td>Range:</td><td>&ge;0.1</td></tr>
+<tr><td>Range:</td><td>&ge; 0.1</td></tr>
 </table>
-#### `<x>`
-X
+#### `<clear_torque_offset>`
+Clear torque condition hysteresis threshhold offset.
+
+The fraction is of the joint's over torque threshold. Once the servos
+associtated with a joint enter the over torque condition, the condition
+does not clear until torque is below the clear torque threshold. 
+
+The working value is converted to raw motor load values internally.
+```
+clear_torque_offset = tune_clear_torque_offset / 100.0
+clear_over_torque_cond_th = over_torque_th * clear_torque_offset
+```
 <table>
-<tr><td>Units:</td><td>Hertz</td></tr>
-<tr><td>Default:</td><td>30.0</td></tr>
-<tr><td>Minimum:</td><td>0.1</td></tr>
-<tr><td>Maximum:</td><td>0.1</td></tr>
+<tr><td>Units:</td><td>% of over torque threshold</td></tr>
+<tr><td>Default:</td><td>95.0%</td></tr>
+<tr><td>Range:</td><td>[10% - 99.5%]</td></tr>
 </table>
 
 
