@@ -81,7 +81,7 @@ These tuning parameters effect the real-time performance of the Hekateros. The p
 
 If `/etc/hek_tune.conf` does not exist, a template is provided to serve as a starting point.
 ```bash
-robot@hekateros$ sudo cp /usr/local/share/Hekaters-x.y.z/etc/hek_tune.conf /etc/hek_tune.conf
+robot@hekateros$ sudo cp /usr/local/share/Hekateros-x.y.z/etc/hek_tune.conf /etc/hek_tune.conf
 ```
 where _x.y.z_ is the latest version.
 
@@ -89,13 +89,35 @@ Any parameter not specified in the tune file is set to the compiled-in default.
 
 All tuning parameters are specified within the `<tuning>` XML child element of the top-level `<hekateros>` root XML element.
 
+Skeleton XML tuning layout:
+```
+<hekateros>
+  <tuning>
+    <global>
+      ...
+    </global>
+    <joint name="JOINT_NAME_1">
+      ...
+    </joint>
+    <joint name="JOINT_NAME_2">
+      ...
+    </joint>
+    ...
+  </tuning>
+</hekateros>
+```
+
 ## Edit File
 `/etc/hek_tune.conf`
 
-### Global Tuning <global>
+### Global Tuning
 Global tuning parameters apply to the Hekateros behavior as a whole, as opposed to tuning parameters that apply to specific sub-components, such as joints.
 
 Global parameters are child elements of the `<global>` XML element.
+```
+<global>
+...
+</global>
 #### `<kinematic_hz>`
 Kinematic thread cycle rate. The embedded real-time _libhekateros.so_ library runs a thread to sense the current joint dynamics and applies control of goal kinematics and current torque.
 
@@ -126,9 +148,9 @@ clear_torque_offset = clear_torque_offset / 100.0
 clear_over_torque_cond_th = over_torque_th * clear_torque_offset
 ```
 <table>
-<tr><td>Units:</td><td>% of over torque threshold</td>
-<td>Default:</td><td>95.0%</td>
-<td>Range:</td><td>10% - 99.5%</td></tr>
+<tr><td>Units:</td><td>% of over torque threshold</td></tr>
+<tr><td>Default:</td><td>95.0%</td></tr>
+<tr><td>Range:</td><td>10% - 99.5%</td></tr>
 </table>
 
 #### `<velocity_derate>`
@@ -149,8 +171,44 @@ joint_goal_vel = joint_goal_vel * velocity_derate
 <tr><td>Range:</td><td>10.0% - 100.0%</td></tr>
 </table>
 
+#### `<trajectory>`
+Multi-Point Trajectory Tuning
 
-### Per Joint Tuning <joint>
+Examples are MoveIt! that describes a set of waypoints to the end position.
+```
+<trajectory>
+  <norm>L_ENUM</norm>
+  <epsilon>DIST_DEG</epsilon>
+</trajectory>
+
+##### `<norm>`
+Trajectory distance norm used to find distance to waypoint from the current position.
+<table>
+<tr><td>Units:</td><td>enum</td></tr>
+<tr><td>Default:</td><td>Linf</td></tr>
+<tr><td>Range:</td><td>L1 L2 Linf</td></tr>
+</table>
+
+##### `<epsilon>`
+Trajectory trajectory distance epsilon.
+
+Trajectory waypoints distances within epsilon are considered reached.
+
+The working value is converted to radians internally.
+```
+epsilon = deg_to_rad(epsilon)
+
+||WP-P|| < epsilon <==> waypoint reached
+```
+Where WP is the vector of joint waypoint positions and P is the vector
+of current joint positions.
+<table>
+<tr><td>Units:</td><td>detrees</td></tr>
+<tr><td>Default:</td><td>1.0&deg;</td></tr>
+<tr><td>Range:</td><td>&ge; 0.0&deg;</td></tr>
+</table>
+
+### Per Joint Tuning
 Tuning parameters that apply specifically to the given joint. There can be one '<joint>' element per each joint. Joints not specified have default values. Tuning of joints not found in the operation of the arm are ignored.
 
 ### Template hek_tune.conf
