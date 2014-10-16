@@ -76,7 +76,7 @@ ELSE<br>
 #### Default:
 **HEK_REMOTE_TELEOP** is unset &#8801; `HEK_REMOTE_TELEOP=false`.
 
-# &#10687; Real-Time Tuning
+# &#10687; Real Time Tuning
 These tuning parameters effect the real-time performance of the Hekateros. The parameters are applied to the real-time embedded libraries _libhekateros.so_ and _libDynamixel.so_, and to the embedded **_hekateros_control_** ROS node.
 
 If `/etc/hek_tune.conf` does not exist, a template is provided to serve as a starting point.
