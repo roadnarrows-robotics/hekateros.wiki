@@ -79,13 +79,13 @@ ELSE<br>
 # &#10687; Real-Time Tuning
 These tuning parameters effect the real-time performance of the Hekateros. The parameters are applied to the real-time embedded libraries _libhekateros.so_ and _libDynamixel.so_, and to the embedded **_hekateros_control_** ROS node.
 
-If `/etc/hek_tune.conf' does not exist, a template is provided to serve as a starting point.
+If `/etc/hek_tune.conf` does not exist, a template is provided to serve as a starting point.
 ```bash
-robot@hekateros$ sudo cp /usr/local/share/Hekaters-<x>.<y><z>/etc/hek_tune.conf /etc/hek_tune.conf
+robot@hekateros$ sudo cp /usr/local/share/Hekaters-x.y.z/etc/hek_tune.conf /etc/hek_tune.conf
 ```
-where <x>.<y>.<z. is the latest version.
+where _x.y.z_ is the latest version.
 
-Any parameter not specified in the tune file is set to the compiled in default.
+Any parameter not specified in the tune file is set to the compiled-in default.
 
 All tuning parameters are specified within the `<tuning>` XML child element of the top-level `<hekateros>` root XML element.
 
@@ -97,12 +97,26 @@ Global tuning parameters apply to the Hekateros behavior as a whole, as opposed 
 
 Global parameters are child elements of the `<global>` XML element.
 #### `<kinematic_hz>`
-Kinematic thread cycle rate.<br>
+Kinematic thread cycle rate. The embedded real-time _libhekateros.so_ library runs a thread to sense the current joint dynamics and applies control of goal kinematics and current torque.
+
+Each cycle is divided into tasks.
+```tex
+\sum_{x=0}^n f(x)
+```
+<table>
+<tr><td>Units:</td><td>Hertz</td></tr>
+<tr><td>Default:</td><td>30.0</td></tr>
+<tr><td>Range:</td><td>&ge;0.1</td></tr>
+</table>
+#### `<x>`
+X
 <table>
 <tr><td>Units:</td><td>Hertz</td></tr>
 <tr><td>Default:</td><td>30.0</td></tr>
 <tr><td>Minimum:</td><td>0.1</td></tr>
+<tr><td>Maximum:</td><td>0.1</td></tr>
 </table>
+
 
 ### Per Joint Tuning
 Tuning parameters that apply specifically to the given joint. There can be one '<joint>' element per each joint. Joints not specified have default values. Tuning of joints not found in the operation of the arm are ignored.
