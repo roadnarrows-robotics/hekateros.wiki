@@ -305,7 +305,7 @@ Calibration is required prior to driving the Hekateros via manual control.
 
 The following graphic depicts the gamepad button mapping in "First-Person Mode". Take a test drive.
 
-![xbox first person](https://github.com/roadnarrows-robotics/hekateros/wiki/images/hekateros/HekaterosControllerInFirstPersonMode_1.3.png)
+![xbox first person](https://github.com/roadnarrows-robotics/hekateros/wiki/images/HekaterosControllerInFirstPersonMode_1.3.png)
 
 ### Calibration
 Before the arm can be used, the calibration action must be run to completion. To start the calibration process, ensure that the Hekateros workspace is clear of obstacles - the arm will self-discover its limits and must not be disrupted by objects that interfere with its movement. Once the calibration is completed, Hekateros is safe and ready for operation.  Calibration is held until termination of the **_hekateros_control_** node, either through user termination or when the system is rebooted or power cycled.
