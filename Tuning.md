@@ -19,6 +19,8 @@ By factory default, **_roscore_** and three Hekateros specific ROS nodes are aut
 ### ROS_MASTER_URI 
 This environment variable determines where the ROS core services are located on the network, and whether **_roscore_** should be automatically started on-target.
 
+![On-Target No roscore](https://github.com/roadnarrows-robotics/hekateros/wiki/images/on_tgt_ros_no_roscore.png)
+
 #### Motivation
 If the Hekateros is situated within a site with multiple, inter-communicating robots, then the **_roscore_** services are best started on a server that can handle the service load and provide network access to all ROS nodes.
 
@@ -52,6 +54,8 @@ WHERE:<br>
 
 ### HEK_REMOTE_TELEOP 
 This environment variable determines whether to automatically start the teleoperation related ROS nodes on target during boot up.
+
+![On-Target No teleop](https://github.com/roadnarrows-robotics/hekateros/wiki/images/on_tgt_ros_no_teleop.png)
 
 #### Motivation
 The USB host port on the embedded Linux processor is the dedicated communication channel between all of the joint actuators, the health monitoring subprocessor, and the end effector camera. When an Xbox360 controller is plugged directly into a USB port on the Hekateros, additional USB communication and processor load is added. The results may cause critical control loops to widen, resulting in jerky, unsmooth motions.
