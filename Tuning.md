@@ -193,6 +193,18 @@ Examples are MoveIt! that describes a set of waypoints to the end position.
 
 #### &lt;norm&gt;
 Trajectory distance norm used to find distance to waypoint from the current position.
+##### L<sub>1</sub>
+The L<sub>1</sub> norm, a.k.a the taxicab or Manhattan norm equation:
+![L1 Eq](https://github.com/roadnarrows-robotics/hekateros/wiki/images/L1Eq.png)
+##### L<sub>1</sub>
+The L<sub>2</sub> norm, a.k.a Euclidean norm equation:
+![L2 Eq](https://github.com/roadnarrows-robotics/hekateros/wiki/images/L2Eq.png)
+##### L<sub>inf</sub>
+The L<sub>inf</sub> norm. Actually this is a maximum norm - a special case of
+L<sub>inf</sub>.
+The  equation:
+![Linf Eq](https://github.com/roadnarrows-robotics/hekateros/wiki/images/LinfEq.png)
+
 <table>
 <tr><td>Units:</td><td>enum</td></tr>
 <tr><td>Default:</td><td>Linf</td></tr>
