@@ -137,7 +137,11 @@ kin_hz = kinematic_hz
 T_task = 1/kin_hz * 1/(num_of_joints + 1)
 ```
 where each joint dynamics is monitored and controlled each cycle and the extra
-task is for health monitoring.
+task is for health monitoring. The kinematic execution cycle is illustrated in
+the following graphic.
+
+![Kinematics execution cycle](https://github.com/roadnarrows-robotics/hekateros/wiki/images/kincycle.png)
+
 <table>
 <tr><td>Units:</td><td>Hertz</td></tr>
 <tr><td>Default:</td><td>30.0</td></tr>
@@ -193,23 +197,23 @@ Examples are MoveIt! that describes a set of waypoints to the end position.
 
 #### &lt;norm&gt;
 Trajectory distance norm used to find distance to waypoint from the current
-position. Supported norms:
-##### L<sub>1</sub>
+position.
+Supported enums (and norms):
+**L1**
 The L<sub>1</sub> norm, a.k.a the Taxicab or Manhattan norm. The equation:
 
 ![L1 Eq](https://github.com/roadnarrows-robotics/hekateros/wiki/images/L1Eq.png)
 
-##### L<sub>1</sub>
+**L2**
 The L<sub>2</sub> norm, a.k.a the Euclidean norm. The equation:
 
 ![L2 Eq](https://github.com/roadnarrows-robotics/hekateros/wiki/images/L2Eq.png)
 
-##### L<sub>inf</sub>
+**Linf**
 The L<sub>inf</sub> norm. Actually this is the Maximum norm - a special case of
 L<sub>inf</sub> or L<sub>sup</sub>. The  equation:
 
 ![Linf Eq](https://github.com/roadnarrows-robotics/hekateros/wiki/images/LinfEq.png)
-
 <table>
 <tr><td>Units:</td><td>enum</td></tr>
 <tr><td>Default:</td><td>Linf</td></tr>
