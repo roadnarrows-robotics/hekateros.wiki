@@ -3,7 +3,6 @@ The Hekateros can be tuned for optimization of performance and for ease of use w
 * [Startup Tuning: ](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#-startup-tuning) The `/etc/profile.d/hekateros.sh` startup _shell_ script.
 * [Real-Time Tuning: ](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#-real-time-tuning) The `/etc/hek_tune.conf` real-time tuning XML document.
 
-![Test](https://github.com/roadnarrows-robotics/hekateros/wiki/USB-Console)
 # &#10687; Startup Tuning
 By factory default, **_roscore_** and three Hekateros specific ROS nodes are automatically started during Hekateros boot up.
 
@@ -167,12 +166,16 @@ See [&lt;over_torque_threshold&gt;](https://github.com/roadnarrows-robotics/heka
 
 ##### Synopsis
 <table>
-<th><td>Units</td><td>Default</td><td>Range</td></th>
-<tr><td>% of over torque threshold</td><td>95.0%</td>
-<td>Range:</td><td>10% - 99.5%</td></tr>
+<tr><th>Units</th><th>Default</th><th>Range</th></tr>
+<tr><td>% of over torque threshold</td><td>95.0%</td><td>10% - 99.5%</td></tr>
 </table>
 
 #### &lt;velocity_derate&gt;
+<table>
+<tr><th>Units</th><th>Default</th><th>Range</th></tr>
+<tr><td>% of goal velocities</td><td>100.0%</td><td>10.0% - 100.0%</td></tr>
+</table>
+
 Hekateros robot velocity derate.
 
 When a new move command is received, all of the goal velocities are
@@ -184,11 +187,6 @@ The working value is converted to a normalized value internally.
 velocity_derate = velocity_derate / 100.0
 joint_goal_vel = joint_goal_vel * velocity_derate
 ```
-<table>
-<tr><td>Units:</td><td>% of goal velocities</td></tr>
-<tr><td>Default:</td><td>100.0%</td></tr>
-<tr><td>Range:</td><td>10.0% - 100.0%</td></tr>
-</table>
 
 #### &lt;trajectory&gt;
 Multi-Point Trajectory Tuning
