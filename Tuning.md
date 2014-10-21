@@ -142,6 +142,7 @@ the following graphic.
 
 ![Kinematics execution cycle](https://github.com/roadnarrows-robotics/hekateros/wiki/images/kincycle.png)
 
+##### Values
 <table>
 <tr><td>Units:</td><td>Hertz</td></tr>
 <tr><td>Default:</td><td>30.0</td></tr>
@@ -160,6 +161,9 @@ The working value is converted to raw motor load values internally.
 clear_torque_offset = clear_torque_offset / 100.0
 clear_over_torque_cond_th = over_torque_th * clear_torque_offset
 ```
+
+See [&lt;over_torque_threshold&gt;](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#over_torque_threshold) for more details.
+
 <table>
 <tr><td>Units:</td><td>% of over torque threshold</td></tr>
 <tr><td>Default:</td><td>95.0%</td></tr>
@@ -258,7 +262,7 @@ Tuning parameters for any joints not found during operation are ignored.
 ```
 Reserved JOINT_NAME names:
 <table>
-<tr><td>base_rot</td><td>base rotation joint (5DoF only)</td></tr>
+<tr><td>base_rot</td><td>base rotation joint</td></tr>
 <tr><td>shoulder</td><td>shoulder joint </td></tr>
 <tr><td>elbow</td><td>elbow joint</td></tr>
 <tr><td>wrist_pitch</td><td>wrist pitch joint</td></tr>
@@ -314,7 +318,13 @@ The working value is converted to raw motor load values internally.
 ```
 over_torque_th = over_torque_th / 100.0 * max_motor_load(joint)
 ```
+The following graphic shows the detection and clearing of over torque condition
+hysteresis. When a joint's motor(s) are in an over torque condition, the joint
+kinodynamics will limit further movement in the direction that may exacerbate
+the condition, while attempting to alleviate the condition by moving minutely
+in the direction opposite of the torque direction.
 
+![-Target ROS](https://github.com/roadnarrows-robotics/hekateros/wiki/images/on_tgt_ros.png)
 <table>
 <tr><td>Units:</td><td>% of maximum torque</td></tr>
 <tr><td>Default (arm):</td><td>80.0%</td></tr>
