@@ -129,13 +129,10 @@ Global parameters are child elements of the `<global>` XML element.
 </global>
 ```
 #### &lt;kinematic_hz&gt;
-##### Synopsis
 <table>
-<tr><td>Units:</td><td>Hertz</td></tr>
-<tr><td>Default:</td><td>30.0</td></tr>
-<tr><td>Range:</td><td>&ge; 0.1</td></tr>
+<tr><th>Units</th><th>Default</th><th>Range</th></tr>
+<tr><td>Hertz</td><td>30.0</td><td>&ge; 0.1</td></tr>
 </table>
-##### Description
 Kinematic thread cycle rate. The embedded real-time _libhekateros.so_ library runs a thread to sense the current joint dynamics and applies control of goal kinematics and current torque.
 
 Each cycle is divided into tasks.
@@ -150,6 +147,10 @@ the following graphic.
 ![Kinematics execution cycle](https://github.com/roadnarrows-robotics/hekateros/wiki/images/kincycle.png)
 
 #### &lt;clear_torque_offset&gt;
+<table>
+<tr><th>Units</th><th>Default</th><th>Range</th></tr>
+<tr><td>% of over torque threshold</td><td>95.0%</td><td>10% - 99.5%</td></tr>
+</table>
 Clear torque condition hysteresis threshhold offset.
 
 The fraction is of the joint's over torque threshold. Once the servos
@@ -163,12 +164,6 @@ clear_over_torque_cond_th = over_torque_th * clear_torque_offset
 ```
 
 See [&lt;over_torque_threshold&gt;](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#over_torque_threshold) for more details.
-
-##### Synopsis
-<table>
-<tr><th>Units</th><th>Default</th><th>Range</th></tr>
-<tr><td>% of over torque threshold</td><td>95.0%</td><td>10% - 99.5%</td></tr>
-</table>
 
 #### &lt;velocity_derate&gt;
 <table>
