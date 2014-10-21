@@ -2,6 +2,7 @@
 The Hekateros can be tuned for optimization of performance and for ease of use within on-site installations. The tuning is accomplished by editing one or both on-target text files:
 * `/etc/profile.d/hekateros.sh` startup _shell_ script.
 * `/etc/hek_tune.conf` real-time tuning XML document.
+
 ## Contents
 * [Startup Tuning](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#-startup-tuning)
  * [ROS_MASTER_URI](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#ros_master_uri)
@@ -14,6 +15,14 @@ The Hekateros can be tuned for optimization of performance and for ease of use w
   * [&lt;trajectory&gt;](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#trajectory)
    * [&lt;norm&gt;](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#norm)
    * [&lt;epsilon&gt;](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#epsilon)
+ * [&lt;joint&gt;](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#per-joint-tuning)
+  * [&lt;position_tolerance&gt;](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#position_tolerance)
+  * [&lt;velocity_tolerance&gt;](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#velocity_tolerance)
+  * [&lt;over_torque_threshold&gt;](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#over_torque_threshold)
+  * [&lt;pid&gt;](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#pid)
+   * [&lt;Kp&gt;](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#Kp)
+   * [&lt;Ki&gt;](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#Ki)
+   * [&lt;Kd&gt;](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#Kd)
 
 # &#10687; Startup Tuning
 By factory default, **_roscore_** and three Hekateros specific ROS nodes are automatically started during Hekateros boot up.
@@ -29,6 +38,7 @@ By factory default, **_roscore_** and three Hekateros specific ROS nodes are aut
 `/etc/profile.d/hekateros.sh`
 
 ### ROS_MASTER_URI 
+[top](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#-overview)
 This environment variable determines where the ROS core services are located on the network, and whether **_roscore_** should be automatically started on-target.
 
 ![On-Target No roscore](https://github.com/roadnarrows-robotics/hekateros/wiki/images/on_tgt_ros_no_roscore.png)
