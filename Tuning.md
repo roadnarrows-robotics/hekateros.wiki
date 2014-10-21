@@ -1,7 +1,19 @@
 # ![Tuning Fork](https://github.com/roadnarrows-robotics/hekateros/wiki/images/tuning_fork.png) Overview
 The Hekateros can be tuned for optimization of performance and for ease of use within on-site installations. The tuning is accomplished by editing one or both on-target text files:
-* [Startup Tuning: ](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#-startup-tuning) The `/etc/profile.d/hekateros.sh` startup _shell_ script.
-* [Real-Time Tuning: ](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#-real-time-tuning) The `/etc/hek_tune.conf` real-time tuning XML document.
+* `/etc/profile.d/hekateros.sh` startup _shell_ script.
+* `/etc/hek_tune.conf` real-time tuning XML document.
+## Contents
+* [Startup Tuning](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#-startup-tuning)
+ * [ROS_MASTER_URI](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#ros_master_uri)
+ * [HEK_REMOTE_TELEOP](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#hek_remote_teleop)
+* [Real-Time Tuning](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#-real-time-tuning)
+ * [&lt;global&gt;](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#global-tuning)
+  * [&lt;kinematic_hz&gt;](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#kinematic_hz)
+  * [&lt;clear_torque_offset&gt;](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#clear_torque_offset)
+  * [&lt;velocity_derate&gt;](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#velocity_derate)
+  * [&lt;trajectory&gt;](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#trajectory)
+   * [&lt;norm&gt;](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#norm)
+   * [&lt;epsilon&gt;](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#epsilon)
 
 # &#10687; Startup Tuning
 By factory default, **_roscore_** and three Hekateros specific ROS nodes are automatically started during Hekateros boot up.
@@ -144,9 +156,9 @@ T_task = 1/kin_hz * 1/(N + 1)
 
 N = number_of_joints
 ```
-where each joint dynamics is monitored and controlled each cycle and the extra
-task is for health monitoring. The kinematic execution cycle is illustrated in
-the following graphic.
+Each joint kinodynamics is monitored and controlled each cycle. The extra
+task is for health monitoring of the next motor in a round robin queue.
+The kinematic execution cycle is illustrated in the following graphic.
 
 ![Kinematics execution cycle](https://github.com/roadnarrows-robotics/hekateros/wiki/images/kincycle.png)
 
@@ -259,6 +271,7 @@ Tuning parameters for any joints not found during operation are ignored.
 ```
 Reserved JOINT_NAME names:
 <table>
+<tr><th>Name</th><th>Description</th></tr>
 <tr><td>base_rot</td><td>base rotation joint</td></tr>
 <tr><td>shoulder</td><td>shoulder joint </td></tr>
 <tr><td>elbow</td><td>elbow joint</td></tr>
