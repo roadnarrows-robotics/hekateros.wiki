@@ -133,12 +133,16 @@ Global parameters are child elements of the `<global>` XML element.
 <tr><th>Units</th><th>Default</th><th>Range</th></tr>
 <tr><td>Hertz</td><td>30.0</td><td>&ge; 0.1</td></tr>
 </table>
-Kinematic thread cycle rate. The embedded real-time _libhekateros.so_ library runs a thread to sense the current joint dynamics and applies control of goal kinematics and current torque.
+Kinematic thread cycle rate. The embedded real-time library _libhekateros.so_
+runs a thread to sense the current joint dynamics and applies control of goal
+kinematics and over torque conditions.
 
 Each cycle is divided into tasks.
 ```
 kin_hz = kinematic_hz
-T_task = 1/kin_hz * 1/(num_of_joints + 1)
+T_task = 1/kin_hz * 1/(N + 1)
+
+N = number_of_joints
 ```
 where each joint dynamics is monitored and controlled each cycle and the extra
 task is for health monitoring. The kinematic execution cycle is illustrated in
@@ -195,8 +199,12 @@ Examples are MoveIt! that describes a set of waypoints to the end position.
 ```
 
 #### &lt;norm&gt;
-Trajectory distance norm used to find distance to waypoint from the current
-position.
+<table>
+<tr><th>Units</th><th>Default</th><th>Range</th></tr>
+<tr><td>enum</td><td>Linf</td><td>L1 L2 Linf</td></tr>
+</table>
+Trajectory distance norm is used to find distance to a waypoint from the
+current position.
 Supported enums (and norms):
 
 **L1:**
@@ -214,13 +222,12 @@ The L<sub>inf</sub> norm. Actually this is the Maximum norm - a special case of
 L<sub>inf</sub> or L<sub>sup</sub>.
 
 ![Linf Eq](https://github.com/roadnarrows-robotics/hekateros/wiki/images/LinfEq.png)
-<table>
-<tr><td>Units:</td><td>enum</td></tr>
-<tr><td>Default:</td><td>Linf</td></tr>
-<tr><td>Range:</td><td>L1 L2 Linf</td></tr>
-</table>
 
 #### &lt;epsilon&gt;
+<table>
+<tr><th>Units</th><th>Default</th><th>Range</th></tr>
+<tr><td>degrees</td><td>1.0&deg;</td><td>&ge; 0.0&deg;</td></tr>
+</table>
 Trajectory trajectory distance epsilon.
 
 Trajectory waypoints distances within epsilon are considered reached. The final
@@ -234,11 +241,6 @@ epsilon = deg_to_rad(epsilon)
 ```
 where WP is the vector of joint waypoint positions and P is the vector
 of current joint positions.
-<table>
-<tr><td>Units:</td><td>degrees</td></tr>
-<tr><td>Default:</td><td>1.0&deg;</td></tr>
-<tr><td>Range:</td><td>&ge; 0.0&deg;</td></tr>
-</table>
 
 ### Per Joint Tuning
 These are tuning parameters that apply specifically to the given joint.
@@ -266,6 +268,10 @@ Reserved JOINT_NAME names:
 </table>
 
 #### &lt;position_tolerance&gt;
+<table>
+<tr><th>Units</th><th>Default</th><th>Range</th></tr>
+<tr><td>degrees</td><td>0.1&deg;</td><td>&ge; 0.0&deg;</td></tr>
+</table>
 The joint position control tolerance.
 
 A joint goal position that is within the position tolerance of the current
@@ -277,13 +283,12 @@ The working value is converted to radians internally.
 tol_pos = deg_to_rad(tol_pos)
 |joint_goal_pos - joint_cur_pos| < tol_pos <==> same position.
 ```
-<table>
-<tr><td>Units:</td><td>degrees</td></tr>
-<tr><td>Default:</td><td>0.1&deg;</td></tr>
-<tr><td>Range:</td><td>&ge; 0.0&deg;</td></tr>
-</table>
 
 #### &lt;velocity_tolerance&gt;
+<table>
+<tr><th>Units</th><th>Default</th><th>Range</th></tr>
+<tr><td>degrees/second</td><td>1.0&deg;/s</td><td>&ge; 0.0&deg;/s</td></tr>
+</table>
 A joint velocity control tolerance.
 
 A joint goal velocity that is within the velocity tolerance of the current
@@ -295,13 +300,14 @@ The working value is converted to radians/second internally.
 tol_vel = deg_to_rad(tol_vel)
 |joint_goal_vel - joint_cur_vel| < tol_vel <==> same velocity.
 ```
-<table>
-<tr><td>Units:</td><td>degrees/second</td></tr>
-<tr><td>Default:</td><td>1.0&deg;/s</td></tr>
-<tr><td>Range:</td><td>&ge; 0.0&deg;/s</td></tr>
-</table>
 
 #### &lt;over_torque_threshold&gt;
+<table>
+<tr><th>Units</th><th>Default<br>(base)</th><th>Default<br>(end effector)</th><th>Range</th></tr>
+<tr><td>% of maximum torque</td>
+<td>80.0%</td><td>40.0%</td>
+<td>10.0% - 100.0%</td></tr>
+</table>
 The joint over torque threshold.
 
 **&#8658; Note:**
@@ -320,12 +326,6 @@ the condition, while attempting to alleviate the condition by moving minutely
 in the direction opposite of the torque direction.
 
 ![Torque Control](https://github.com/roadnarrows-robotics/hekateros/wiki/images/torquectl.png)
-<table>
-<tr><td>Units:</td><td>% of maximum torque</td></tr>
-<tr><td>Default (arm):</td><td>80.0%</td></tr>
-<tr><td>Default (end effector):</td><td>40.0%</td></tr>
-<tr><td>Range:</td><td>10.0% - 100.0%</td></tr>
-</table>
 
 #### &lt;pid&gt;
 Joint position and velocity PID K constants.
@@ -338,25 +338,22 @@ Joint position and velocity PID K constants.
 ```
 
 #### &lt;Kp&gt;
-Joint PID proportional constant.
 <table>
-<tr><td>Units:</td><td>FPN</td></tr>
-<tr><td>Default:</td><td>0.5</td></tr>
-<tr><td>Range:</td><td>&ge; 0.0</td></tr>
+<tr><th>Units</th><th>Default</th><th>Range</th></tr>
+<tr><td>FPN</td><td>0.5</td><td>&ge; 0.0</td></tr>
 </table>
+Joint PID proportional constant.
 
 #### &lt;Ki&gt;
-Joint PID integral constant.
 <table>
-<tr><td>Units:</td><td>FPN</td></tr>
-<tr><td>Default:</td><td>0.0</td></tr>
-<tr><td>Range:</td><td>&ge; 0.0</td></tr>
+<tr><th>Units</th><th>Default</th><th>Range</th></tr>
+<tr><td>FPN</td><td>0.0</td><td>&ge; 0.0</td></tr>
 </table>
+Joint PID integral constant.
 
 #### &lt;Kd&gt;
-Joint PID deriviative constant.
 <table>
-<tr><td>Units:</td><td>FPN</td></tr>
-<tr><td>Default:</td><td>0.005</td></tr>
-<tr><td>Range:</td><td>&ge; 0.0</td></tr>
+<tr><th>Units</th><th>Default</th><th>Range</th></tr>
+<tr><td>FPN</td><td>0.005</td><td>&ge; 0.0</td></tr>
 </table>
+Joint PID deriviative constant.
