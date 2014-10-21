@@ -34,11 +34,12 @@ By factory default, **_roscore_** and three Hekateros specific ROS nodes are aut
 * **_hek_teleop_** - The ROS Node that provides teleoperation services.
 * **_xbox_360_** - The ROS Node that provides interfaces to the Xbox360 controller family.
 
+[top](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#-overview)
+
 ## Edit File
 `/etc/profile.d/hekateros.sh`
 
 ### ROS_MASTER_URI 
-[top](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#-overview)
 This environment variable determines where the ROS core services are located on the network, and whether **_roscore_** should be automatically started on-target.
 
 ![On-Target No roscore](https://github.com/roadnarrows-robotics/hekateros/wiki/images/on_tgt_ros_no_roscore.png)
@@ -74,6 +75,8 @@ WHERE:<br>
 #### Default:
 **ROS_MASTER_URI** is unset &#8801; `ROS_MASTER_URI=http://localhost:11311`.
 
+[top](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#-overview)
+
 ### HEK_REMOTE_TELEOP 
 This environment variable determines whether to automatically start the teleoperation related ROS nodes on target during boot up.
 
@@ -101,6 +104,8 @@ ELSE<br>
 &nbsp;  Automatically start the teleop related nodes.<br>
 #### Default:
 **HEK_REMOTE_TELEOP** is unset &#8801; `HEK_REMOTE_TELEOP=false`.
+
+[top](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#-overview)
 
 # &#10687; Real Time Tuning
 These tuning parameters effect the real-time performance of the Hekateros. The parameters are applied to the real-time embedded libraries _libhekateros.so_ and _libDynamixel.so_, and to the embedded **_hekateros_control_** ROS node.
@@ -133,6 +138,8 @@ Skeleton XML tuning layout:
 </hekateros>
 ```
 
+[top](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#-overview)
+
 ## Edit File
 `/etc/hek_tune.conf`
 
@@ -150,6 +157,9 @@ Global parameters are child elements of the `<global>` XML element.
   </trajectory>
 </global>
 ```
+
+[top](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#-overview)
+
 #### &lt;kinematic_hz&gt;
 <table>
 <tr><th>Units</th><th>Default</th><th>Range</th></tr>
@@ -172,6 +182,8 @@ The kinematic execution cycle is illustrated in the following graphic.
 
 ![Kinematics execution cycle](https://github.com/roadnarrows-robotics/hekateros/wiki/images/kincycle.png)
 
+[top](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#-overview)
+
 #### &lt;clear_torque_offset&gt;
 <table>
 <tr><th>Units</th><th>Default</th><th>Range</th></tr>
@@ -191,6 +203,8 @@ clear_over_torque_cond_th = over_torque_th * clear_torque_offset
 
 See [&lt;over_torque_threshold&gt;](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#over_torque_threshold) for more details.
 
+[top](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#-overview)
+
 #### &lt;velocity_derate&gt;
 <table>
 <tr><th>Units</th><th>Default</th><th>Range</th></tr>
@@ -209,6 +223,8 @@ velocity_derate = velocity_derate / 100.0
 joint_goal_vel = joint_goal_vel * velocity_derate
 ```
 
+[top](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#-overview)
+
 #### &lt;trajectory&gt;
 Multi-Point Trajectory Tuning
 
@@ -219,6 +235,8 @@ Examples are MoveIt! that describes a set of waypoints to the end position.
   <epsilon>DIST_DEG</epsilon>
 </trajectory>
 ```
+
+[top](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#-overview)
 
 #### &lt;norm&gt;
 <table>
@@ -245,6 +263,8 @@ L<sub>inf</sub> or L<sub>sup</sub>.
 
 ![Linf Eq](https://github.com/roadnarrows-robotics/hekateros/wiki/images/LinfEq.png)
 
+[top](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#-overview)
+
 #### &lt;epsilon&gt;
 <table>
 <tr><th>Units</th><th>Default</th><th>Range</th></tr>
@@ -261,8 +281,10 @@ epsilon = deg_to_rad(epsilon)
 
 ||WP-P|| < epsilon <==> waypoint reached
 ```
-where WP is the vector of joint waypoint positions and P is the vector
+WP is the vector of joint waypoint positions and P is the vector
 of current joint positions.
+
+[top](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#-overview)
 
 ### Per Joint Tuning
 These are tuning parameters that apply specifically to the given joint.
@@ -290,6 +312,8 @@ Reserved JOINT_NAME names:
 <tr><td>grip</td><td>end effector simple gripper joint</td></tr>
 </table>
 
+[top](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#-overview)
+
 #### &lt;position_tolerance&gt;
 <table>
 <tr><th>Units</th><th>Default</th><th>Range</th></tr>
@@ -307,6 +331,8 @@ tol_pos = deg_to_rad(tol_pos)
 |joint_goal_pos - joint_cur_pos| < tol_pos <==> same position.
 ```
 
+[top](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#-overview)
+
 #### &lt;velocity_tolerance&gt;
 <table>
 <tr><th>Units</th><th>Default</th><th>Range</th></tr>
@@ -323,6 +349,8 @@ The working value is converted to radians/second internally.
 tol_vel = deg_to_rad(tol_vel)
 |joint_goal_vel - joint_cur_vel| < tol_vel <==> same velocity.
 ```
+
+[top](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#-overview)
 
 #### &lt;over_torque_threshold&gt;
 <table>
@@ -350,6 +378,8 @@ in the direction opposite of the torque direction.
 
 ![Torque Control](https://github.com/roadnarrows-robotics/hekateros/wiki/images/torquectl.png)
 
+[top](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#-overview)
+
 #### &lt;pid&gt;
 Joint position and velocity PID K constants.
 ```
@@ -360,12 +390,16 @@ Joint position and velocity PID K constants.
 </pid>
 ```
 
+[top](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#-overview)
+
 #### &lt;Kp&gt;
 <table>
 <tr><th>Units</th><th>Default</th><th>Range</th></tr>
 <tr><td>FPN</td><td>0.5</td><td>&ge; 0.0</td></tr>
 </table>
 Joint PID proportional constant.
+
+[top](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#-overview)
 
 #### &lt;Ki&gt;
 <table>
@@ -374,9 +408,13 @@ Joint PID proportional constant.
 </table>
 Joint PID integral constant.
 
+[top](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#-overview)
+
 #### &lt;Kd&gt;
 <table>
 <tr><th>Units</th><th>Default</th><th>Range</th></tr>
 <tr><td>FPN</td><td>0.005</td><td>&ge; 0.0</td></tr>
 </table>
 Joint PID deriviative constant.
+
+[top](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#-overview)
