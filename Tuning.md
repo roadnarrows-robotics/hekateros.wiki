@@ -1,8 +1,9 @@
-# ![USB Console](https://github.com/roadnarrows-robotics/hekateros/wiki/images/tuning_fork.png) Overview
+# ![Tuning Fork](https://github.com/roadnarrows-robotics/hekateros/wiki/images/tuning_fork.png) Overview
 The Hekateros can be tuned for optimization of performance and for ease of use within on-site installations. The tuning is accomplished by editing one or both on-target text files:
 * [Startup Tuning: ](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#-startup-tuning) The `/etc/profile.d/hekateros.sh` startup _shell_ script.
 * [Real-Time Tuning: ](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#-real-time-tuning) The `/etc/hek_tune.conf` real-time tuning XML document.
 
+![Test](https://github.com/roadnarrows-robotics/hekateros/wiki/USB-Console)
 # &#10687; Startup Tuning
 By factory default, **_roscore_** and three Hekateros specific ROS nodes are automatically started during Hekateros boot up.
 
@@ -129,6 +130,13 @@ Global parameters are child elements of the `<global>` XML element.
 </global>
 ```
 #### &lt;kinematic_hz&gt;
+##### Synopsis
+<table>
+<tr><td>Units:</td><td>Hertz</td></tr>
+<tr><td>Default:</td><td>30.0</td></tr>
+<tr><td>Range:</td><td>&ge; 0.1</td></tr>
+</table>
+##### Description
 Kinematic thread cycle rate. The embedded real-time _libhekateros.so_ library runs a thread to sense the current joint dynamics and applies control of goal kinematics and current torque.
 
 Each cycle is divided into tasks.
@@ -141,13 +149,6 @@ task is for health monitoring. The kinematic execution cycle is illustrated in
 the following graphic.
 
 ![Kinematics execution cycle](https://github.com/roadnarrows-robotics/hekateros/wiki/images/kincycle.png)
-
-##### Values
-<table>
-<tr><td>Units:</td><td>Hertz</td></tr>
-<tr><td>Default:</td><td>30.0</td></tr>
-<tr><td>Range:</td><td>&ge; 0.1</td></tr>
-</table>
 
 #### &lt;clear_torque_offset&gt;
 Clear torque condition hysteresis threshhold offset.
@@ -164,10 +165,11 @@ clear_over_torque_cond_th = over_torque_th * clear_torque_offset
 
 See [&lt;over_torque_threshold&gt;](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#over_torque_threshold) for more details.
 
+##### Synopsis
 <table>
-<tr><td>Units:</td><td>% of over torque threshold</td></tr>
-<tr><td>Default:</td><td>95.0%</td></tr>
-<tr><td>Range:</td><td>10% - 99.5%</td></tr>
+<th><td>Units</td><td>Default</td><td>Range</td></th>
+<tr><td>% of over torque threshold</td><td>95.0%</td>
+<td>Range:</td><td>10% - 99.5%</td></tr>
 </table>
 
 #### &lt;velocity_derate&gt;
@@ -324,7 +326,7 @@ kinodynamics will limit further movement in the direction that may exacerbate
 the condition, while attempting to alleviate the condition by moving minutely
 in the direction opposite of the torque direction.
 
-![-Target ROS](https://github.com/roadnarrows-robotics/hekateros/wiki/images/on_tgt_ros.png)
+![Torque Control](https://github.com/roadnarrows-robotics/hekateros/wiki/images/torquectl.png)
 <table>
 <tr><td>Units:</td><td>% of maximum torque</td></tr>
 <tr><td>Default (arm):</td><td>80.0%</td></tr>
