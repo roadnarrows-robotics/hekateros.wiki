@@ -1,3 +1,6 @@
+## Contents
+* [Introduction](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Reference#introduction)
+
 # Introduction
 The **Hekateros Reference** page provides consolidated, comprehensive information on Hekateros product family mechanical, electrical, and software systems.
 
@@ -423,29 +426,30 @@ on - Line power is provided to electronics and servos.
 </table>
  
 ### System Bay
-The System Bay holds the "_brains_" of the Hekateros. All electrical signals from terminate in the System Bay.
+The System Bay holds the "_brains_" of the Hekateros. All electrical signals
+terminate in the System Bay.
 
 #### Main Processor
 The Hekateros processing system is built around the gumstix&reg; Overo&reg; FireSTORM Comuter-On-Module (COM). The processor is a Texas Instruments DaVinci DM3730 OMAP running at 800Mhz. The architecture is a single core, 32-bit ARM Cortex-A8. Pre-installed is the Linaro (embedded Ubuntu) operating system on a microSD card inserted into the Overo microSD slot. The Overo is mounted onto a gumstix Tobi&reg; The Tobi provides Overo power and signal break-outs and Ethernet 10/100baseT.
 
 #### Subprocessor
 An Arduino Pro Mini with an ATmega168 16MHz processor provides interfaces to slow, low-level hardware and performs system health monitoring. Functions:
-* in-service/out-of-service monitoring
-* Alarm and Status LED management
-* Optical limit switch monitoring
-* GPIO to/from Overo
-* GPIO to/from End Effector interface
+* In-service/out-of-service monitoring.
+* Alarm and Status LED management.
+* Optical limit switch monitoring.
+* GPIO to/from Overo.
+* GPIO to/from End Effector interface.
 
 #### Powered USB Hub
 The powered 7-port USB 2.0 hub expands the single Main Processor USB port into several internal and external ports.
 
 #### System Hub
 The RoadNarrows designed System Hub board provides:
-* DC/DC conversion
-* USB to Dynamixel protocol bridge
-* USB to Subprocessor communication
-* GPIO
-* power and signal routing between external and System Bay internal components. 
+* DC/DC conversion.
+* USB to Dynamixel protocol bridge.
+* USB to Subprocessor communication.
+* GPIO.
+* Power and signal routing between external and System Bay internal components. 
 
 ### Equipment Decks
 The Equipment Decks provide mechanical and electrical attachment points for additional hardware that should be mounted within the dynamic workspace.
@@ -652,10 +656,15 @@ Screen shot:
 ### dynashell
 **Platforms:** Hekateros,host
 
-The _dynashell_ utility provides a feature-rich set of commands to directly control and monitor a chain of Dynamixel servos.
-Although _dynashell_ can be used while the Hekateros ROS services are running, best results occur when these services are stop.
+The _dynashell_ utility provides a feature-rich set of commands to directly
+control and monitor a chain of Dynamixel servos.
+Although _dynashell_ can be used while the Hekateros ROS services are running,
+best results occur when these services are stop.
 #### &#9888; Warning
-Using _dynashell_ bypasses all safety checks and limits that the _hekateros_control_ ROS node performs. **Damage** to the Hekateros may occur if care is not taken.
+Using _dynashell_ bypasses all safety checks and limits that the
+_hekateros_control_ ROS node performs. **Damage** to the Hekateros may occur if
+care is not taken.
+
 #### Examples
 
 Example shell session on a host:
@@ -713,4 +722,5 @@ This symbolic link points to the connected device.
 ### picocom
 **Platforms:** host
 
-_picocom_ is a minimal dumb-terminal emulation program. Is a very useful when you wish to have a console port connection with Hekateros.
+_picocom_ is a minimal dumb-terminal emulation program. It is very useful when
+you wish to have a console port connection with Hekateros.

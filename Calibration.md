@@ -11,7 +11,8 @@ From an odometer position and resolution along with the known joint gear ratio, 
 
 ### Example
 ![odometer normal](https://github.com/roadnarrows-robotics/hekateros/wiki/images/odometer_normal.png)
-The above exmple diagram illustrates the relationship between the servo encoder, the software odometer,and the physical joint position. In the example:
+The above diagram illustrates the relationship between the servo encoder, the
+software odometer,and the physical joint position. In the example:
 * **Z** is the encoder postition that aligns with the odometer zero value. If calibrated, the zero odometer value is also the joint 0&deg; position.
 * **D** is either `normal` or `reverse`. It specifies whether the odometer reverses the sense of rotation from that of the encoder. It's needed if a servo is mounted in a location such that clockwise negative rotation maps to positive joint rotation.
 * **M** is the external joint gear ratio. For a `2.0` ratio, two complete rotations of the servo translates to one complete rotation of the joint.
