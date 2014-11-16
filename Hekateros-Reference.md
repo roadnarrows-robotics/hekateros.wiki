@@ -2,18 +2,43 @@
 
 ## Contents
 * [Introduction](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Reference#introduction)
+ * [Product Family](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Reference#product-family)
 * [Mechanics and Electronics](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Reference#mechanics-and-electronics)
-* [Software Configuration](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Reference#software-Configuration)
+ * [Workspace](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Reference#workspace)
+ * [Actuators](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Reference#actuators)
+ * [Limit Switches](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Reference#limit-switches)
+ * [Slip Rings](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Reference#slip-rings)
+ * [Coordinate System](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Reference#coordinate-system)
+ * [Units](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Reference#units)
+ * [Joints](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Reference#joints)
+ * [Functional Blocks](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Reference#functional-blocks)
+* [Software Configuration](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Reference#software-configuration)
+ * [User Accounts](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Reference#user-accounts)
+ * [Linaro Packages](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Reference#linaro-packages)
+ * [RoadNarrows System Packages](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Reference#roadNarrows-system-packages)
+ * [Hekateros ROS](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Reference#hekateros-ros)
+ * [Hekateros Specific Utilities](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Reference#hekateros-specific-utilities)
 
 # Introduction
-The **Hekateros Reference** page provides consolidated, comprehensive information on Hekateros product family mechanical, electrical, and software systems.
+The **Hekateros Reference** page provides consolidated, comprehensive
+information on Hekateros product family mechanical, electrical, and software
+systems.
 
-Hekateros is a family of robotic manipulators designed for education, research and light-industrial applications. Named after the Greek word “hekateris” - a dance of swiftly moving hands - Hekateros is a reliable and extensible robot made to meet your lab’s research needs.
+Hekateros is a family of robotic manipulators designed for education, research
+and light-industrial applications. Named after the Greek word “hekateris” - a
+dance of swiftly moving hands - Hekateros is a reliable and extensible robot
+made to meet your lab’s research needs.
 
-Hekateros platforms are ideal for applications and research in robotic control systems, visual-servoing, machine intelligence, artistic installments, and light-manufacturing.
+Hekateros platforms are ideal for applications and research in robotic control
+systems, visual-servoing, machine intelligence, artistic installments, and
+light-manufacturing.
 
 ## Product Family
-The Hekateros robotic manipulator comes in either a 4DOF (articulated planar arm) or 5DOF (articulated planar arm + rotating base) configuration and may have long, short, mini, or custom-sized linkage lengths. The Hekateros Standard models are the 5L, 5S, 4L, and 4S. The Hekateros Mini models are the 5Mini and 4Mini. Summary of features:
+The Hekateros robotic manipulator comes in either a 4DOF (articulated planar
+arm) or 5DOF (articulated planar arm + rotating base) configuration and may
+have long, short, mini, or custom-sized linkage lengths. The Hekateros Standard
+models are the 5L, 5S, 4L, and 4S. The Hekateros Mini models are the 5Mini and
+4Mini. Summary of features:
  
 <table>
 <tr>
@@ -93,7 +118,8 @@ The Hekateros robotic manipulator comes in either a 4DOF (articulated planar arm
 # Mechanics and Electronics
 ## Overview
 ### Hekateros Standard
-Standard models are the Hekateros 5L, 5S, 4L, and 4S. The figure below highlights the key hardware components and features of Hekateros Standard:
+Standard models are the Hekateros 5L, 5S, 4L, and 4S. The figure below
+highlights the key hardware components and features of Hekateros Standard:
  
 ![Hekateros_5L](https://github.com/roadnarrows-robotics/hekateros/wiki/images/HekaterosPortsAndPhysicalOverview-1.3.png)
 
@@ -105,10 +131,15 @@ Mini models are the Hekateros 5Mini and 4Mini
 TODO - insert diagram here
 
 ## Workspace
-A workspace is the area the robot can reach to perform operations. It is a (sub)portion of the maximum reach space or maximum work envelope. The physical characteristics of the robot define the maximum reach space, including link lengths, joint types and movement ranges.
+A workspace is the area the robot can reach to perform operations. It is a
+(sub)portion of the maximum reach space or maximum work envelope. The physical
+characteristics of the robot define the maximum reach space, including link
+lengths, joint types and movement ranges.
 
 ### Hekateros Standard
-The diagrams below describe the maximum reach space for the Standard 4DOF and 5DOF arms, as well as for the Long and Short models. The Long (Short) model dimensions are are annotated as X (Y).
+The diagrams below describe the maximum reach space for the Standard 4DOF and
+5DOF arms, as well as for the Long and Short models. The Long (Short) model
+dimensions are are annotated as X (Y).
 #### Side View
 ![Hekateros Reach Side View](https://github.com/roadnarrows-robotics/hekateros/wiki/images/HekaterosReachSideView.png)
 
@@ -116,7 +147,8 @@ The diagrams below describe the maximum reach space for the Standard 4DOF and 5D
 ![Hekateros Reach Top View](https://github.com/roadnarrows-robotics/hekateros/wiki/images/HekaterosReachOverheadView.png)
 
 ### Hekateros Mini
-The diagrams below describe the maximum reach space for the Mini 4DOF and 5DOF arms.
+The diagrams below describe the maximum reach space for the Mini 4DOF and 5DOF
+arms.
 #### Side View
 TODO - insert diagram here
 
@@ -124,7 +156,8 @@ TODO - insert diagram here
 TODO - insert diagram here
 
 ## Actuators
-All of the Hekateros robotic manipulators use the Robotis&reg; Dynamixel&reg; actuators (commonly referred to as servos). Key Dynamixel features:
+All of the Hekateros robotic manipulators use the Robotis&reg; Dynamixel&reg;
+actuators (commonly referred to as servos). Key Dynamixel features:
 <table>
   <tr>
   <td><ul>
@@ -140,22 +173,32 @@ All of the Hekateros robotic manipulators use the Robotis&reg; Dynamixel&reg; ac
   </tr>
 </table>
 
-The Dynamixels allow for the distributed processing of real-time critical operations.
+The Dynamixels allow for the distributed processing of real-time critical
+operations.
 
 ## Limit Switches
-Optical limit switches are installed on all of the Hekateros Standard joints to aid in calibration and safe operation of the arm. The limit switch on/off data are sent to the Hekateros Subprocessor.
+Optical limit switches are installed on all of the Hekateros Standard joints to
+aid in calibration and safe operation of the arm. The limit switch on/off data
+are sent to the Hekateros Subprocessor.
 
-The end effector joint(s) and the Hekateros Mini joints have no optical limit switches. Calibration is done by torque limits. 
+The end effector joint(s) and the Hekateros Mini joints have no optical limit
+switches. Calibration is done by torque limits. 
 
 ## Slip Rings
-The Hekateros Standard models contain 360&deg; continuous rotation slip rings. These slip rings provide power and data across a continuous rotating joint. 
+The Hekateros Standard models contain 360&deg; continuous rotation slip rings.
+These slip rings provide power and data across a continuous rotating joint. 
 * Base Rotation Slip Ring
  * Provides base power and data connections between the electronics located in the Base Bay and the System Bay. 5DOF arms only. N/A for 4DOF arms.
 * Wrist Rotation Slip Ring
   * Provides power and data connections between the electronics located in the System Bay and the End Effector.
 
 ## Coordinate System
-The coordinated system used by the Hekateros defines the zero degree position for all joints when the arm is positioned straight up, facing forward, and with the end effector completely closed. When viewed from the back facing forward, forward pitch is positive angle, back pitch is negative, counter-clockwise rotation is positive, clockwise rotation is negative, and end effector open positions positive.
+The coordinated system used by the Hekateros defines the zero degree position
+for all joints when the arm is positioned straight up, facing forward, and with
+the end effector completely closed. When viewed from the back facing forward,
+forward pitch is positive angle, back pitch is negative, counter-clockwise
+rotation is positive, clockwise rotation is negative, and end effector open
+positions positive.
 
 ## Units
 <table>
@@ -176,14 +219,14 @@ The coordinated system used by the Hekateros defines the zero degree position fo
 <tr>
   <td>Hekateros Embedded</td>
   <td>radians</td>
-  <td>% of max<sup>&#8224;</sup></td>
+  <td>radians/second<sup>&#8224;</sup></td>
   <td>not used</td>
   <td>unitless</td>
 </tr>
 <tr>
   <td>Hekateros GUI</td>
   <td>degrees</td>
-  <td>% of max<sup>&#8225;</sup></td>
+  <td>degress/second<sup>&#8225;</sup></td>
   <td>not used</td>
   <td>unitless</td>
 </tr>
@@ -657,7 +700,7 @@ Screen shot:
 0 0 0 0   0 0   0  0  0   0 0 0 0     0   0   0      0      0   0      0      0    14   0   0   true   0x00    0     0   0   0     0
 
 ```
-### &#128295; dynashell
+### &#9881; dynashell
 **Platforms:** Hekateros,host
 
 The _dynashell_ utility provides a feature-rich set of commands to directly
