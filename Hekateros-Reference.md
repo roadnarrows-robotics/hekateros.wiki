@@ -1,5 +1,6 @@
-## Contents
 ![Hekateros Logo](https://github.com/roadnarrows-robotics/hekateros/wiki/images/HekaterosLogo.png)
+
+## Contents
 * [Introduction](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Reference#introduction)
  * [Product Family](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Reference#product-family)
 * [Mechanics and Electronics](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Reference#mechanics-and-electronics)
@@ -418,10 +419,13 @@ positions positive.
 ## Functional Blocks
 ### Heketeros Standard
 #### Base
-The Hekateros Base provides a stationary point to mount the arm to a workspace surface, connect external electrical cables, and easily scan status. The base electrical interface is located at the back of the arm.
+The Hekateros Base provides a stationary point to mount the arm to a workspace
+surface, connect external electrical cables, and easily scan status. The base
+electrical interface is located at the back of the arm.
 
 ##### Base Board
-The RoadNarrows designed Base board, mounted internally, serves to route the external electrical interfaces between the Base and the System Bay.
+The RoadNarrows designed Base board, mounted internally, serves to route the
+external electrical interfaces between the Base and the System Bay.
 
 ##### Interfaces
 Reading left to right, the interfaces are:
@@ -430,7 +434,9 @@ Reading left to right, the interfaces are:
 <tr><th>Interface</th><th>Description</th></tr>
 <tr>
   <td>Dynabus</td>
-<td>Receptacle to add more Dynamixel 12V, 3-wire servos. The added servos will be connected to the same Dynabus, but treated in software as a separate kinematic chain.</td>
+<td>Receptacle to add more Dynamixel 12V, 3-wire servos. The added servos will
+be connected to the same Dynabus, but treated in software as a separate
+kinematic chain.</td>
 </tr>
 <tr>
   <td>Status LED</td>
@@ -470,10 +476,17 @@ The System Bay holds the "_brains_" of the Hekateros. All electrical signals
 terminate in the System Bay.
 
 #### Main Processor
-The Hekateros processing system is built around the gumstix&reg; Overo&reg; FireSTORM Comuter-On-Module (COM). The processor is a Texas Instruments DaVinci DM3730 OMAP running at 800Mhz. The architecture is a single core, 32-bit ARM Cortex-A8. Pre-installed is the Linaro (embedded Ubuntu) operating system on a microSD card inserted into the Overo microSD slot. The Overo is mounted onto a gumstix Tobi&reg; The Tobi provides Overo power and signal break-outs and Ethernet 10/100baseT.
+The Hekateros processing system is built around the gumstix&reg; Overo&reg;
+FireSTORM Comuter-On-Module (COM). The processor is a Texas Instruments DaVinci
+DM3730 OMAP running at 800Mhz. The architecture is a single core, 32-bit ARM
+Cortex-A8. Pre-installed is the Linaro (embedded Ubuntu) operating system on a
+microSD card inserted into the Overo microSD slot. The Overo is mounted onto a
+gumstix Tobi&reg; The Tobi provides Overo power and signal break-outs and
+Ethernet 10/100baseT.
 
 #### Subprocessor
-An Arduino Pro Mini with an ATmega168 16MHz processor provides interfaces to slow, low-level hardware and performs system health monitoring. Functions:
+An Arduino Pro Mini with an ATmega168 16MHz processor provides interfaces to
+slow, low-level hardware and performs system health monitoring. Functions:
 * In-service/out-of-service monitoring.
 * Alarm and Status LED management.
 * Optical limit switch monitoring.
@@ -481,7 +494,8 @@ An Arduino Pro Mini with an ATmega168 16MHz processor provides interfaces to slo
 * GPIO to/from End Effector interface.
 
 #### Powered USB Hub
-The powered 7-port USB 2.0 hub expands the single Main Processor USB port into several internal and external ports.
+The powered 7-port USB 2.0 hub expands the single Main Processor USB port into
+several internal and external ports.
 
 #### System Hub
 The RoadNarrows designed System Hub board provides:
@@ -492,9 +506,11 @@ The RoadNarrows designed System Hub board provides:
 * Power and signal routing between external and System Bay internal components. 
 
 ### Equipment Decks
-The Equipment Decks provide mechanical and electrical attachment points for additional hardware that should be mounted within the dynamic workspace.
+The Equipment Decks provide mechanical and electrical attachment points for
+additional hardware that should be mounted within the dynamic workspace.
 The left Equipment Deck is located above the System Bay.
-The right Equipment Deck is on the opposite side at the base of the shoulder joint. The left Equipment Deck also contain electrical interfaces.
+The right Equipment Deck is on the opposite side at the base of the shoulder
+joint. The left Equipment Deck also contain electrical interfaces.
 
 ##### Interfaces
 Reading left to right, the interfaces are:
@@ -507,7 +523,9 @@ Reading left to right, the interfaces are:
 </tr>
 <tr>
   <td>Dynabus</td>
-<td>Receptacle to add more Dynamixel 12V, 3-wire servos. The added servos will be connected to the same Dynabus, but treated in software as a separate kinematic chain.</td>
+<td>Receptacle to add more Dynamixel 12V, 3-wire servos. The added servos will
+be connected to the same Dynabus, but treated in software as a separate
+kinematic chain.</td>
 </tr>
 <tr>
   <td>USB Standard A(2)</td>
@@ -530,7 +548,8 @@ The End Effector mechanical, electrical, and software interfaces are open. Hopef
 TODO add diagram(s) here
 
 ##### Simple End Effector Board
-The RoadNarrows designed board terminates electrical power and signals. Future options will include a processor for "smart" end effectors.
+The RoadNarrows designed board terminates electrical power and signals. Future
+options will include a processor for "smart" end effectors.
 TODO add diagram(s) here
 
 ##### Interfaces
