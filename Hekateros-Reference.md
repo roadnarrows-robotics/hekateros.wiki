@@ -1,6 +1,5 @@
-![Hekateros Logo](https://github.com/roadnarrows-robotics/hekateros/wiki/images/HekaterosLogo.png)
-
 ## Contents
+![Hekateros Logo](https://github.com/roadnarrows-robotics/hekateros/wiki/images/HekaterosLogo.png)
 * [Introduction](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Reference#introduction)
  * [Product Family](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Reference#product-family)
 * [Mechanics and Electronics](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Reference#mechanics-and-electronics)
@@ -15,7 +14,7 @@
 * [Software Configuration](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Reference#software-configuration)
  * [User Accounts](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Reference#user-accounts)
  * [Linaro Packages](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Reference#linaro-packages)
- * [RoadNarrows System Packages](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Reference#roadNarrows-system-packages)
+ * [RoadNarrows System Packages](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Reference#roadnarrows-system-packages)
  * [Hekateros ROS](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Reference#hekateros-ros)
  * [Hekateros Specific Utilities](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Reference#hekateros-specific-utilities)
 
@@ -219,24 +218,18 @@ positions positive.
 <tr>
   <td>Hekateros Embedded</td>
   <td>radians</td>
-  <td>radians/second<sup>&#8224;</sup></td>
+  <td>radians/second</td>
   <td>not used</td>
   <td>unitless</td>
 </tr>
 <tr>
   <td>Hekateros GUI</td>
   <td>degrees</td>
-  <td>degress/second<sup>&#8225;</sup></td>
+  <td>degress/second</sup></td>
   <td>not used</td>
   <td>unitless</td>
 </tr>
 </table>
-
-&#9135;&#9135;&#9135;&#9135;&#9135;
-
-&#8224; The goal is to migrate embedded velocity units to radians/second to be more in-line with ROS industrial.
-
-&#8225; The goal is to migrate displayed velocity units to degrees/second to be more in-line with ROS industrial.
 
 ## Joints
 ### Hekateros Standard
@@ -632,7 +625,7 @@ Many core ROS packages, along with Hekateros specific ROS packages, come pre-ins
 See the documentation about these ROS packages at [**Hekateros ROS**](https://github.com/roadnarrows-robotics/hekateros/wiki/Robot-Operating-System).
 
 ## Hekateros Specific Utilities
-### service
+### &#9881; service
 **Platforms:** Hekateros
 
 The _service_ utility manages init.d scripts. There are five init.d scripts specific to providing full Hekateros services. These services are automatically started during boot-up.
@@ -666,7 +659,7 @@ $ service <hek_script> restart
 **&#8658; Note:**
 All ROS services depend on _hek_roscore_. The _hek_teleop_ depends on _hek_xbox_ and _hek_control_. So bring up or down any of these services in a logical order to prevent system errors.
 
-### hek_service
+### &#9881; hek_service
 **Platforms:** Hekateros
 
 The _hek_service_ bash script is a convenience utility to check, stop, start, or restart all of the Hekateros specific init.d scripts.
@@ -675,7 +668,7 @@ Usage:
 ```bash
 hek_serivce {status|stop|start|restart}
 ```
-### xbox360diag
+### &#9881; xbox360diag
 **Platforms:** target, host
 
 The _xbox360diag_ utility is a low-level diagnostic tool to diagnose problems with a connected Xbox360 controller. It is not a ROS node.
@@ -766,7 +759,7 @@ $ ls -l /dev/dynabus
 ```
 This symbolic link points to the connected device.
 
-### picocom
+### &#9881; picocom
 **Platforms:** host
 
 _picocom_ is a minimal dumb-terminal emulation program. It is very useful when
