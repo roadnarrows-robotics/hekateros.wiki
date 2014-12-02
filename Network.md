@@ -371,11 +371,22 @@ robot@hekateros:~$ cat /etc/hostname
 hek-red
 robot@hekateros:~$
 ```
-### &#9654; 2. Save a backup of dhclient.conf file
+### &#9654; 2. Modify hosts file
+```bash
+robot@hekateros:~$ sudo vi /etc/hosts
+<contents of file>
+# find entry 127.0.1.1
+127.0.0.1 hekateros
+# change to
+127.0.0.1 hek-red
+# save quit
+robot@hekateros:~$
+```
+### &#9654; 3. Save a backup of dhclient.conf file
 ```bash
 robot@hekateros:~$ sudo cp /etc/dhcp/dhclient.conf /etc/dhclient/dhclient.conf.sav
 ```
-### &#9654; 3. Modify dhclient.conf file
+### &#9654; 4. Modify dhclient.conf file
 ```bash
 robot@hekateros:~$ sudo vi /etc/dhcp/dhclient.conf
 <contents of file>
@@ -386,11 +397,11 @@ send host-name "hek-red";
 # save quit
 robot@hekateros:~$
 ```
-### &#9654; 4. Reboot
+### &#9654; 5. Reboot
 ```bash
 robot@hekateros:~$ sudo reboot
 ```
-### &#9654; 5. Verify
+### &#9654; 6. Verify
 ```bash
 user@host$ ping hek-red
 PING hek-red (w.x.y.z) 56(84) bytes of data.
