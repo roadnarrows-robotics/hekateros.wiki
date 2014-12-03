@@ -15,6 +15,7 @@
  * [**Change Host Name**](https://github.com/roadnarrows-robotics/hekateros/wiki/Network#-change-host-name)
 * [**Calibration**](https://github.com/roadnarrows-robotics/hekateros/wiki/Calibration)
 * [**Teleoperation**](https://github.com/roadnarrows-robotics/hekateros/wiki/Teleoperation)
+* [**Tunning**](https://github.com/roadnarrows-robotics/hekateros/wiki/Tunning)
 * [**Hekateros ROS**](https://github.com/roadnarrows-robotics/hekateros/wiki/Robot-Operating-System)
  * [**hekateros_control**](https://github.com/roadnarrows-robotics/hekateros/wiki/hekateros_control)
  * [**hek_panel**](https://github.com/roadnarrows-robotics/hekateros/wiki/hek_panel)
