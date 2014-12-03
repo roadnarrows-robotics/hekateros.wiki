@@ -23,7 +23,7 @@ The Hekateros can be tuned for optimization of performance and for ease of use w
    * [&lt;Kp&gt;](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#Kp)
    * [&lt;Ki&gt;](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#Ki)
    * [&lt;Kd&gt;](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#Kd)
-   * [&lt;Kd&gt;](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#Kd)
+   * [&lt;max_delta_v&gt;](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#max_delta_v)
 
 # &#10687; Startup Tuning
 By factory default, **_roscore_** and three Hekateros specific ROS nodes are automatically started during Hekateros boot up.
@@ -389,6 +389,7 @@ Joint position and velocity PID K constants.
   <Kp>FPN</Kp>
   <Ki>FPN</Ki>
   <Kd>FPN</Kd>
+  <max_delta_v>MAX_DELTA_V</max_delta_v>
 </pid>
 ```
 
@@ -424,7 +425,7 @@ Joint PID deriviative constant.
 #### &lt;max_delta_v&gt;
 <table>
 <tr><th>Units</th><th>Default</th><th>Range</th></tr>
-<tr><td>degrees/second</td><td>30.0</td><td>0.0 == no maximum<br>
+<tr><td>degrees/second</td><td>30.0</td><td>= 0.0 no maximum<br>
                                             &ge; 0.0</td></tr>
 </table>
 Maximum target delta velocity from current joint velocity (ramp).
