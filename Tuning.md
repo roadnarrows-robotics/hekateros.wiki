@@ -23,6 +23,7 @@ The Hekateros can be tuned for optimization of performance and for ease of use w
    * [&lt;Kp&gt;](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#Kp)
    * [&lt;Ki&gt;](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#Ki)
    * [&lt;Kd&gt;](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#Kd)
+   * [&lt;Kd&gt;](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#Kd)
 
 # &#10687; Startup Tuning
 By factory default, **_roscore_** and three Hekateros specific ROS nodes are automatically started during Hekateros boot up.
@@ -181,13 +182,14 @@ task is for health monitoring of the next motor in a round robin queue.
 The kinematic execution cycle is illustrated in the following graphic.
 
 ![Kinematics execution cycle](https://github.com/roadnarrows-robotics/hekateros/wiki/images/kincycle.png)
+RDK Need new diagram
 
 [top](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#-overview)
 
 #### &lt;clear_torque_offset&gt;
 <table>
 <tr><th>Units</th><th>Default</th><th>Range</th></tr>
-<tr><td>% of over torque threshold</td><td>95.0%</td><td>10% - 99.5%</td></tr>
+<tr><td>% of over torque threshold</td><td>90.0%</td><td>10% - 99.5%</td></tr>
 </table>
 Clear torque condition hysteresis threshhold offset.
 
@@ -317,7 +319,7 @@ Reserved JOINT_NAME names:
 #### &lt;position_tolerance&gt;
 <table>
 <tr><th>Units</th><th>Default</th><th>Range</th></tr>
-<tr><td>degrees</td><td>0.1&deg;</td><td>&ge; 0.0&deg;</td></tr>
+<tr><td>degrees</td><td>0.2&deg;</td><td>&ge; 0.0&deg;</td></tr>
 </table>
 The joint position control tolerance.
 
@@ -395,7 +397,7 @@ Joint position and velocity PID K constants.
 #### &lt;Kp&gt;
 <table>
 <tr><th>Units</th><th>Default</th><th>Range</th></tr>
-<tr><td>FPN</td><td>0.5</td><td>&ge; 0.0</td></tr>
+<tr><td>FPN</td><td>3.0</td><td>&ge; 0.0</td></tr>
 </table>
 Joint PID proportional constant.
 
@@ -404,7 +406,7 @@ Joint PID proportional constant.
 #### &lt;Ki&gt;
 <table>
 <tr><th>Units</th><th>Default</th><th>Range</th></tr>
-<tr><td>FPN</td><td>0.0</td><td>&ge; 0.0</td></tr>
+<tr><td>FPN</td><td>0.05</td><td>&ge; 0.0</td></tr>
 </table>
 Joint PID integral constant.
 
@@ -413,8 +415,19 @@ Joint PID integral constant.
 #### &lt;Kd&gt;
 <table>
 <tr><th>Units</th><th>Default</th><th>Range</th></tr>
-<tr><td>FPN</td><td>0.005</td><td>&ge; 0.0</td></tr>
+<tr><td>FPN</td><td>0.1</td><td>&ge; 0.0</td></tr>
 </table>
 Joint PID deriviative constant.
+
+[top](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#-overview)
+
+#### &lt;max_delta_v&gt;
+<table>
+<tr><th>Units</th><th>Default</th><th>Range</th></tr>
+<tr><td>degrees/second</td><td>30.0</td><td>0.0 == no maximum<br>
+                                            &ge; 0.0</td></tr>
+</table>
+Maximum target delta velocity from current joint velocity (ramp).
+This parameter limits the acceleration.
 
 [top](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#-overview)

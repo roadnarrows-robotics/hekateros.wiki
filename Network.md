@@ -376,9 +376,9 @@ robot@hekateros:~$
 robot@hekateros:~$ sudo vi /etc/hosts
 <contents of file>
 # find entry 127.0.1.1
-127.0.0.1 hekateros
+127.0.1.1 hekateros
 # change to
-127.0.0.1 hek-red
+127.0.1.1 hek-red
 # save quit
 robot@hekateros:~$
 ```
