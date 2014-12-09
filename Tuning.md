@@ -37,7 +37,7 @@ By factory default, **_roscore_** and three Hekateros specific ROS nodes are aut
 
 [top](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#-overview)
 
-## Edit File
+## Relevant File
 `/etc/profile.d/hekateros.sh`
 
 ### ROS_MASTER_URI 
@@ -141,7 +141,7 @@ Skeleton XML tuning layout:
 
 [top](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#-overview)
 
-## Edit File
+## Relevant File
 `/etc/hek_tune.conf`
 
 ### Global Tuning
@@ -222,7 +222,7 @@ The working value is converted to a normalized value internally.
 
 ```
 velocity_derate = velocity_derate / 100.0
-joint_goal_vel = joint_goal_vel * velocity_derate
+joint_i_goal_vel = joint_i_goal_vel * velocity_derate
 ```
 
 [top](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#-overview)
@@ -275,7 +275,7 @@ L<sub>inf</sub> or L<sub>sup</sub>.
 Trajectory trajectory distance epsilon.
 
 Trajectory waypoints distances within epsilon are considered reached. The final
-goal point is excluded from this test.
+goal point is excluded from this set.
 
 The working value is converted to radians internally.
 ```
@@ -303,7 +303,7 @@ Tuning parameters for any joints not found during operation are ignored.
   </pid>
 </joint>
 ```
-Reserved JOINT_NAME names:
+Reserved JOINT_NAME strings:
 <table>
 <tr><th>Name</th><th>Description</th></tr>
 <tr><td>base_rot</td><td>base rotation joint</td></tr>
@@ -330,7 +330,7 @@ goal position, the joint will be automatically stopped.
 The working value is converted to radians internally.
 ```
 tol_pos = deg_to_rad(tol_pos)
-|joint_goal_pos - joint_cur_pos| < tol_pos <==> same position.
+|joint_i_goal_pos - joint_i_cur_pos| < tol_pos <==> same position.
 ```
 
 [top](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#-overview)
@@ -349,7 +349,7 @@ to the servo contoller.
 The working value is converted to radians/second internally.
 ```
 tol_vel = deg_to_rad(tol_vel)
-|joint_goal_vel - joint_cur_vel| < tol_vel <==> same velocity.
+|joint_i_goal_vel - joint_i_cur_vel| < tol_vel <==> same velocity.
 ```
 
 [top](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#-overview)
@@ -370,7 +370,7 @@ basis.
 The working value is converted to raw motor load values internally.
 
 ```
-over_torque_th = over_torque_th / 100.0 * max_motor_load(joint)
+joint_i_over_torque_th = over_torque_th / 100.0 * max_motor_load(joint_i)
 ```
 The following graphic shows the detection and clearing of over torque condition
 hysteresis. When a joint's motor(s) are in an over torque condition, the joint
@@ -425,7 +425,7 @@ Joint PID deriviative constant.
 #### &lt;max_delta_v&gt;
 <table>
 <tr><th>Units</th><th>Default</th><th>Range</th></tr>
-<tr><td>degrees/second</td><td>30.0</td><td>= 0.0 no maximum<br>
+<tr><td>degrees/second</td><td>30.0</td><td>= 0.0 (no maximum)<br>
                                             &ge; 0.0</td></tr>
 </table>
 Maximum target delta velocity from current joint velocity (ramp).
