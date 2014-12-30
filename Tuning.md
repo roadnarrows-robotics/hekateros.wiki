@@ -270,7 +270,7 @@ L<sub>inf</sub> or L<sub>sup</sub>.
 #### &lt;epsilon&gt;
 <table>
 <tr><th>Units</th><th>Default</th><th>Range</th></tr>
-<tr><td>degrees</td><td>1.0&deg;</td><td>&ge; 0.0&deg;</td></tr>
+<tr><td>degrees</td><td>20.0&deg;</td><td>&ge; 0.0&deg;</td></tr>
 </table>
 Trajectory trajectory distance epsilon.
 
