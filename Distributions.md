@@ -20,16 +20,25 @@ unstable. Using this branch is highly discouraged.
 ## Greek Mythology Theme
 
 ## Idas
+The little finger.
+The pinky.
+The virtual mic on a hand phone.
+The finger used by Dr. Evil and Mini-Me in their characteristic evil pose. 
+January.
+
+### Synopsis
 <table>
 <tr>
-<td rowspan="5">
+<td rowspan="6">
 <img src="https:/github.com/roadnarrows-robotics/hekateros/wiki/images/ArtimisionZeusIdas256.png" alt="Idas" title="the little finger" />
 </td>
 <td>Branch</td><td>idas</td>
 </tr>
-<tr>
-<td>ROS</td><td>groovy</td>
-</tr>
+<tr><td>ROS</td><td>groovy</td></tr>
+<tr><td>Host</td><td>Ubuntu 12.04 x86_64</td></tr>
+<tr><td>Target</td><td>Linaro OMAP Arm 32-bit</td></tr>
+<tr><td>libhekateros.so</td><td>3.1.0</td></tr>
+<tr><td>libDynamixel.so</td><td>2.3.0</td></tr>
 </table>
 
 ## Jasius
