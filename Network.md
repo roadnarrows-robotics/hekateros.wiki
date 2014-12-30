@@ -8,7 +8,7 @@ Hekateros comes equipped with two network-ready interfaces:
 Hekateros also has Bluetooth and USB. Both can be configured, with work, as a network interface. Pero ¿por qué?
 
 ## Contents
-* [**Background**](https://github.com/roadnarrows-robotics/hekateros/wiki/Network#-background)
+* [**Background**](https://github.com/roadnarrows-robotics/hekateros/wiki/Network#background)
 * [**Default Configuration**](https://github.com/roadnarrows-robotics/hekateros/wiki/Network#-default-configuration)
 * [**WiFi Managed**](https://github.com/roadnarrows-robotics/hekateros/wiki/Network#-configure-for-wifi-managed)
 * [**WiFi Ad Hoc**](https://github.com/roadnarrows-robotics/hekateros/wiki/Network#-configure-for-wifi-ad-hoc)

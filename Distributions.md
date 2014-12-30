@@ -1,17 +1,35 @@
-# Hekateros Distribution Releases
+# Hekateros Distributions
 
 ![All Branches](https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtimisionZeusAllFive256.png)
 
-Hekateros distribution releases are managed by the _git_ branch facilities on
+Hekateros distributionss are managed by the _git_ branch facilities on
 github.com.
 
-After a target distributions is feature complete and stable,
-a distribution release branch is created. Only bug fixes will be applied
+After a target distribution is feature complete and stable,
+a release branch is created. Only bug fixes will be applied
 to that branch thereafter until end-of-life. 
 
-The _**master**_ development branch has major activity and can be quite
+The _**master**_ branch has major development activity and can be quite
 unstable. Using this branch is highly discouraged.
+
+## Contents
+* [**Mythology**](https://github.com/roadnarrows-robotics/hekateros/wiki/Distributions#greek-mythology-theme)
+* [**Idas**](https://github.com/roadnarrows-robotics/hekateros/wiki/Distributions#idas)
+* [**Jasius**](https://github.com/roadnarrows-robotics/hekateros/wiki/Distributions#jasius)
 
 ## Greek Mythology Theme
 
-## Contents
+## Idas
+<table>
+<tr>
+<td rowspan="5">
+<img src="https:/github.com/roadnarrows-robotics/hekateros/wiki/images/ArtimisionZeusIdas256.png" alt="Idas" title="the little finger" />
+</td>
+<td>Branch</td><td>idas</td>
+</tr>
+<tr>
+<td>ROS</td><td>groovy</td>
+</tr>
+</table>
+
+## Jasius
