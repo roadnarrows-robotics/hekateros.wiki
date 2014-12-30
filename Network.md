@@ -7,7 +7,16 @@ Hekateros comes equipped with two network-ready interfaces:
 
 Hekateros also has Bluetooth and USB. Both can be configured, with work, as a network interface. Pero ¿por qué?
 
-# Configure Hekateros Networking
+## Contents
+* [**Background**](https://github.com/roadnarrows-robotics/hekateros/wiki/Network#-background)
+* [**Default Configuration**](https://github.com/roadnarrows-robotics/hekateros/wiki/Network#-default-configuration)
+* [**WiFi Managed**](https://github.com/roadnarrows-robotics/hekateros/wiki/Network#-configure-for-wifi-managed)
+* [**WiFi Ad Hoc**](https://github.com/roadnarrows-robotics/hekateros/wiki/Network#-configure-for-wifi-ad-hoc)
+* [**Ethernet P2P**](https://github.com/roadnarrows-robotics/hekateros/wiki/Network#-configure-for-ethernet-point-to-point)
+* [**Standalone**](https://github.com/roadnarrows-robotics/hekateros/wiki/Network#-configure-for-standalone)
+* [**Change Host Name**](https://github.com/roadnarrows-robotics/hekateros/wiki/Network#-change-host-name)
+
+## Background
 #### "Typical" Organization Network
 Although networks have many, often complex, configurations, the functional components depicted in the cartoon graphic below are typically present. The Hekateros default network configuration should allow plug-n-play within this network.
 ![Typical Network](https://github.com/roadnarrows-robotics/hekateros/wiki/images/NetworkTypical.png)
