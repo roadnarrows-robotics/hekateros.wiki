@@ -11,7 +11,7 @@ The Hekateros software spans both the Hekateros embedded target and the networke
 * Hekateros Embedded Target
 * Hekateros Networked Host Clients(s)
 
-# Software Installation and Update Guides
+# Installation and Update Guides
 * [**Target Update Guide**](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Target-Update-Guide)
 * [**Host Installation Guide**](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Host-Installation-Guide)
 * [**Host Update Guide**](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Host-Update-Guide)
