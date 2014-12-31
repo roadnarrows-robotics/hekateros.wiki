@@ -6,15 +6,15 @@
 <img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusAllFive256.png" alt="test" />
 </td>
 <td>
-Hekateros distributionss are managed by the _git_ branch facilities on
+Hekateros distributionss are managed by the <em>git</em> branch facilities on
 github.com.
-
+<br><br>
 After a target distribution is feature complete and stable,
 a release branch is created. Thereafter, only bug fixes will be applied
 to the branch until end-of-life. 
-
-The _**master**_ branch has major development activity and can be quite
-unstable. Using this branch is highly discouraged.
+<br><br>
+The <em><b>master</b></em> branch has major development activity and can be
+quite unstable. Using this branch is highly discouraged.
 </td>
 </tr>
 </table>
@@ -25,7 +25,6 @@ unstable. Using this branch is highly discouraged.
 * [**Jasius**](https://github.com/roadnarrows-robotics/hekateros/wiki/Distributions#jasius)
 
 ## Greek Mythology Theme
-![All Branches](https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusAllFive256.png)
 
 
 ## Idas
