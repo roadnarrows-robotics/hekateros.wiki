@@ -1,13 +1,14 @@
 # Hekateros Distributions
 
 ![All Branches](https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtimisionZeusAllFive256.png)
+![USB Console](https://github.com/roadnarrows-robotics/hekateros/wiki/images/HekaterosUSBConsoleAccess.png)
 
 Hekateros distributionss are managed by the _git_ branch facilities on
 github.com.
 
 After a target distribution is feature complete and stable,
-a release branch is created. Only bug fixes will be applied
-to that branch thereafter until end-of-life. 
+a release branch is created. Thereafter, only bug fixes will be applied
+to the branch until end-of-life. 
 
 The _**master**_ branch has major development activity and can be quite
 unstable. Using this branch is highly discouraged.
