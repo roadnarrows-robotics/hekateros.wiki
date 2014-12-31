@@ -18,9 +18,10 @@ sudo apt-get install rnr-hekateros-dev rnr-peripherals-dev
 ```
 
 ### &#9654; Step Three: Update the Hekateros ROS packages
+Do either substep 3.A or 3.B then Build.
 
 #### 3.A Same Distribution
-Update to latest sources:
+Update to latest sources.
 ``` bash
 cd /opt/hekateros_ros/src/peripherals
 git pull
@@ -41,7 +42,7 @@ git clone --branch <name> https://github.com/roadnarrows-robotics/peripherals
 git clone --branch <name> https://github.com/roadnarrows-robotics/hekateros
 ``` 
 See 
-[**Distribution Releases**](https://github.com/roadnarrows-robotics/hekateros/wiki/Distributions) for available release branch _name_s.
+[**Distribution Releases**](https://github.com/roadnarrows-robotics/hekateros/wiki/Distributions) for available release branch _names_.
 
 #### Build
 Build the Hekateros ROS packages:
