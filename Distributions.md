@@ -25,7 +25,16 @@ quite unstable. Using this branch is highly discouraged.
 * [**Jasius**](https://github.com/roadnarrows-robotics/hekateros/wiki/Distributions#jasius)
 
 ## Greek Mythology Theme
+The Hekateros robotic manipulator is named after the ancient god of the same
+name in Greek mythology.
+In that mythology, Hekateros was with the daimon, or spirit, of the
+hekateris - a rustic dance of quickly moving hands.
+Moreover, he became associated with the general skill and dexterity of hands. 
+He had ten children, five sons called the Dactys or Fingers and 
+five daughters called the Hekaterides or Moving Hands.
 
+In the spirit of hekateris, the first five distributions will be named after
+the Dactyls, starting from the little finger and ending with the thumb.
 
 ## Idas
 The little finger.
