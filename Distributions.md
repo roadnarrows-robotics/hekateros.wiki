@@ -1,7 +1,5 @@
 # Hekateros Distributions
 
-![All Branches](https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusAllFive256.png)
-
 Hekateros distributionss are managed by the _git_ branch facilities on
 github.com.
 
@@ -18,6 +16,8 @@ unstable. Using this branch is highly discouraged.
 * [**Jasius**](https://github.com/roadnarrows-robotics/hekateros/wiki/Distributions#jasius)
 
 ## Greek Mythology Theme
+![All Branches](https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusAllFive256.png)
+
 
 ## Idas
 The little finger.
@@ -26,19 +26,24 @@ The virtual mic on a hand phone.
 The finger used by Dr. Evil and Mini-Me in their characteristic evil pose. 
 January.
 
-### Synopsis
+### Prerequisites
 <table>
 <tr>
-<td rowspan="6">
-<img src="https:/github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusIdas256.png" alt="Idas" title="the little finger" />
-</td>
-<td>Branch</td><td>idas</td>
+  <td rowspan="6">
+  <img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusIdas256.png" alt="Idas" title="the little finger" />
+  </td>
+  <td>Branch</td><td>idas</td>
 </tr>
 <tr><td>ROS</td><td>groovy</td></tr>
-<tr><td>Host</td><td>Ubuntu 12.04 x86_64</td></tr>
+<tr><td>Host</td><td>Ubuntu 12.04 64-bit</td></tr>
 <tr><td>Target</td><td>Linaro OMAP Arm 32-bit</td></tr>
-<tr><td>libhekateros.so</td><td>3.1.0</td></tr>
-<tr><td>libDynamixel.so</td><td>2.3.0</td></tr>
+<tr><td>Key Packages</td>
+  <td>
+  <ul><li>rnr-dynamixel-dev 2.3.0+</li><li>rnr-hekateros-dev 3.1.0+</li></ul>
+  </td>
+</tr>
 </table>
+
+### Description
 
 ## Jasius
