@@ -1,7 +1,6 @@
 # Hekateros Distributions
 
-![All Branches](https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtimisionZeusAllFive256.png)
-![USB Console](https://github.com/roadnarrows-robotics/hekateros/wiki/images/HekaterosUSBConsoleAccess.png)
+![All Branches](https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusAllFive256.png)
 
 Hekateros distributionss are managed by the _git_ branch facilities on
 github.com.
@@ -31,7 +30,7 @@ January.
 <table>
 <tr>
 <td rowspan="6">
-<img src="https:/github.com/roadnarrows-robotics/hekateros/wiki/images/ArtimisionZeusIdas256.png" alt="Idas" title="the little finger" />
+<img src="https:/github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusIdas256.png" alt="Idas" title="the little finger" />
 </td>
 <td>Branch</td><td>idas</td>
 </tr>
