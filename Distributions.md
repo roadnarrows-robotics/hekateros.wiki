@@ -30,12 +30,18 @@ name in Greek mythology.
 In that mythology, Hekateros was the daimon, or spirit, of the
 hekateris - a rustic dance of quickly moving hands.
 As his myth story evovled, he perhaps became associated with the
-dexterity of hands in general skills other than dance.
+dexterity of hands in skills other than dance.
 He had ten children, five sons called the Dactys or Fingers and 
 five daughters called the Hekaterides or Moving Hands.
 
 In the spirit of the hekateris, the first five distributions will be named after
 the Dactyls, starting from the little finger and ending with the thumb.
+
+The iconic distribution images have been graphically altered from an image of
+the Artemision Bronze (ca. 480–300 BCE) of ancient Greece.
+It is unclear whether the statue was a
+depiction of Zeus holding a lightning bolt or of Poseidon holding a trident.
+The item remains missing. I chose to embelish Zeus with lightning bolt.
 
 ## Idas
 The little finger.
@@ -55,7 +61,7 @@ January.
 <tr><td>ROS</td><td>groovy</td></tr>
 <tr><td>Host</td><td>Ubuntu 12.04 64-bit</td></tr>
 <tr><td>Target</td><td>Linaro OMAP Arm 32-bit</td></tr>
-<tr><td>Key Packages</td>
+<tr><td>RN Key Packages</td>
   <td>
   <ul>
     <li>rnr-peripherals-dev 1.2.3+</li>
@@ -78,5 +84,14 @@ the focus of development for this distribution. Features:
 * _**xbox_360**_ ROS node.
 * Boot-up scripts.
 * Simple utilities.
+* Basic MoveIt! support.
+* GStreamer camera support.
 
 ## Jasius
+The next distribution release. Planned features:
+* ROS Indigo
+* Ubuntu 14.04 64-bit host support.
+* New Arm multi-core target processor.
+* Faster real-time performance.
+* Integrated vision processing.
+* Several TBD applications.
