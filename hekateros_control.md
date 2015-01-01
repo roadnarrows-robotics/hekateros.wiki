@@ -1,4 +1,5 @@
 ## Node Summary
+  -----                   |  -----
 | **Meta Package:**       | hekateros         |
 | **Package:**            | hekateros_control |
 | **Node:**               | hekateros_control |
