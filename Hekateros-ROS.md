@@ -1,11 +1,18 @@
-## Introduction
+## Contents
+* [**Overview**](https://github.com/roadnarrows-robotics/hekateros/wiki/hekateros_control)
+* [**hekateros_control**](https://github.com/roadnarrows-robotics/hekateros/wiki/hekateros_control)
+* [**hek_panel**](https://github.com/roadnarrows-robotics/hekateros/wiki/hek_panel)
+* [**hek_teleop**](https://github.com/roadnarrows-robotics/hekateros/wiki/hek_teleop)
+* [**xbox_360**](https://github.com/roadnarrows-robotics/hekateros/wiki/xbox_360)
+
+# Overview
 Hekateros is a ROS operated robot. It conforms to ROS Industrial as much as possible and supports the **MoveIt!** and **image_pipeline** ROS package stacks.
 The Hekateros ROS packages provide a variety of features for the Hekateros 4DOF and 5DOF robotic manipulators, including: a hardware control package, universal robot description files ( URDF ) for use in simulation, and semantic robot description files ( SRDF ) for integration with MoveIt! (the ROS motion planning suite), as well as a number of example roslaunch (.launch) files to help you get started.
 
-### Philosophy
+## Philosophy
 The Hekateros is optimized for educators to teach robotic fundamentals and for researchers and developers to  build customize applications. Therefore, the Hekateros ROS packages are open source. However, this does require more manual steps for system updates and a good understanding of build systems. See [**Installation Guide**](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Installation-Guide) for more details.
 
-### Contact
+## Contact
 If you have any requests for additional features or bug-fixes, feel free to use the github issue tracking system, or contact the package maintainer directly.
 
 ## ROS
@@ -15,31 +22,28 @@ See [**ros.org**](http://www.ros.org/) for complete ROS documentation and list o
 
 The Hekateros comes pre-installed with many ROS packages along with Hekateros specific ROS packages.
 
-#### ROS Releases Supported
-* Groovy Galapagos
+### Supported ROS Releases 
+* Groovy Galapagos for [Idas](https://github.com/roadnarrows-robotics/hekateros/wiki/Distributions#idas)
+* Indigo Igloo for [Jasius](https://github.com/roadnarrows-robotics/hekateros/wiki/Distributions#jasius) (in development)
 
-## Hekateros ROS Packages
+# Hekateros ROS Packages
 The RoadNarrows developed ROS packages specific to Hekateros are open source. Use the _git_ facilities to retrieve the source into your catkin workspace. On target, the source directory tree (for hosts, the workspace root directory is different):
 ```bash
 /opt/hekateros_ros/         # workspace root
   src/                      # source directory
     hekateros/              # RN Hekateros packages
       hekateros/            # meta-package to tie all the Hekateros ROS packages together
+      hekateros_apps/       # application for demos (future)
       hekateros_control/    # core control package provides ROS Industrial compliant Hekateros interfaces
-      hekateros_desc/       # robot description files live.
+      hekateros_desc/       # robot physical description stl and urdf files.
       hekateros_launch/     # a collection of ROS launch files to make building hekateros ROS applications easy
-      hek_moveit_4dof/      # (under development) a hekateros MoveIt! configuration package for 4DOF models.
-      hek_moveit_5dof/      # (under development) a hekateros MoveIt! configuration package for 5DOF models
-      hekateros_rosbridge/  # web interface to Hekateros
+      hekateros_moveit/     # Hekateros MoveIt! configuration and launch files
+      hekateros_rosbridge/  # web interface to Hekateros (future)
     industrial_core/        # as-is ROS Industrial packages
     peripherals/            # RN peripheral packages
 ```
 
 ## Hekateros Core ROS Nodes
-* [**hekateros_control**](https://github.com/roadnarrows-robotics/hekateros/wiki/hekateros_control)
-* [**hek_panel**](https://github.com/roadnarrows-robotics/hekateros/wiki/hek_panel)
-* [**hek_teleop**](https://github.com/roadnarrows-robotics/hekateros/wiki/hek_teleop)
-* [**xbox_360**](https://github.com/roadnarrows-robotics/hekateros/wiki/xbox_360)
 
 ### Screen Shots
 #### Node Graph: hekateros_control
