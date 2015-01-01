@@ -1,12 +1,14 @@
 ## Node Summary
-* **Meta Package:** hekateros
-* **Package:** hekateros_control
-* **Node:** hek_teleop
-* **Platforms:** Target, Host
-* **Maintainer status:** maintained
-* **Maintainer:** RoadNarrows
-* **Author:** Robin Knight
-* **License:** MIT
+  Datum                 |  Value
+  :-----                |  :-----
+**Meta Package:**       | hekateros
+**Package:**            | hekateros_control
+**Node:**               | hek_teleop
+**Platforms:**          | target, host
+**Maintainer Status:**  | maintained
+**Maintainer:**         | RoadNarrows
+**Author:**             | Robin Knight
+**License:**            | MIT
 
 ## Overview
 The **_hek_teleop_** ROS node provides teleoperation of the Hekateros. The node sits between the Human Interface Device (HID) node and the **_hekateros_control_** node. It translates HID actions into Hekateros movements and operations. 
@@ -36,3 +38,4 @@ Depending on HID capabilities, **_hek_teleop_** supports:
 <tr><td>--logfile=<em>file</em></td><td>Log RoadNarrows logging to file. <b>TODO:</b> integrate with ROS logging.</td></tr>
 <tr><td>--help</td><td>Print help.</td></tr>
 </table>
+

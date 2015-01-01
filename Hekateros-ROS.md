@@ -1,12 +1,14 @@
 ## Contents
 * [**Overview**](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-ROS#overview)
-* [**Hekateros ROS Packages**](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-ROS#hekateros_ros_packages)
- * [**Hekateros Core ROS Nodes**](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-ROS#hekateros_core_ros_nodes)
+* [**Hekateros ROS Packages**](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-ROS#hekateros-ros-packages)
+ * [**Hekateros Core ROS Nodes**](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-ROS#hekateros-core-ros-nodes)
  * [**hekateros_control**](https://github.com/roadnarrows-robotics/hekateros/wiki/hekateros_control)
  * [**hek_panel**](https://github.com/roadnarrows-robotics/hekateros/wiki/hek_panel)
  * [**hek_teleop**](https://github.com/roadnarrows-robotics/hekateros/wiki/hek_teleop)
  * [**xbox_360**](https://github.com/roadnarrows-robotics/hekateros/wiki/xbox_360)
-* [**Hekateros ROS Scripts**](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-ROS#hekateros_ros_scripts)
+* [**Hekateros ROS Scripts**](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-ROS#hekateros-ros-scripts)
+ * [**calibrate**](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-ROS#calibrate)
+ * [**reload_config**](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-ROS#reload_config)
 
 # Overview
 Hekateros is a ROS operated robot. It conforms to ROS Industrial as much as
@@ -104,4 +106,47 @@ The **_xbox_360_** ROS node provides ROS interfaces to Xbox360 game controllers.
 
 # Hekateros ROS Scripts
 ## calibrate
+### Node Summary
+  Datum                 |  Value
+  :-----                |  :-----
+**Meta Package:**       | hekateros
+**Package:**            | hekateros_control
+**Node:**               | calibrate
+**Platforms:**          | target, host
+**Maintainer Status:**  | maintained
+**Maintainer:**         | RoadNarrows
+**Author:**             | Robin Knight
+**License:**            | MIT
+
+### Description
+ROS node script to initiate Hekateros calibration via the command-line or a 
+shell script.
+
+### Usage
+```bash
+$ rosrun hekateros_control calibrate
+```
+
 ## reload_config
+### Node Summary
+  Datum                 |  Value
+  :-----                |  :-----
+**Meta Package:**       | hekateros
+**Package:**            | hekateros_control
+**Node:**               | reload_config
+**Platforms:**          | target, host
+**Maintainer Status:**  | maintained
+**Maintainer:**         | RoadNarrows
+**Author:**             | Robin Knight
+**License:**            | MIT
+
+### Description
+ROS node script to force the running _**hekateros_control**_ to reload tuning
+parameter configuration.
+See [Tuning](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning)
+for tuning parameter details.
+
+### Usage
+```bash
+$ rosrun hekateros_control reload_config
+```

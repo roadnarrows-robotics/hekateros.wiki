@@ -1,12 +1,14 @@
 ## Node Summary
-* **Meta Package:** peripherals
-* **Package:** hid
-* **Node:** xbox_360
-* **Platforms:** Target, Host
-* **Maintainer status:** maintained
-* **Maintainer:** RoadNarrows
-* **Author:** Robin Knight
-* **License:** MIT
+  Datum                 |  Value
+  :-----                |  :-----
+**Meta Package:**       | peripherals
+**Package:**            | hid
+**Node:**               | xbox_360
+**Platforms:**          | target, host
+**Maintainer Status:**  | maintained
+**Maintainer:**         | RoadNarrows
+**Author:**             | Robin Knight
+**License:**            | MIT
 
 ## Overview
 The **_xbox_360_** ROS node provides ROS interfaces to Xbox360 game controllers.

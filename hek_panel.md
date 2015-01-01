@@ -1,12 +1,14 @@
 ## Node Summary
-* **Meta Package:** hekateros
-* **Package:** hekateros_control
-* **Node:** hek_panel
-* **Platforms:** Host
-* **Maintainer status:** maintained
-* **Maintainer:** RoadNarrows
-* **Author:** Robin Knight
-* **License:** MIT
+  Datum                 |  Value
+  :-----                |  :-----
+**Meta Package:**       | hekateros
+**Package:**            | hekateros_control
+**Node:**               | hek_panel
+**Platforms:**          | host
+**Maintainer Status:**  | maintained
+**Maintainer:**         | RoadNarrows
+**Author:**             | Robin Knight
+**License:**            | MIT
 
 ## Overview
 The **_hek_panel_** ROS node presents a graphical user interface to the user of the connected Hekateros. The user can:
