@@ -1,11 +1,10 @@
 ## Node Summary
-  A                 |  B
   -----                 |  -----
 **Meta Package:**       | hekateros
 **Package:**            | hekateros_control
 **Node:**               | hekateros_control
 **Platforms:**          | Target
-**Maintainer status:**  | maintained
+**Maintainer Status:**  | maintained
 **Maintainer:**         | RoadNarrows
 **Author:**             | Robin Knight
 **License:**            | MIT
