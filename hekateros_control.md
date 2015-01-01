@@ -1,9 +1,10 @@
 ## Node Summary
+  Datum                 |  Value
   -----                 |  -----
 **Meta Package:**       | hekateros
 **Package:**            | hekateros_control
 **Node:**               | hekateros_control
-**Platforms:**          | Target
+**Platforms:**          | target
 **Maintainer Status:**  | maintained
 **Maintainer:**         | RoadNarrows
 **Author:**             | Robin Knight
