@@ -1,12 +1,12 @@
 ## Contents
 * [**Overview**](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-ROS#overview)
 * [**Hekateros ROS Packages**](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-ROS#hekateros_ros_packages)
- * [**Hekateros Core ROS Nodes Packages**](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-ROS#hekateros_core_ros_nodes)
+ * [**Hekateros Core ROS Nodes**](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-ROS#hekateros_core_ros_nodes)
  * [**hekateros_control**](https://github.com/roadnarrows-robotics/hekateros/wiki/hekateros_control)
  * [**hek_panel**](https://github.com/roadnarrows-robotics/hekateros/wiki/hek_panel)
  * [**hek_teleop**](https://github.com/roadnarrows-robotics/hekateros/wiki/hek_teleop)
  * [**xbox_360**](https://github.com/roadnarrows-robotics/hekateros/wiki/xbox_360)
- * [**Hekateros ROS Scripts**](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-ROS#hekateros_ros_scripts)
+* [**Hekateros ROS Scripts**](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-ROS#hekateros_ros_scripts)
 
 # Overview
 Hekateros is a ROS operated robot. It conforms to ROS Industrial as much as
@@ -80,15 +80,28 @@ is different):
 The core Hekateros ROS interface is provided by a single ROS node -
 **_hekateros_control_**. It is the Main Man.
 All things robotic flow enlightened from here.
+
 [**man page**](https://github.com/roadnarrows-robotics/hekateros/wiki/hekateros_control)
 
 ## hek_panel
+The **_hek_panel_** ROS node presents a graphical user interface to the user of
+the connected Hekateros.
+
 [**man page**](https://github.com/roadnarrows-robotics/hekateros/wiki/hek_panel)
 
 ## hek_teleop
+The **_hek_teleop_** ROS node provides teleoperation of the Hekateros.
+The node sits between the Human Interface Device (HID) node and the
+**_hekateros_control_** node. It translates HID actions into Hekateros
+movements and operations. 
+
 [**man page**](https://github.com/roadnarrows-robotics/hekateros/wiki/hek_teleop)
 
 ## xbox_360
+The **_xbox_360_** ROS node provides ROS interfaces to Xbox360 game controllers.
+
 [**man page**](https://github.com/roadnarrows-robotics/hekateros/wiki/xbox_360)
 
-## Hekateros ROS Scripts
+# Hekateros ROS Scripts
+## calibrate
+## reload_config
