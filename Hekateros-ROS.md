@@ -1,12 +1,12 @@
 ## Contents
 * [**Overview**](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-ROS#overview)
 * [**Hekateros ROS Packages**](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-ROS#hekateros-ros-packages)
- * [**Hekateros Core ROS Nodes**](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-ROS#hekateros-core-ros-nodes)
+ * [**Graphs**](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-ROS#graphs)
  * [**hekateros_control**](https://github.com/roadnarrows-robotics/hekateros/wiki/hekateros_control)
  * [**hek_panel**](https://github.com/roadnarrows-robotics/hekateros/wiki/hek_panel)
  * [**hek_teleop**](https://github.com/roadnarrows-robotics/hekateros/wiki/hek_teleop)
  * [**xbox_360**](https://github.com/roadnarrows-robotics/hekateros/wiki/xbox_360)
-* [**Hekateros ROS Scripts**](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-ROS#hekateros-ros-scripts)
+* [**Utility Scripts**](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-ROS#utility-scripts)
  * [**calibrate**](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-ROS#calibrate)
  * [**reload_config**](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-ROS#reload_config)
 
@@ -65,15 +65,13 @@ is different):
     peripherals/            # RN peripheral packages
 ```
 
-## Hekateros Core ROS Nodes
-
-### Screen Shots
-#### Node Graph: hekateros_control
+## Graphs
+### Node Graph: hekateros_control
 ![Node Graph of hekateros_control](https://github.com/roadnarrows-robotics/hekateros/wiki/images/rqt_graph_hek_control.png)
 
 [Enlarge](https://github.com/roadnarrows-robotics/hekateros/wiki/images/rqt_graph_hek_control.png)
 
-#### Node Graph: hekateros_control, hek_panel, xbox_360, hek_teleop
+### Node Graph: hekateros_control, hek_panel, xbox_360, hek_teleop
 ![Node Graph: hekateros_control, hek_panel, xbox_360, hek_teleop](https://github.com/roadnarrows-robotics/hekateros/wiki/images/rqt_graph_hek_control_panel_teleop.png)
 
 [Enlarge](https://github.com/roadnarrows-robotics/hekateros/wiki/images/rqt_graph_hek_control_panel_teleop.png)
@@ -104,9 +102,9 @@ The **_xbox_360_** ROS node provides ROS interfaces to Xbox360 game controllers.
 
 [**man page**](https://github.com/roadnarrows-robotics/hekateros/wiki/xbox_360)
 
-# Hekateros ROS Scripts
-## calibrate
-### Node Summary
+## Utility Scripts
+### calibrate
+#### Node Summary
   Datum                 |  Value
   :-----                |  :-----
 **Meta Package:**       | hekateros
@@ -118,17 +116,17 @@ The **_xbox_360_** ROS node provides ROS interfaces to Xbox360 game controllers.
 **Author:**             | Robin Knight
 **License:**            | MIT
 
-### Description
+#### Description
 ROS node script to initiate Hekateros calibration via the command-line or a 
 shell script.
 
-### Usage
+#### Usage
 ```bash
 $ rosrun hekateros_control calibrate
 ```
 
-## reload_config
-### Node Summary
+### reload_config
+#### Node Summary
   Datum                 |  Value
   :-----                |  :-----
 **Meta Package:**       | hekateros
@@ -140,13 +138,13 @@ $ rosrun hekateros_control calibrate
 **Author:**             | Robin Knight
 **License:**            | MIT
 
-### Description
+#### Description
 ROS node script to force the running _**hekateros_control**_ to reload tuning
 parameter configuration.
 See [Tuning](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning)
 for tuning parameter details.
 
-### Usage
+#### Usage
 ```bash
 $ rosrun hekateros_control reload_config
 ```
