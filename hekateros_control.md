@@ -1,13 +1,14 @@
 ## Node Summary
-  -----                   |  -----
-| **Meta Package:**       | hekateros         |
-| **Package:**            | hekateros_control |
-| **Node:**               | hekateros_control |
-| **Platforms:**          | Target            |
-| **Maintainer status:**  | maintained        |
-| **Maintainer:**         | RoadNarrows       |
-| **Author:**             | Robin Knight      |
-| **License:**            | MIT               |
+  A                 |  B
+  -----                 |  -----
+**Meta Package:**       | hekateros
+**Package:**            | hekateros_control
+**Node:**               | hekateros_control
+**Platforms:**          | Target
+**Maintainer status:**  | maintained
+**Maintainer:**         | RoadNarrows
+**Author:**             | Robin Knight
+**License:**            | MIT
 
 ## Overview
 The core Hekateros ROS interface is provided by a single ROS node - **_hekateros_control_**. It is the Main Man. All things robotic flow enlightened from here.
