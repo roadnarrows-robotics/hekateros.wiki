@@ -10,17 +10,39 @@ sudo apt-get install rnr-hekateros-dev rnr-peripherals-dev
 ```
 
 ### &#9654; Step Two: Installing the Hekateros ROS packages
+Do either substep 3.A or 3.B then 3.C.
 
-Update to latest source:
+**&#8658; Note:**
+The host distribution branch must match the target distribution.
+
+#### &#10143; 3.A Same Distribution
+Update to latest sources.
 ``` bash
-cd ~/catkin_rnr/src/peripherals
+cd /opt/hekateros_ros/src/peripherals
 git pull
-cd ~/catkin_rnr/src/hekateros
+cd /opt/hekateros_ros/src/hekateros
 git pull
 ```
 
+#### &#10143; 3.B New Distribution
+Use `git status` to see which branch a source package is cloned from.
+
+The best way to move to a new branch is to delete the old source packages,
+then clone from the GitHub repository. For Idas distribution:
+``` bash
+cd /opt/hekateros_ros/src
+rm -fr peripherals
+rm -fr hekateros
+git clone https://github.com/roadnarrows-robotics/peripherals --branch idas
+git clone https://github.com/roadnarrows-robotics/hekateros --branch idas
+``` 
+See 
+[**Distribution Releases**](https://github.com/roadnarrows-robotics/hekateros/wiki/Distributions) for available release branches.
+
+#### &#10143; 3.C Build
 Build the Hekateros ROS packages:
 ``` bash
-cd ~/catkin_rnr
+cd /opt/hekateros_ros
+rm -fr build/ devel/  # clean any state
 catkin_make
 ```

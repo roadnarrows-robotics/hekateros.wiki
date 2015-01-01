@@ -107,8 +107,8 @@ catkin_init_workspace
 
 Clone the required ROS packages inside the catkin_rnr/src directory
 ``` bash
-git clone http://github.com/roadnarrows-robotics/hekateros
-git clone http://github.com/roadnarrows-robotics/peripherals
+git clone http://github.com/roadnarrows-robotics/hekateros --branch idas
+git clone http://github.com/roadnarrows-robotics/peripherals --branch idas
 git clone https://github.com/ros-industrial/industrial_core --branch groovy-devel
 ```
 
