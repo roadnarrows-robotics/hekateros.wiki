@@ -1,6 +1,6 @@
 ## Node Summary
   Datum                 |  Value
-  -----                 |  -----
+  :-----                |  :-----
 **Meta Package:**       | hekateros
 **Package:**            | hekateros_control
 **Node:**               | hekateros_control
