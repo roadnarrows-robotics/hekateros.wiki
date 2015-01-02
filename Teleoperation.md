@@ -22,7 +22,7 @@ Press the mapped **Pause** button to pause teleoperation. The Hekateros will tra
 Press the mapped **Start** button on the HID to begin or resume teleoperations. The Hekateros will transition to the Manual Robot Mode. Movement buttons are live. Be aware.
 
 **&#8658; Note:**
-Calibration is required prior to full control of the Hekateros teleopations.
+Calibration is required prior to full teleoperation control of the Hekateros.
 
 ### Control Modes
 The HID has three teleoperation control modes. When transitioning from pause
@@ -33,11 +33,12 @@ arm's operation state, either:
 Pressing the mapped **Mode** button toggles through the supported calibrated
 teleoperation modes.
 Supported control modes:
+
 Mode | Arm State | Enter Method | Description
 ---- | --------- | ------------ | -----------
-First-Person Control | Calibrated | **Mode** button | Teleop control from the perspective of the end-effector tool zero point.
-Individual Joint Control | Calibrated | **Mode** button | Teleop control of the individual joints.
-Calibration Control | Uncalibrated | auto-detect | Calibration, freeze, and release operations.
+First-Person Control | calibrated | **Mode** button | Teleop control from the perspective of the end-effector tool zero point.
+Individual Joint Control | calibrated | **Mode** button | Teleop control of the individual joints.
+Calibration Control | uncalibrated | auto-detect | Calibration, freeze, and release operations.
 
 ### ROS
 Hekateros teleoperation is ROSified. That means that all processes involved in teleoperation are ROS nodes. The nodes are the HID-specific node, **_hek_teleop_**, and **_hekateros_control_**. Their connectivity are illustrated below:
@@ -69,7 +70,6 @@ After a fixed time of unuse, the gamepad will autonomously go into sleep mode. T
 * **Start/Resume** - Start button
 * **Mode** - center Master button
 
-
 ## First-Person Control Mode
 The First-Person Mode offers control from the perspective of the end-effector camera (similar to that of a first-person video game). The shoulder, elbow, and wrist pitch joints are coupled to a single joy stick motion. Changing the wrist pitch creates a new imaginary path in Shoulder-Elbow-Wrist plane to follow.
 
@@ -89,8 +89,8 @@ The Calibration Mode is auto-detected. If Hekateros' operational state is
 uncalibrated, then transitioning from **Pause** to the Manual Robot Mode by
 pressing the **Start** button, the Calibration control mode is automatically
 entered.
-Likewise, during active teleoperation, if the arm becomes uncalibrated, the
-Calibration mode is automatically entered.
+Likewise, during active teleoperation, if the arm becomes uncalibrated, an 
+automatic transition to the Calibration Mode will occur.
 
 ![xbox360 calibration mode](https://github.com/roadnarrows-robotics/hekateros/wiki/images/HekaterosControllerInCalibrate_1.3.png)
 
@@ -120,7 +120,7 @@ Gamepad<br>Button | Control<br>Mode | Mapped<br>Function | Description
 **Y** | C | Calibration | Start calibration sequence.
 **B** | aLL | EStop | Emergency stop arm; Requires double click.
 **X** | FP,J | Parked Position | Move to parked canned position.
-**X** | C | Release | Release the arm. All motor become undriven.
+**X** | C | Release | Release the arm. All motors become undriven.
 **A** | FP,J | Balanced Position | Move to balanced canned position.
 **A** | C | Freeze | Freeze the arm at the current location.
 **Right Joy Y** | FP,J | Wrist Pitch | Move wrist pitch in +/- direction.
@@ -128,7 +128,7 @@ Gamepad<br>Button | Control<br>Mode | Mapped<br>Function | Description
 **Right Joy Click** | FP,J | Fine Tune | Toggle between coarse and fine movement teleoperation.
 
 **&#8658; Note:**
- Modes are: all = all modes, FP = First-Person, J = Individual Joint C = Calibration
+ Modes are: all = all modes, FP = First-Person, J = Individual Joint, C = Calibration
 
 ## LED Patterns
 <table>
