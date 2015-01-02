@@ -34,11 +34,11 @@ Pressing the mapped **Mode** button toggles through the supported calibrated
 teleoperation modes.
 Supported control modes:
 
-Mode | Arm State | Enter Method | Description
----- | --------- | ------------ | -----------
-First-Person Control | calibrated | **Mode** button | Teleop control from the perspective of the end-effector tool zero point.
-Individual Joint Control | calibrated | **Mode** button | Teleop control of the individual joints.
-Calibration Control | uncalibrated | auto-detect | Calibration, freeze, and release operations.
+Control Mode | Arm State | Transition | Description
+------------ | --------- | ------------ | -----------
+First-Person | calibrated | **Mode** button | Teleop control from the perspective of the end-effector tool zero point.
+Individual Joint | calibrated | **Mode** button | Teleop control of the individual joints.
+Calibration | uncalibrated | auto-detect | Calibrate, freeze, and release operations.
 
 ### ROS
 Hekateros teleoperation is ROSified. That means that all processes involved in teleoperation are ROS nodes. The nodes are the HID-specific node, **_hek_teleop_**, and **_hekateros_control_**. Their connectivity are illustrated below:
