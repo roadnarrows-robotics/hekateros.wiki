@@ -70,6 +70,11 @@ Calibration holds along as the <b><em>hekateros_control</em></b> ROS node runs. 
 </td></tr>
 </table>
 
+## Methods
+There are three way to initiate calibration:
+* The _**calibrate**_ ROS script. (See [calibrate](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-ROS#calibrate).)
+* Through the teleoperation input device. (See [teleoperation](https://github.com/roadnarrows-robotics/hekateros/wiki/Teleoperation).)
+* By the _**hek_panel**_ ROS GUI. (See [hek_panel](https://github.com/roadnarrows-robotics/hekateros/wiki/hek_panel).)
 
 ## Hekateros Panel
 From the graphical user interface presented by the **_hek_panel_** ROS node:
