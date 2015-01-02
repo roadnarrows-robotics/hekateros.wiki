@@ -158,7 +158,7 @@ Gamepad<br>Button | Control<br>Mode | Mapped<br>Function | Description
   <td>Individual Joint Control Mode: Shoulder selected.</td>
 </tr>
 <tr>
-  <td><img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/xboxleds_calibrate.png" alt="leds_joint_calibrate" width="64" width="64" /></td>
+  <td><img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/xboxleds_calibrate.gif" alt="leds_joint_calibrate" width="64" width="64" /></td>
   <td>Calibration Control Mode.</td>
 </tr>
 </table>
