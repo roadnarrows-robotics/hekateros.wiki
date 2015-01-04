@@ -43,19 +43,28 @@ Then the move is initiated.
 The final endpoint fully uses the joint PIDs with its close tolerances to
 terminate the trajectory.
 
-The following graph illustrates a trajectory.
+## Trajectory
+The concepts of a trajectory can be visualized in the following graph. Each
+waypoint is specified by position and velocity vectors P<sup>i</sup> and 
+V<sup>i</sup> respectively. Hekateros is sequence through the set of waypoints.
+Note that the time **t** steps t<sub>k<\sub> depend on the distance and velocity
+to the next waypoint, and so, are variable in length.
+
 ![Trajectory Path](https://github.com/roadnarrows-robotics/hekateros/wiki/images/graph_traj_space.png)
 
-![Trajectory](https://github.com/roadnarrows-robotics/hekateros/wiki/images/graph_traj_mat.png)
 The trajectory as defined as a 2-tuple of matrices.
 
-![P](https://github.com/roadnarrows-robotics/hekateros/wiki/images/eq_pos_i_vec.png)
+![Trajectory](https://github.com/roadnarrows-robotics/hekateros/wiki/images/eq_traj_mat.png)
+
 The i<sup>th</sup> waypoint position vector **P<sub>i</sub>**
 with p<sub>i,j</sub> the position of joint j in radians.
 
-![V](https://github.com/roadnarrows-robotics/hekateros/wiki/images/eq_vel_i_vec.png)
+![P](https://github.com/roadnarrows-robotics/hekateros/wiki/images/eq_pos_i_vec.png)
+
 The i<sup>th</sup> waypoint velocity vector **V<sub>i</sub>**
 with v<sub>i,j</sub> the velocity of joint j in radians/second.
+
+![V](https://github.com/roadnarrows-robotics/hekateros/wiki/images/eq_vel_i_vec.png)
 
 ![dist](https://github.com/roadnarrows-robotics/hekateros/wiki/images/eq_wp_dist.png)
 
