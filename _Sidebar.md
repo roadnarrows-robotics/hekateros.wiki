@@ -8,6 +8,7 @@
 * [**Calibration**](https://github.com/roadnarrows-robotics/hekateros/wiki/Calibration)
 * [**Teleoperation**](https://github.com/roadnarrows-robotics/hekateros/wiki/Teleoperation)
 * [**Tuning**](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning)
+* [**Trajectory**](https://github.com/roadnarrows-robotics/hekateros/wiki/Trajectory)
 * [**Hekateros ROS**](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-ROS)
 * [**Applications**](https://github.com/roadnarrows-robotics/hekateros/wiki/Applications)
 * [**Reference**](https://github.com/roadnarrows-robotics/hekateros/wiki/Reference)
