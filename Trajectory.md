@@ -46,20 +46,18 @@ terminate the trajectory.
 The following graph illustrates a trajectory.
 ![Trajectory Path](https://github.com/roadnarrows-robotics/hekateros/wiki/images/graph_traj_space.png)
 
-with:
-
-Eq. 1 !![Trajectory](https://github.com/roadnarrows-robotics/hekateros/wiki/images/graph_traj_space.png)
+![Trajectory](https://github.com/roadnarrows-robotics/hekateros/wiki/images/graph_traj_mat.png)
 The trajectory as defined as a 2-tuple of matrices.
 
-### Eq. 2. !![P](https://github.com/roadnarrows-robotics/hekateros/wiki/images/eq_pos_i_vec.png)
+![P](https://github.com/roadnarrows-robotics/hekateros/wiki/images/eq_pos_i_vec.png)
 The i<sup>th</sup> waypoint position vector **P<sub>i</sub>**
 with p<sub>i,j</sub> the position of joint j in radians.
 
-### Eq. 3. !![V](https://github.com/roadnarrows-robotics/hekateros/wiki/images/eq_vel_i_vec.png)
+![V](https://github.com/roadnarrows-robotics/hekateros/wiki/images/eq_vel_i_vec.png)
 The i<sup>th</sup> waypoint velocity vector **V<sub>i</sub>**
 with v<sub>i,j</sub> the velocity of joint j in radians/second.
 
-### Eq. 4. !![dist](https://github.com/roadnarrows-robotics/hekateros/wiki/images/eq_wp_dist.png)
+![dist](https://github.com/roadnarrows-robotics/hekateros/wiki/images/eq_wp_dist.png)
 
 ## What is a traj
 A trajectry
