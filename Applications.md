@@ -1,13 +1,12 @@
 A compendium of specific applications and demos for the Hekateros. 
 As more applications are created, links will be added. 
 ## Contents
-[MoveIt!](https://github.com/roadnarrows-robotics/hekateros/wiki/Applications#moveit!)
+* [MoveIt!](https://github.com/roadnarrows-robotics/hekateros/wiki/Applications#moveit)
 
 # MoveIt!
 ROS MoveIt! signature inverse kinematics and visualizers.
 
-### Platforms
-host
+**Platforms:** host
 
 ## Usage
 ```bash
