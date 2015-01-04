@@ -43,10 +43,11 @@ Then the move is initiated.
 The final endpoint fully uses the joint PIDs with its close tolerances to
 terminate the trajectory.
 
-## Trajectory
+## The Trajectory
 The concepts of a trajectory can be visualized in the following graph. Each
-waypoint is specified by position and velocity vectors P<sup>i</sup> and 
-V<sup>i</sup> respectively. Hekateros is sequence through the set of waypoints.
+waypoint is specified by position and velocity vectors P<sub>i</sub> and 
+V<sub>i</sub> respectively. Hekateros is sequenced through the set of waypoints
+from i=1 to m.
 Note that the time **t** steps t<sub>k</sub> depend on the distance and velocity
 to the next waypoint, and so, are variable in length.
 
@@ -66,19 +67,10 @@ v<sub>i,j</sub> specifying the velocity of joint j in radians/second.
 
 ![V](https://github.com/roadnarrows-robotics/hekateros/wiki/images/eq_vel_i_vec.png)
 
-The rule to deterimine if target waypoint has been reached is defined by the
+The rule to deterimine if the target waypoint has been reached is defined by the
 distance of that waypoint from the current position **P<sub>cur</sub>** of the
 Hekateros.
 
 ![dist](https://github.com/roadnarrows-robotics/hekateros/wiki/images/eq_wp_dist.png)
 
-## What is a traj
-A trajectry
-moveIt! dense set of waypoints.
-
-diagram P vs T
-diagram P with epsilon vs T
-
-# Norms
-
-# Epsilon
+Both _epsilon_ and the _norm_ are defined in [Tuning](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning).
