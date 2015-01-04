@@ -47,7 +47,7 @@ terminate the trajectory.
 The concepts of a trajectory can be visualized in the following graph. Each
 waypoint is specified by position and velocity vectors P<sup>i</sup> and 
 V<sup>i</sup> respectively. Hekateros is sequence through the set of waypoints.
-Note that the time **t** steps t<sub>k<\sub> depend on the distance and velocity
+Note that the time **t** steps t<sub>k</sub> depend on the distance and velocity
 to the next waypoint, and so, are variable in length.
 
 ![Trajectory Path](https://github.com/roadnarrows-robotics/hekateros/wiki/images/graph_traj_space.png)
@@ -56,15 +56,19 @@ The trajectory as defined as a 2-tuple of matrices.
 
 ![Trajectory](https://github.com/roadnarrows-robotics/hekateros/wiki/images/eq_traj_mat.png)
 
-The i<sup>th</sup> waypoint position vector **P<sub>i</sub>**
-with p<sub>i,j</sub> the position of joint j in radians.
+The i<sup>th</sup> waypoint position vector **P<sub>i</sub>** contains elements
+p<sub>i,j</sub> specifying the position of joint j in radians.
 
 ![P](https://github.com/roadnarrows-robotics/hekateros/wiki/images/eq_pos_i_vec.png)
 
-The i<sup>th</sup> waypoint velocity vector **V<sub>i</sub>**
-with v<sub>i,j</sub> the velocity of joint j in radians/second.
+The i<sup>th</sup> waypoint velocity vector **V<sub>i</sub>** contains elements
+v<sub>i,j</sub> specifying the velocity of joint j in radians/second.
 
 ![V](https://github.com/roadnarrows-robotics/hekateros/wiki/images/eq_vel_i_vec.png)
+
+The rule to deterimine if target waypoint has been reached is defined by the
+distance of that waypoint from the current position **P<sub>cur</sub>** of the
+Hekateros.
 
 ![dist](https://github.com/roadnarrows-robotics/hekateros/wiki/images/eq_wp_dist.png)
 
