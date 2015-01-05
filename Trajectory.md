@@ -40,7 +40,7 @@ First the velocity vector **V<sub>i</sub>** is groomed to keep the joint
 velocities within the optimal Hekateros joint velocities.
 Then the move is initiated.
 
-The final endpoint fully uses the joint PIDs with its close tolerances to
+The final endpoint fully uses the joint PIDs with their close tolerances to
 terminate the trajectory.
 
 ## The Trajectory
