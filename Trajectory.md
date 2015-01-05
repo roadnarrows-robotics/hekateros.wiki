@@ -33,10 +33,10 @@ current postition or an abort with error is produces.
 This check is important to protect the arm and the workspace of errant
 trajectories.
 
-For each waypoint, the action server validates if the current position is
+For each waypoint, the action server checks if the current position is
 within _epsilon_ distance of the waypoint, as measured using the _norm_.
-If true, then the next waypoint is
-processed. First by grooming the velocity to keep the joint
+If true, then the next target waypoint is processed.
+First the velocity vector **V<sub>i</sub>** is groomed to keep the joint
 velocities within the optimal Hekateros joint velocities.
 Then the move is initiated.
 
@@ -49,7 +49,7 @@ waypoint is specified by position and velocity vectors P<sub>i</sub> and
 V<sub>i</sub> respectively. Hekateros is sequenced through the set of waypoints
 from i=1 to m.
 Note that the time **t** steps t<sub>k</sub> depend on the distance and velocity
-to the next waypoint, and so, are variable in length.
+to the next waypoint, and so, are variable.
 
 ![Trajectory Path](https://github.com/roadnarrows-robotics/hekateros/wiki/images/graph_traj_space.png)
 
@@ -67,9 +67,9 @@ v<sub>i,j</sub> specifying the velocity of joint j in radians/second.
 
 ![V](https://github.com/roadnarrows-robotics/hekateros/wiki/images/eq_vel_i_vec.png)
 
-The rule to deterimine if the target waypoint has been reached is defined by the
-distance of that waypoint from the current position **P<sub>cur</sub>** of the
-Hekateros.
+The rule to deterimine if the target waypoint i is sufficiently close is
+defined by the distance of that waypoint from the current
+position **P<sub>cur</sub>** of the Hekateros.
 
 ![dist](https://github.com/roadnarrows-robotics/hekateros/wiki/images/eq_wp_dist.png)
 
