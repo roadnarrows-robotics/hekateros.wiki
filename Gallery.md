@@ -5,6 +5,47 @@ Hekateros Blue &amp; White
 
 ---
 
+![BB1](http://roadnarrows.com/distro/_res/images/hekateros/BlueAndBlack1.jpg)
+
+Hekateros Blue &amp; Black
+[Enlarge](http://roadnarrows.com/distro/_res/images/hekateros/BlueAndWhite1.jpg)
+
+---
+
+![BW2](http://roadnarrows.com/distro/_res/images/hekateros/BlueAndWhite2.jpg)
+
+Hekateros Blue &amp; White
+[Enlarge](http://roadnarrows.com/distro/_res/images/hekateros/BlueAndWhite2.jpg)
+
+---
+
+![BB2](http://roadnarrows.com/distro/_res/images/hekateros/BlueAndBlack2.jpg)
+
+Hekateros Blue &amp; Black
+[Enlarge](http://roadnarrows.com/distro/_res/images/hekateros/BlueAndWhite2.jpg)
+
+---
+
+![BW3](http://roadnarrows.com/distro/_res/images/hekateros/BlueAndWhite3.jpg)
+
+Hekateros Blue &amp; White
+[Enlarge](http://roadnarrows.com/distro/_res/images/hekateros/BlueAndWhite3.jpg)
+
+---
+
+![BW4](http://roadnarrows.com/distro/_res/images/hekateros/BlueAndWhite4.jpg)
+
+Hekateros Blue &amp; White
+[Enlarge](http://roadnarrows.com/distro/_res/images/hekateros/BlueAndWhite4.jpg)
+
+---
+
+![Teleop1](http://roadnarrows.com/distro/_res/video/hekateros/TeleopBallHandoff.mov)
+
+Two Teleoperated Hekateros Handing of a Red Ball
+
+---
+
 ![5DOF](http://roadnarrows.com/distro/_res/images/hekateros/5DOF.gif)
 
 Hekateros 5 DOF Range
