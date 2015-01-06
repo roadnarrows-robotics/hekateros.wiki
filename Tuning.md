@@ -1,4 +1,4 @@
-# ![Tuning Fork](https://github.com/roadnarrows-robotics/hekateros/wiki/images/tuning_fork.png) Overview
+# ![Tuning](https://github.com/roadnarrows-robotics/hekateros/wiki/images/tuning_fork.png) Overview
 The Hekateros can be tuned for optimization of performance and for ease of use within on-site installations. The tuning is accomplished by editing one or both on-target text files:
 * `/etc/profile.d/hekateros.sh` startup _shell_ script.
 * `/etc/hek_tune.conf` real-time tuning XML document.
