@@ -1,4 +1,4 @@
-# ![Trajectory](https://github.com/roadnarrows-roboitcs/hekateros/wiki/images/armtrag.png) Overview
+# ![Trajectory](https://github.com/roadnarrows-roboitcs/hekateros/wiki/images/armtraj.png) Overview
 A trajectory defines a set of curves the links of a robotic manipulator are to
 follow. Typically the curves are a set of waypoints defining joint kinematics
 from the starting position to the destination end position.
