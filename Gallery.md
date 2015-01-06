@@ -40,7 +40,14 @@ Hekateros Blue &amp; White
 
 ---
 
-![Teleop1](http://roadnarrows.com/distro/_res/video/hekateros/TeleopBallHandoff.mov)
+![ThreeArms](http://roadnarrows.com/distro/_res/images/hekateros/ThreeArms.jpg)
+
+Three Hekateros (Red in Process of Being Assembled)
+[Enlarge](http://roadnarrows.com/distro/_res/images/hekateros/ThreeArms.jpg)
+
+---
+
+<video src="TeleopBallHandoff.move" width="1280" height="720" controls preload></video>
 
 Two Teleoperated Hekateros Handing Off a Red Ball
 
