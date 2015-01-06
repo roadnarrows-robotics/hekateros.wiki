@@ -30,7 +30,7 @@ software and MoveIt!.
 The Hekateros follow trajectory actionlib server runs as a ROS thread within
 _**hekateros_control**_. It takes a trajectory and manages the movement through
 the set of waypoints. The starting waypoint must be within _epsilon_ of the
-current postition or an abort with error is produces.
+current position or an abort with error is produces.
 This check is important to protect the arm and the workspace from errant
 trajectories.
 
@@ -48,9 +48,9 @@ tolerances to terminate the trajectory.
 ## The Trajectory
 The concepts of a trajectory can be visualized in the following graph. Each
 waypoint _i_ is specified by position and velocity vectors P<sub>i</sub> and 
-V<sub>i</sub>, respectively.
+V<sub>i</sub> respectively.
 Hekateros is sequenced through the set of waypoints from _i=1 to m_.
-Note that the time **t** interval between steps _t<sub>k</sub>)_ depend on
+Note that the time **t** interval between steps _t<sub>k</sub>_ depend on
 the waypoint distances and velocities, and so, may be variable.
 
 ![Trajectory Path](https://github.com/roadnarrows-robotics/hekateros/wiki/images/graph_traj_space.png)
