@@ -5,7 +5,7 @@ Hekateros Blue &amp; White
 
 ---
 
-![BB1](http://roadnarrows.com/distro/_res/images/hekateros/x.jpg)
+![BB1](http://roadnarrows.com/distro/_res/images/hekateros/BlueAndWhite1.jpg)
 
 Hekateros Blue &amp; Black
 [Enlarge](http://roadnarrows.com/distro/_res/images/hekateros/BlueAndWhite1.jpg)
@@ -46,8 +46,9 @@ Three Hekateros (Red in Process of Being Assembled)
 [Enlarge](http://roadnarrows.com/distro/_res/images/hekateros/ThreeArms.jpg)
 
 ---
+[![HandOff](http://roadnarrows.com/distro/_res/videos/hekateros/TeleopBallHandoff.jpg)](http://roadnarrows.com/distro/_res/videos/hekateros/TeleopBallHandoff.move)
 
-<video src="TeleopBallHandoff.move" width="1280" height="720" controls preload></video>
+<video src="http://roadnarrows.com/distro/_res/videos/hekateros/TeleopBallHandoff.move" width="1280" height="720" controls preload></video>
 
 Two Teleoperated Hekateros Handing Off a Red Ball
 
