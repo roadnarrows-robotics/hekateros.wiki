@@ -1,39 +1,34 @@
-![BW1](http://roadnarrows.com/distro/_res/images/hekateros/BlueAndWhite1.jpg)
+[![BW1](http://roadnarrows.com/distro/_res/images/hekateros/BlueAndWhite1_Small.jpg)](http://roadnarrows.com/distro/_res/images/hekateros/BlueAndWhite1.jpg)
 
 Hekateros Blue &amp; White
-[Enlarge](http://roadnarrows.com/distro/_res/images/hekateros/BlueAndWhite1.jpg)
 
 ---
 
-![BB1](http://roadnarrows.com/distro/_res/images/hekateros/BlueAndBlack1.jpg)
+[![BB1](http://roadnarrows.com/distro/_res/images/hekateros/BlueAndBlack1_Small.jpg)](http://roadnarrows.com/distro/_res/images/hekateros/BlueAndBlack1.jpg)
 
 Hekateros Blue &amp; Black
-[Enlarge](http://roadnarrows.com/distro/_res/images/hekateros/BlueAndBlack1.jpg)
 
 ---
 
-![BW2](http://roadnarrows.com/distro/_res/images/hekateros/BlueAndWhite2.jpg)
+[![BW2](http://roadnarrows.com/distro/_res/images/hekateros/BlueAndWhite2_Small.jpg)](http://roadnarrows.com/distro/_res/images/hekateros/BlueAndWhite2.jpg)
 
 Hekateros Blue &amp; White
-[Enlarge](http://roadnarrows.com/distro/_res/images/hekateros/BlueAndWhite2.jpg)
 
 ---
 
-![BB2](http://roadnarrows.com/distro/_res/images/hekateros/BlueAndBlack2.jpg)
+[![BB2](http://roadnarrows.com/distro/_res/images/hekateros/BlueAndBlack2_Small.jpg)](http://roadnarrows.com/distro/_res/images/hekateros/BlueAndWhite2.jpg)
 
 Hekateros Blue &amp; Black
-[Enlarge](http://roadnarrows.com/distro/_res/images/hekateros/BlueAndWhite2.jpg)
 
 ---
 
-![BW3](http://roadnarrows.com/distro/_res/images/hekateros/BlueAndWhite3.jpg)
+[![BW3](http://roadnarrows.com/distro/_res/images/hekateros/BlueAndWhite3_Small.jpg)](http://roadnarrows.com/distro/_res/images/hekateros/BlueAndWhite3.jpg)
 
 Hekateros Blue &amp; White
-[Enlarge](http://roadnarrows.com/distro/_res/images/hekateros/BlueAndWhite3.jpg)
 
 ---
 
-[![BW4](http://roadnarrows.com/distro/_res/images/hekateros/BlueAndWhite4.jpg)](http://roadnarrows.com/distro/_res/images/hekateros/BlueAndWhite4.jpg)
+[![BW4](http://roadnarrows.com/distro/_res/images/hekateros/BlueAndWhite4_Small.jpg)](http://roadnarrows.com/distro/_res/images/hekateros/BlueAndWhite4.jpg)
 
 Hekateros Blue &amp; White
 
