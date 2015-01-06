@@ -5,7 +5,7 @@ Hekateros Blue &amp; White
 
 ---
 
-![BB1](http://roadnarrows.com/distro/_res/images/hekateros/BlueAndBlack1.jpg)
+![BB1](http://roadnarrows.com/distro/_res/images/hekateros/x.jpg)
 
 Hekateros Blue &amp; Black
 [Enlarge](http://roadnarrows.com/distro/_res/images/hekateros/BlueAndWhite1.jpg)
@@ -42,7 +42,7 @@ Hekateros Blue &amp; White
 
 ![Teleop1](http://roadnarrows.com/distro/_res/video/hekateros/TeleopBallHandoff.mov)
 
-Two Teleoperated Hekateros Handing of a Red Ball
+Two Teleoperated Hekateros Handing Off a Red Ball
 
 ---
 
