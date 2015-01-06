@@ -1,4 +1,4 @@
-# Overview
+# ![Trajectory](https://github.com/roadnarrows-roboitcs/hekateros/wiki/images/armtrag.png) Overview
 A trajectory defines a set of curves the links of a robotic manipulator are to
 follow. Typically the curves are a set of waypoints defining joint kinematics
 from the starting position to the destination end position.
@@ -25,7 +25,7 @@ the goal position.
 Notice the subtle difference of the velocity between the embedded
 software and MoveIt!. 
 
-## Hekateros Folow Trajectory Action Server
+## Hekateros Follow Trajectory Action Server
 The Hekateros follow trajectory actionlib server runs as a ROS thread within
 _**hekateros_control**_. It takes a trajectory and manages the movement through
 the set of waypoints. The starting waypoint must be within _epsilon_ of the
