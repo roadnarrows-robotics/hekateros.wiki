@@ -46,9 +46,7 @@ Three Hekateros (Red in Process of Being Assembled)
 [Enlarge](http://roadnarrows.com/distro/_res/images/hekateros/ThreeArms.jpg)
 
 ---
-[![HandOff](http://roadnarrows.com/distro/_res/videos/hekateros/TeleopBallHandoff.jpg)](http://roadnarrows.com/distro/_res/videos/hekateros/TeleopBallHandoff.move)
-
-<video src="http://roadnarrows.com/distro/_res/videos/hekateros/TeleopBallHandoff.move" width="1280" height="720" controls preload></video>
+[![HandOff](http://roadnarrows.com/distro/_res/video/hekateros/TeleopBallHandoff.jpg)](http://roadnarrows.com/distro/_res/video/hekateros/TeleopBallHandoff.mov)
 
 Two Teleoperated Hekateros Handing Off a Red Ball
 
