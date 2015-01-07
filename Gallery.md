@@ -36,7 +36,7 @@ Hekateros Blue &amp; White - Camera and Gripper Close-Up
 
 [![ThreeArms](http://roadnarrows.com/distro/_res/images/hekateros/ThreeArms_Small.jpg)](http://roadnarrows.com/distro/_res/images/hekateros/ThreeArms.jpg)
 
-Three Hekateros (Red in Process of Being Assembled)
+Three Hekateros (Red Hekateros in Process of Being Assembled)
 
 ---
 [![HandOff](http://roadnarrows.com/distro/_res/video/hekateros/TeleopBallHandoff.jpg)](http://roadnarrows.com/distro/_res/video/hekateros/TeleopBallHandoff.mov)
@@ -48,13 +48,11 @@ Two Teleoperated Hekateros Handing Off a Red Ball
 ![5DOF](http://roadnarrows.com/distro/_res/images/hekateros/5DOF.gif)
 
 Hekateros 5 DOF Range
-[Enlarge](http://roadnarrows.com/distro/_res/images/hekateros/5DOF.gif)
 
 ---
 
 ![Grippers](http://roadnarrows.com/distro/_res/images/hekateros/grippers.gif)
 
-End Effector Swap [Enlarge](http://roadnarrows.com/distro/_res/images/hekateros/grippers.gif)
+End Effector Swap
 
 ---
-

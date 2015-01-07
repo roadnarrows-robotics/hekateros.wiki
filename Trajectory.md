@@ -30,7 +30,7 @@ software and MoveIt!.
 The Hekateros follow trajectory actionlib server runs as a ROS thread within
 _**hekateros_control**_. It takes a trajectory and manages the movement through
 the set of waypoints. The starting waypoint must be within _epsilon_ of the
-current position or an abort with error is produces.
+current position or an abort with error is produced.
 This check is important to protect the arm and the workspace from errant
 trajectories.
 
