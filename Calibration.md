@@ -123,7 +123,7 @@ The base rotation<sup>&#8224;</sup> calibration finds either the optical 0&deg; 
 Once all joints are successfully calibrated, Hekateros will move to the pre-defined Zero Point position. It should already be at this position. However calibration may have cause some joints to move slightly.
 
 # How-To Video
-TODO 
+[![Calibrate Video](http://roadnarrows.com/distro/_res/video/hekateros/Calibrate.jpg)](http://youtu.be/QUIihceufag)
 
 &#9135;&#9135;&#9135;&#9135;&#9135;
 
