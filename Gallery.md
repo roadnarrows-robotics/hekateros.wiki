@@ -39,7 +39,7 @@ Hekateros Blue &amp; White - Camera and Gripper Close-Up
 Three Hekateros (Red Hekateros in Process of Being Assembled)
 
 ---
-[![HandOff](http://roadnarrows.com/distro/_res/video/hekateros/TeleopBallHandoff.jpg)](http://roadnarrows.com/distro/_res/video/hekateros/TeleopBallHandoff.mov)
+[![Ball HandOff Video](http://img.youtube.com/vi/cjYFpGP954Q/0.jpg)](http://youtu.be/cjYFpGP954Q)
 
 Video of Two Teleoperated Hekateros Handing Off a Red Ball
 
