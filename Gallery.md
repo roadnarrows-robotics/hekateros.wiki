@@ -41,7 +41,12 @@ Three Hekateros (Red Hekateros in Process of Being Assembled)
 ---
 [![HandOff](http://roadnarrows.com/distro/_res/video/hekateros/TeleopBallHandoff.jpg)](http://roadnarrows.com/distro/_res/video/hekateros/TeleopBallHandoff.mov)
 
-Two Teleoperated Hekateros Handing Off a Red Ball
+Video of Two Teleoperated Hekateros Handing Off a Red Ball
+
+---
+[![Calibrate Video](http://img.youtube.com/vi/QUIihceufag/0.jpg)](http://youtu.be/QUIihceufag)
+
+Video of the Hekateros Calibration Sequence
 
 ---
 
