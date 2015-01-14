@@ -125,6 +125,9 @@ Once all joints are successfully calibrated, Hekateros will move to the pre-defi
 # How-To Video
 [![Calibrate Video](http://roadnarrows.com/distro/_res/video/hekateros/Calibrate.jpg)](http://youtu.be/QUIihceufag)
 
+QUIihceufag
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=QUIihceufag" target="_blank"><img src="http://img.youtube.com/vi/QUIihceufag/0.jpg" 
+alt="Hekateros Calibration Video" width="240" height="180" border="10" /></a>
 &#9135;&#9135;&#9135;&#9135;&#9135;
 
 &#8224; Applicable only for 5DOF versions.
