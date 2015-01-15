@@ -117,7 +117,7 @@ The **_xbox_360_** ROS node provides ROS interfaces to Xbox360 game controllers.
 **License:**            | MIT
 
 #### Description
-ROS node script to initiate Hekateros calibration via the command-line or a 
+ROS node script to initiate Hekateros calibration via the command-line or
 shell script.
 
 #### Usage
@@ -139,7 +139,7 @@ $ rosrun hekateros_control calibrate
 **License:**            | MIT
 
 #### Description
-ROS node script to force the running _**hekateros_control**_ to reload tuning
+ROS node script to force the _**hekateros_control**_ ROS node to reload tuning
 parameter configuration.
 See [Tuning](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning)
 for tuning parameter details.

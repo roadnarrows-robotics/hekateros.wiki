@@ -6,7 +6,7 @@
 <img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusAllFive256.png" alt="test" />
 </td>
 <td>
-Hekateros distributionss are managed by the <em>git</em> branch facilities on
+Hekateros distributions are managed by the <em>git</em> branch facilities on
 github.com.
 <br><br>
 After a target distribution is feature complete and stable,
@@ -37,17 +37,18 @@ five daughters called the Hekaterides or Moving Hands.
 In the spirit of the hekateris, the first five distributions will be named after
 the Dactyls, starting from the little finger and ending with the thumb.
 
-The iconic distribution images have been graphically altered from an image of
-the Artemision Bronze (ca. 480–300 BCE) of ancient Greece.
+The iconic distribution images seen on this page have been graphically altered
+from an photo taken of the Artemision Bronze (ca. 480–300 BCE) from ancient
+Greece.
 It is unclear whether the statue was a
 depiction of Zeus holding a lightning bolt or of Poseidon holding a trident.
-The item remains missing. I chose to embelish Zeus with lightning bolt.
+The item remains missing. I chose to embelish with a lightning bolt.
 
 ## Idas
 The little finger.
 The pinky.
 The virtual mic on a hand phone.
-The finger used by Dr. Evil and Mini-Me in their characteristic evil pose. 
+The characteristic devilish pose used by Dr. Evil and Mini-Me. 
 January.
 
 ### Prerequisites
@@ -94,4 +95,6 @@ The next distribution release. Planned features:
 * New Arm multi-core target processor.
 * Faster real-time performance.
 * Integrated vision processing.
+* End effector SDK
+* ROS Bridge
 * Several TBD applications.

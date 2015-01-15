@@ -1,14 +1,14 @@
 # ![Trajectory](https://github.com/roadnarrows-robotics/hekateros/wiki/images/armtraj.png) Overview
 A trajectory defines a set of curves the physical links and joints of a
 robotic manipulator are to follow.
-Typically the curves are a set of waypoints defining joint kinematics
+Typically the curves are a set of waypoints defining joint kinodynamics
 from the starting position to the destination end position.
 A waypoint is a set of vectors specifying joint position, velocity, and,
 optionally, acceleration, and load (torque).
 
 ## MoveIt!
 MoveIt! is one of the signature corner pieces of ROS. It provides visualizers
-of the virtual robot in virtual environments, along with a rich set of
+of the virtual robot situated in virtual environments, along with a rich set of
 inverse kinematics plug-ins. 
 
 When MoveIt! generates a trajectory, it produces a dense set of waypoints.
@@ -47,15 +47,16 @@ tolerances to terminate the trajectory.
 
 ## The Trajectory
 The concepts of a trajectory can be visualized in the following graph. Each
-waypoint _i_ is specified by position and velocity vectors P<sub>i</sub> and 
-V<sub>i</sub> respectively.
+waypoint _i_ is specified by position and velocity vectors **P<sub>i</sub>**
+and **V<sub>i</sub>** respectively.
 Hekateros is sequenced through the set of waypoints from _i=1 to m_.
-Note that the time **t** interval between steps _t<sub>k</sub>_ depend on
-the waypoint distances and velocities, and so, may be variable.
+Note that the time **t** intervals between steps _t<sub>k</sub>_ and
+_t<sub>k+1</sub>_ depend on the waypoint distances and velocities, and so,
+may be variable.
 
 ![Trajectory Path](https://github.com/roadnarrows-robotics/hekateros/wiki/images/graph_traj_space.png)
 
-The trajectory as defined as a 2-tuple of matrices.
+The trajectory is defined as a 2-tuple of matrices.
 
 ![Trajectory](https://github.com/roadnarrows-robotics/hekateros/wiki/images/eq_traj_mat.png)
 
