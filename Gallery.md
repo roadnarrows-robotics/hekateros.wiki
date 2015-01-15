@@ -44,6 +44,11 @@ Three Hekateros (Red Hekateros in Process of Being Assembled)
 Video of Two Teleoperated Hekateros Handing Off a Red Ball
 
 ---
+[![Kumite Video](http://img.youtube.com/vi/4sZAIZx6UY0/0.jpg)](http://youtu.be/4sZAIZx6UY0)
+
+Video of Two Teleoperated Hekateros Vying for Bolts
+
+---
 [![Calibrate Video](http://img.youtube.com/vi/QUIihceufag/0.jpg)](http://youtu.be/QUIihceufag)
 
 Video of the Hekateros Calibration Sequence
