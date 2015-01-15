@@ -38,7 +38,7 @@ In the spirit of the hekateris, the first five distributions will be named after
 the Dactyls, starting from the little finger and ending with the thumb.
 
 The iconic distribution images seen on this page have been graphically altered
-from an photo taken of the Artemision Bronze (ca. 480–300 BCE) from ancient
+from a photo taken of the Artemision Bronze (ca. 480–300 BCE) of ancient
 Greece.
 It is unclear whether the statue was a
 depiction of Zeus holding a lightning bolt or of Poseidon holding a trident.
@@ -95,6 +95,6 @@ The next distribution release. Planned features:
 * New Arm multi-core target processor.
 * Faster real-time performance.
 * Integrated vision processing.
-* End effector SDK
-* ROS Bridge
+* End effector SDK.
+* ROS Bridge.
 * Several TBD applications.
