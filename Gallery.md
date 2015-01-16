@@ -1,7 +1,7 @@
 ## Contents
-* [Photos](https://github.com/roadnarrows-robotics/hekateros/wiki#photos)
-* [Videos](https://github.com/roadnarrows-robotics/hekateros/wiki#videos)
-* [End Effectors](https://github.com/roadnarrows-robotics/hekateros/wiki#end_effectors)
+* [Photos](https://github.com/roadnarrows-robotics/hekateros/wiki/Gallery#photos)
+* [Videos](https://github.com/roadnarrows-robotics/hekateros/wiki/Gallery#videos)
+* [End Effectors](https://github.com/roadnarrows-robotics/hekateros/wiki/Gallery#end-effectors)
 
 # Photos
 
