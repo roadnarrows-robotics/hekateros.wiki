@@ -123,19 +123,19 @@ Hekateros Standard "_Graboid_" End Effector v1.1 - Dorsal View
 
 ---
 
-[![EEVise](http://roadnarrows.com/distro/_res/images/hekateros/EEVise1.jpg)](http://roadnarrows.com/distro/_res/images/hekateros/EEVise1.jpg)
+[![EEVice](http://roadnarrows.com/distro/_res/images/hekateros/EEVice1.jpg)](http://roadnarrows.com/distro/_res/images/hekateros/EEVice1.jpg)
 
-Hekateros Vise End Effector v1.0 - Right Profile View
-
----
-
-[![EEVise](http://roadnarrows.com/distro/_res/images/hekateros/EEVise2.jpg)](http://roadnarrows.com/distro/_res/images/hekateros/EEVise2.jpg)
-
-Hekateros Vise End Effector v1.0 - Bottom Profile View
+Hekateros Vice End Effector v1.0 - Right Profile View
 
 ---
 
-[![EEVise](http://roadnarrows.com/distro/_res/images/hekateros/EEVise3.jpg)](http://roadnarrows.com/distro/_res/images/hekateros/EEVise3.jpg)
+[![EEVice](http://roadnarrows.com/distro/_res/images/hekateros/EEVice2.jpg)](http://roadnarrows.com/distro/_res/images/hekateros/EEVice2.jpg)
 
-Hekateros Vise End Effector v1.0 - Right Side View
+Hekateros Vice End Effector v1.0 - Bottom Profile View
+
+---
+
+[![EEVice](http://roadnarrows.com/distro/_res/images/hekateros/EEVice3.jpg)](http://roadnarrows.com/distro/_res/images/hekateros/EEVice3.jpg)
+
+Hekateros Vice End Effector v1.0 - Right Side View
 
