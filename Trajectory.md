@@ -27,7 +27,23 @@ Notice the subtle difference of the velocity between the embedded
 software and MoveIt!. 
 
 ### Joint PID
-Eq 1: ![SP](https://github.com/roadnarrows-robotics/hekateros/wiki/images/eq_sp.png)
+
+##### Eq. 1
+![SP](https://github.com/roadnarrows-robotics/hekateros/wiki/images/eq_sp.png)
+
+##### Eq. 2
+![PID](https://github.com/roadnarrows-robotics/hekateros/wiki/images/eq_pid.png)
+
+##### Eq. 3
+![PID](https://github.com/roadnarrows-robotics/hekateros/wiki/images/eq_delta_v_max.png)
+
+##### Eq. 4
+![PID](https://github.com/roadnarrows-robotics/hekateros/wiki/images/eq_sp_vel.png)
+
+where:
+term | desc
+---- | ----
+x    | y
 
 ## Hekateros Follow Trajectory Action Server
 The Hekateros follow trajectory actionlib server runs as a ROS thread within
