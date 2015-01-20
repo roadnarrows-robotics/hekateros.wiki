@@ -179,7 +179,7 @@ Algorithm 1 was found superior in both kinematics coherency and processor load.
 It is the default task scheduler. Algorithm 2 has been kept in the code and is 
 documented here for the inquisitive.
 
-##### &#9202; Scheduling Algorithm 1
+##### &#8634; Scheduling Algorithm 1
 This approach follows closely to the classical robot hybrid deliberate/reactive
 paradigm illustrated in the following diagram. 
 
@@ -216,7 +216,7 @@ The kinematic execution cycle is illustrated in the following graphic.
 **&#8658; Note:**
 Depending on joint work load, the sense&#8596;react tasks are not equal in time.
 
-##### &#9202; Scheduling Algorithm 2
+##### &#8634; Scheduling Algorithm 2
 Each cycle is divided into tasks.
 ```
 kin_hz = kinematic_hz
