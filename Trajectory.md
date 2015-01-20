@@ -26,6 +26,8 @@ zero velocity to stop at the goal position.
 Notice the subtle difference of the velocity between the embedded
 software and MoveIt!. 
 
+### Joint PID
+
 ## Hekateros Follow Trajectory Action Server
 The Hekateros follow trajectory actionlib server runs as a ROS thread within
 _**hekateros_control**_. It takes a trajectory and manages the movement through

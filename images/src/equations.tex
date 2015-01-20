@@ -1,0 +1,21 @@
+% Joint goal setpoint
+SP = (SP_p, SP_v)\\
+SP_p = p_{goal}\\
+SP_v = v_{goal}
+
+% Hekateros position and speed PID equation
+v = CV(t) = K_p \mathit{e}(t) + K_i \int\limits_0^t \mathit{e}(\tau)\mathrm{d}\tau + K_d \frac{\mathrm d}{\mathrm d t} \mathit{e}(t)
+
+% Limit maximum delta v equation
+\[ v' = \left\{ \begin{array}{l l}
+    v_{cur}-\Delta v_{max} & \quad \text{if $v-v_{cur} < -\Delta v_{max}$}\\
+    v & \quad \text{if $v$ in range}\\
+    v_{cur}+\Delta v_{max} & \quad \text{if $v-v_{cur} < +\Delta v_{max}$}
+  \end{array} \right.\]
+
+% Target secondary SP 
+\[ v_{tgt} = \left\{ \begin{array}{1 1}
+    -SP_{v} & \quad \text{if $v' < -SP_{v}$}\\
+    v' & \quad \text{if $v'$ in range}\\
+    +SP_{v} & \quad \text{if $v' > +SP_{v}$}
+  \end{array} \right.\]
