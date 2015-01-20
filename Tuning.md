@@ -166,7 +166,9 @@ Global parameters are child elements of the `<global>` XML element.
 <tr><th>Units</th><th>Default</th><th>Range</th></tr>
 <tr><td>Hertz</td><td>30.0</td><td>&ge; 0.1</td></tr>
 </table>
-Kinematic thread cycle rate. The embedded real-time library _libhekateros.so_
+Kinematic thread cycle rate.
+
+The embedded real-time library _libhekateros.so_
 executes a kinodynamics thread for real-time robot control. The thread
 reads the joint dynamics, applies movement control for goal
 kinematics and stopping, and controls over torque conditions.
@@ -185,16 +187,21 @@ paradigm illustrated in the following diagram.
 
 **Block** | *Description*
   -----   |  -----------
-Sense     | Reads joints' current position, speed, and load. Filters and transform the raw data into joint state.
+Sense     | Reads joints' current positions, speeds, and load. Filter and transform the raw data into joint state.
 React     | Applies fast stopping and torque control actions.
-Plan      | Applies PIDs to joints to attain new joint target parameters for smooth goal position and velocity. The target parameters are converted to raw servo speed values (and odometer positions) data. 
-Act       | Synchronously sends speed (and odometer positions) to all servos.
+Plan      | Applies PIDs to joints to attain new joint target parameters for smooth goal positioning. The target parameters are converted to raw servo speed values (and encoder positions) data. 
+Act       | Synchronously sends speed (and encoder positions) to all servos.
 
 **&#8658; Note:**
 The Dynamixel Bus supports a single request message that can be transmitted to
 all servos simultaneously. This nice feature allows all servos to act 
 synchronously within just a few micro-seconds and also reduces message
 bandwidth.
+
+**&#8658; Note:**
+Encoder positions are only sent to a subset of the servos that are configured 
+in _servo_ mode. In _continuous_ mode, encoder positions have no effect. 
+All of Hekateros servos are configured in _continuous_ mode.
 
 Each cycle is divided into a series of sense&8596;react tasks, one per joint.
 Next, planning new target joint state is performed. Finally, the converted
