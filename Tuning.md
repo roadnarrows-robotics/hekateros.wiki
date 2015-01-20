@@ -179,7 +179,7 @@ Algorithm 1 was found superior in both kinematics coherency and processor load.
 It is the default task scheduler. Algorithm 2 has been kept in the code and is 
 documented here for the inquisitive.
 
-##### Scheduling Algorithm 1
+##### &#9202; Scheduling Algorithm 1
 This approach follows closely to the classical robot hybrid deliberate/reactive
 paradigm illustrated in the following diagram. 
 
@@ -187,10 +187,10 @@ paradigm illustrated in the following diagram.
 
 **Block** | *Description*
   -----   |  -----------
-Sense     | Reads joints' current positions, speeds, and load. Filter and transform the raw data into joint state.
+Sense     | Reads joints' current positions, speeds, and load. Filters and transforms the raw data into joint state.
 React     | Applies fast stopping and torque control actions.
-Plan      | Applies PIDs to joints to attain new joint target parameters for smooth goal positioning. The target parameters are converted to raw servo speed values (and encoder positions) data. 
-Act       | Synchronously sends speed (and encoder positions) to all servos.
+Plan      | Applies PIDs to joints to attain new joint target parameters for smooth goal positioning. The target parameters are converted to raw servo speed (and encoder positions) data. 
+Act       | Synchronously sends speed (and encoder positions) data to all servos.
 
 **&#8658; Note:**
 The Dynamixel Bus supports a single request message that can be transmitted to
@@ -203,10 +203,11 @@ Encoder positions are only sent to a subset of the servos that are configured
 in _servo_ mode. In _continuous_ mode, encoder positions have no effect. 
 All of Hekateros servos are configured in _continuous_ mode.
 
-Each cycle is divided into a series of sense&8596;react tasks, one per joint.
-Next, planning new target joint state is performed. Finally, the converted
-joint state is is sent to all of the relevant servos.
-The extra task is for health monitoring of the next motor in a round robin
+Each cycle is divided into a series of sense&#8596;react tasks, one per joint.
+Next, planning new target joint state is performed. The joint state is
+converted to raw servo data. Finally, the raw servo data is sent to all of the
+relevant servos.
+The extra task is for monitoring the health next motor in a round robin
 queue.
 The kinematic execution cycle is illustrated in the following graphic.
 
@@ -215,7 +216,7 @@ The kinematic execution cycle is illustrated in the following graphic.
 **&#8658; Note:**
 Depending on joint work load, the sense&#8596;react tasks are not equal in time.
 
-##### Scheduling Algorithm 2
+##### &#9202; Scheduling Algorithm 2
 Each cycle is divided into tasks.
 ```
 kin_hz = kinematic_hz
