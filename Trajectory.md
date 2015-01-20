@@ -27,6 +27,10 @@ Notice the subtle difference of the velocity between the embedded
 software and MoveIt!. 
 
 ### Joint PID
+The joint PID is described by a set of equations described below. A new 
+setpoint can be specified any time by the upper controlling software
+(e.g. follow trajectory action server).
+See [PID Tuning](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#pid) for PID tuning paramters.
 
 #### (Eq.1) Joint PID Setpoint
 When a new goal position and velocity are specified for a joint, the
@@ -68,11 +72,11 @@ Term | Description
 ---- | ----
 _v<sub>cur</sub>_ | Joint current velocity (radians/second).
 &Delta;_v<sub>max</sub>_ | Delta maximum velocity from current velocity.
-_v_ | Output from PID.
-_v'_ | Maximum limited velocity.
+_v_ | Output from PID (radians/second).
+_v'_ | Maximum limited velocity (radians/second).
 
 #### (Eq.4) Converge to Secondary Setpoint
-Finaly the output _v'_of (Eq.3) is capped by the velocity secondary setpoint.
+Finaly the output _v'_ of (Eq.3) is capped by the velocity secondary setpoint.
 Since the PID will try to accelerate the joint to the goal position setpoint,
 the goal velocity is typically reached quickly. Of course, this is dependent
 on the PID paramters. The converted _v<sub>tgt</sub>_ to servo speed is the
@@ -83,7 +87,7 @@ value written to the servo.
 Term | Description
 ---- | ----
 SP<sub>_v_</sub> | Velocity setpoint.
-_v<sub>tgt</sub>_ | Joint target velocity on this execution cycle.
+_v<sub>tgt</sub>_ | Joint target velocity on this execution cycle (radians/second).
 
 ## Hekateros Follow Trajectory Action Server
 The Hekateros follow trajectory actionlib server runs as a ROS thread within
