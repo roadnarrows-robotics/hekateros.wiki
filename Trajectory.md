@@ -29,26 +29,34 @@ software and MoveIt!.
 ### Joint PID
 
 #### (Eq.1) Joint PID Setpoint
-When a new goal postion and velocity are specified for a joint, the
-joint PID's setpoint is set. The PID is unwound of any residual errors from
+When a new goal position and velocity are specified for a joint, the
+joint PID's setpoint (SP) is set. The PID is unwound of any residual errors from
 any previous setpoint.
 
 ![SP](https://github.com/roadnarrows-robotics/hekateros/wiki/images/eq_sp.png)
 
-term | desc
+Term | Description
 ---- | ----
-_p_<sub>goal</sub>    | joint goal position (radians)
-_v_<sub>goal</sub>    | joint goal velocity (radians/second)
+_p_<sub>goal</sub>    | Joint goal position (radians).
+_v_<sub>goal</sub>    | Joint goal velocity (radians/second).
 
 #### (Eq.2) Joint PID
-The joint's PID is executed every cycle. The output of the PID is the PID's
-control variable. Target velocity controls movement and, so, is the control
-control variable.
+The joint's PID is executed every cycle. The output of the PID is the
+control variable. Joint velocity effects joint movement and, so, is the control
+variable of the PID.
 
 ![PID](https://github.com/roadnarrows-robotics/hekateros/wiki/images/eq_pid.png)
 
-term | desc
+Term | Description
 ---- | ----
+K<sub>_p_</sub> | Proportional gain.
+K<sub>_i_</sub> | Integral gain.
+K<sub>_d_</sub> | Derivative gain.
+_e_ | Error  = SP<sub>_p_</sub> - PV 
+PV  | Process Variable = current joint position (radians).
+_t_ | Time or instantaneous time (the present)
+&tau; | Variable of integration; takes on values from time 0 to the present _t_.
+CV | Control Variable = joint velocity (radians/second).
 
 #### (Eq.3) Limit Maximum Delta V
 The PID output velocity control variable is then limited to the maximum delta
@@ -56,20 +64,26 @@ velocity from the current joint velocity.
 
 ![PID](https://github.com/roadnarrows-robotics/hekateros/wiki/images/eq_delta_v_max.png)
 
-term | desc
+Term | Description
 ---- | ----
+_v<sub>cur</sub>_ | Joint current velocity (radians/second).
+&Delta;_v<sub>max</sub>_ | Delta maximum velocity from current velocity.
+_v_ | Output from PID.
+_v'_ | Maximum limited velocity.
 
 #### (Eq.4) Converge to Secondary Setpoint
-Finaly the output of (Eq.3) is capped by the velocity secondary setpoint.
+Finaly the output _v'_of (Eq.3) is capped by the velocity secondary setpoint.
 Since the PID will try to accelerate the joint to the goal position setpoint,
 the goal velocity is typically reached quickly. Of course, this is dependent
-on the PID paramters.
+on the PID paramters. The converted _v<sub>tgt</sub>_ to servo speed is the
+value written to the servo.
 
 ![PID](https://github.com/roadnarrows-robotics/hekateros/wiki/images/eq_sp_vel.png)
 
-term | desc
+Term | Description
 ---- | ----
-x    | y
+SP<sub>_v_</sub> | Velocity setpoint.
+_v<sub>tgt</sub>_ | Joint target velocity on this execution cycle.
 
 ## Hekateros Follow Trajectory Action Server
 The Hekateros follow trajectory actionlib server runs as a ROS thread within
