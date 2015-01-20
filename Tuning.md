@@ -167,6 +167,10 @@ Global parameters are child elements of the `<global>` XML element.
 <tr><td>Hertz</td><td>30.0</td><td>&ge; 0.1</td></tr>
 </table>
 Kinematic thread cycle rate.
+```
+kin_hz  = kinematic_hz
+T_cycle = 1/kin_hz
+```
 
 The embedded real-time library _libhekateros.so_
 executes a kinodynamics thread for real-time robot control. The thread
@@ -207,7 +211,7 @@ Each cycle is divided into a series of sense&#8596;react tasks, one per joint.
 Next, planning new target joint state is performed. The joint state is
 converted to raw servo data. Finally, the raw servo data is sent to all of the
 relevant servos.
-The extra task is for monitoring the health next motor in a round robin
+The extra task is for monitoring the health of the next motor in a round robin
 queue.
 The kinematic execution cycle is illustrated in the following graphic.
 
@@ -219,8 +223,7 @@ Depending on joint work load, the sense&#8596;react tasks are not equal in time.
 ##### &#8634; Scheduling Algorithm 2
 Each cycle is divided into tasks.
 ```
-kin_hz = kinematic_hz
-T_task = 1/kin_hz * 1/(N + 1)
+T_task = T_cycle / (N + 1)
 
 N = number_of_joints
 ```
