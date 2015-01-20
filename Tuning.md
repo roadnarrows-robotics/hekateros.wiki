@@ -177,7 +177,7 @@ Algorithm 1 was found superior in both kinematics coherency and processor load.
 It is the default task scheduler. Algorithm 2 has been kept in the code and is 
 documented here for the inquisitive.
 
-#### Scheduling Algorithm 1
+##### Scheduling Algorithm 1
 This approach follows closely to the classical robot hybrid deliberate/reactive
 paradigm illustrated in the following diagram. 
 
@@ -185,17 +185,30 @@ paradigm illustrated in the following diagram.
 
 **Block** | *Description*
   -----   |  -----------
-Sense     | Reads joints' current position, speed, and load. Filters and
-          | transform the data 
-React     | Applies fast stopping and torque control.
-Plan      | Applies PIDs to joints to attain smooth goal position and velocity
-          | by building set of servo speed values (and odometer positions). 
-Act       | Synchronously send speed (and odometer positions) to all servos.
+Sense     | Reads joints' current position, speed, and load. Filters and transform the raw data into joint state.
+React     | Applies fast stopping and torque control actions.
+Plan      | Applies PIDs to joints to attain new joint target parameters for smooth goal position and velocity. The target parameters are converted to raw servo speed values (and odometer positions) data. 
+Act       | Synchronously sends speed (and odometer positions) to all servos.
 
+**&#8658; Note:**
+The Dynamixel Bus supports a single request message that can be transmitted to
+all servos simultaneously. This nice feature allows all servos to act 
+synchronously within just a few micro-seconds and also reduces message
+bandwidth.
 
-Note
+Each cycle is divided into a series of sense&8596;react tasks, one per joint.
+Next, planning new target joint state is performed. Finally, the converted
+joint state is is sent to all of the relevant servos.
+The extra task is for health monitoring of the next motor in a round robin
+queue.
+The kinematic execution cycle is illustrated in the following graphic.
 
-#### Scheduling Algorithm 2
+![Kinematics execution cycle 2](https://github.com/roadnarrows-robotics/hekateros/wiki/images/kincycle2.png)
+
+**&#8658; Note:**
+Depending on joint work load, the sense&#8596;react tasks are not equal in time.
+
+##### Scheduling Algorithm 2
 Each cycle is divided into tasks.
 ```
 kin_hz = kinematic_hz
