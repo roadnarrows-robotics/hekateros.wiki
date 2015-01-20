@@ -28,19 +28,32 @@ software and MoveIt!.
 
 ### Joint PID
 
-##### Eq. 1
+##### Eq.1: Joint PID Setpoint
+When a new goal postion and velocity is specified, the joint PID's setpoint
+is set.
+
 ![SP](https://github.com/roadnarrows-robotics/hekateros/wiki/images/eq_sp.png)
 
-##### Eq. 2
+##### Eq.2: Joint PID
+The joint PID is executed every cycle.
+
 ![PID](https://github.com/roadnarrows-robotics/hekateros/wiki/images/eq_pid.png)
 
-##### Eq. 3
+##### Eq.3: Limit Maximum Delta V
+The PID output control variable is limited to the maximum delta velocity.
+
 ![PID](https://github.com/roadnarrows-robotics/hekateros/wiki/images/eq_delta_v_max.png)
 
-##### Eq. 4
+##### Eq.4: Converge to Secondary Setpoint
+Finaly the output of Eq.3 is capped by the velocity secondary setpoint.
+Since the PID will try to accelerate the joint to the goal position setpoint,
+the goal velocity is typically reached quickly. Of course, this is dependent
+on the PID paramters.
+
 ![PID](https://github.com/roadnarrows-robotics/hekateros/wiki/images/eq_sp_vel.png)
 
 where:
+
 term | desc
 ---- | ----
 x    | y
