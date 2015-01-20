@@ -28,37 +28,44 @@ software and MoveIt!.
 
 ### Joint PID
 
-##### (Eq.1) Joint PID Setpoint
+#### (Eq.1) Joint PID Setpoint
 When a new goal postion and velocity are specified for a joint, the
-joint PID's setpoint is set.
+joint PID's setpoint is set. The PID is unwound of any residual errors from
+any previous setpoint.
 
 ![SP](https://github.com/roadnarrows-robotics/hekateros/wiki/images/eq_sp.png)
 
 term | desc
 ---- | ----
-p<sub>goal</sub>    | joint goal position (radians)
-v<sub>goal</sub>    | joint goal velocity (radians/second)
+_p_<sub>goal</sub>    | joint goal position (radians)
+_v_<sub>goal</sub>    | joint goal velocity (radians/second)
 
-##### Eq.2: Joint PID
-The joint's PID is executed every cycle. The output of the PID is the target
-velocity control variable.
+#### (Eq.2) Joint PID
+The joint's PID is executed every cycle. The output of the PID is the PID's
+control variable. Target velocity controls movement and, so, is the control
+control variable.
 
 ![PID](https://github.com/roadnarrows-robotics/hekateros/wiki/images/eq_pid.png)
 
-##### Eq.3: Limit Maximum Delta V
-The PID output control variable is then limited to the maximum delta velocity.
+term | desc
+---- | ----
+
+#### (Eq.3) Limit Maximum Delta V
+The PID output velocity control variable is then limited to the maximum delta
+velocity from the current joint velocity.
 
 ![PID](https://github.com/roadnarrows-robotics/hekateros/wiki/images/eq_delta_v_max.png)
 
-##### Eq.4: Converge to Secondary Setpoint
-Finaly the output of Eq.3 is capped by the velocity secondary setpoint.
+term | desc
+---- | ----
+
+#### (Eq.4) Converge to Secondary Setpoint
+Finaly the output of (Eq.3) is capped by the velocity secondary setpoint.
 Since the PID will try to accelerate the joint to the goal position setpoint,
 the goal velocity is typically reached quickly. Of course, this is dependent
 on the PID paramters.
 
 ![PID](https://github.com/roadnarrows-robotics/hekateros/wiki/images/eq_sp_vel.png)
-
-where:
 
 term | desc
 ---- | ----
