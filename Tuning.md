@@ -167,9 +167,35 @@ Global parameters are child elements of the `<global>` XML element.
 <tr><td>Hertz</td><td>30.0</td><td>&ge; 0.1</td></tr>
 </table>
 Kinematic thread cycle rate. The embedded real-time library _libhekateros.so_
-runs a thread to sense the current joint dynamics and applies control of goal
-kinematics and over torque conditions.
+executes a kinodynamics thread for real-time robot control. The thread
+reads the joint dynamics, applies movement control for goal
+kinematics and safe stopping, and controls over torque conditions.
+In addition, health is monitored.
 
+Two kinodyamic thread scheduling algorithms were implemented and tested.
+Algorithm 1 was found superior in both kinematics coherency and processor load.
+It is the default task scheduler. Algorithm 2 has been kept in the code and is 
+documented here for the inquisitive.
+
+#### Scheduling Algorithm 1
+This approach follows closely to the classical robot hybrid deliberate/reactive
+paradigm illustrated in the following diagram. 
+
+![HybridArch](https://github.com/roadnarrows-robotics/hekateros/wiki/images/robot_hybrid_arch.png)
+
+**Block** | *Description*
+  -----   |  -----------
+Sense     | Reads joints' current position, speed, and load. Filters and
+            transform the data 
+React     | Applies fast stopping and torque control.
+Plan      | Applies PIDs to joints to attain smooth goal position and velocity
+            by building set of servo speed values (and odometer positions). 
+Act       | Synchronously send speed (and odometer positions) to all servos.
+
+
+Note
+
+#### Scheduling Algorithm 2
 Each cycle is divided into tasks.
 ```
 kin_hz = kinematic_hz
@@ -182,7 +208,6 @@ task is for health monitoring of the next motor in a round robin queue.
 The kinematic execution cycle is illustrated in the following graphic.
 
 ![Kinematics execution cycle](https://github.com/roadnarrows-robotics/hekateros/wiki/images/kincycle.png)
-RDK Need new diagram
 
 [top](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#-overview)
 
