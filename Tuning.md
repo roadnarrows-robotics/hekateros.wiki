@@ -169,7 +169,7 @@ Global parameters are child elements of the `<global>` XML element.
 Kinematic thread cycle rate. The embedded real-time library _libhekateros.so_
 executes a kinodynamics thread for real-time robot control. The thread
 reads the joint dynamics, applies movement control for goal
-kinematics and safe stopping, and controls over torque conditions.
+kinematics and stopping, and controls over torque conditions.
 In addition, health is monitored.
 
 Two kinodyamic thread scheduling algorithms were implemented and tested.
@@ -186,10 +186,10 @@ paradigm illustrated in the following diagram.
 **Block** | *Description*
   -----   |  -----------
 Sense     | Reads joints' current position, speed, and load. Filters and
-            transform the data 
+          | transform the data 
 React     | Applies fast stopping and torque control.
 Plan      | Applies PIDs to joints to attain smooth goal position and velocity
-            by building set of servo speed values (and odometer positions). 
+          | by building set of servo speed values (and odometer positions). 
 Act       | Synchronously send speed (and odometer positions) to all servos.
 
 
