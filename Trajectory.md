@@ -28,11 +28,14 @@ software and MoveIt!.
 
 ### Joint PID
 The joint PID is described by a set of equations described below. A new 
-setpoint can be specified any time by the upper controlling software
-(e.g. follow trajectory action server).
-See [PID Tuning](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#pid) for PID tuning paramters.
+setpoint can be specified, asynchronously, any time by the upper
+controlling software (e.g. follow trajectory action server).
+The joint PIDs are executed every execution cycle and values writtend to the
+effected joint servos.
+See [PID Tuning](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#pid) for PID tuning paramters and
+See [Execution](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#kinematic_hz) for real-time execution descriptions.
 
-#### (Eq.1) Joint PID Setpoint
+#### Eq.1) Joint PID Setpoint
 When a new goal position and velocity are specified for a joint, the
 joint PID's setpoint (SP) is set. The PID is unwound of any residual errors from
 any previous setpoint.
@@ -44,7 +47,7 @@ Term | Description
 _p_<sub>goal</sub>    | Joint goal position (radians).
 _v_<sub>goal</sub>    | Joint goal velocity (radians/second).
 
-#### (Eq.2) Joint PID
+#### Eq.2) Joint PID
 The joint's PID is executed every cycle. The output of the PID is the
 control variable. Joint velocity effects joint movement and, so, is the control
 variable of the PID.
@@ -62,7 +65,7 @@ _t_ | Time or instantaneous time (the present)
 &tau; | Variable of integration; takes on values from time 0 to the present _t_.
 CV | Control Variable = joint velocity (radians/second).
 
-#### (Eq.3) Limit Maximum Delta V
+#### Eq.3) Limit Maximum Delta V
 The PID output velocity control variable is then limited to the maximum delta
 velocity from the current joint velocity.
 
@@ -75,8 +78,8 @@ _v<sub>cur</sub>_ | Joint current velocity (radians/second).
 _v_ | Output from PID (radians/second).
 _v'_ | Maximum limited velocity (radians/second).
 
-#### (Eq.4) Converge to Secondary Setpoint
-Finaly the output _v'_ of (Eq.3) is capped by the velocity secondary setpoint.
+#### Eq.4) Converge to Secondary Setpoint
+Finaly the output _v'_ of **Eq.3** is capped by the velocity secondary setpoint.
 Since the PID will try to accelerate the joint to the goal position setpoint,
 the goal velocity is typically reached quickly. Of course, this is dependent
 on the PID paramters. The converted _v<sub>tgt</sub>_ to servo speed is the
