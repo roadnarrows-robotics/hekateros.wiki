@@ -55,7 +55,7 @@ is the control variable of the PID.
 ![PID](https://github.com/roadnarrows-robotics/hekateros/wiki/images/eq_pid.png)
 
 Term | Description
----- | ----
+---- | :----
 K<sub>_p_</sub> | Proportional gain.
 K<sub>_i_</sub> | Integral gain.
 K<sub>_d_</sub> | Derivative gain.
