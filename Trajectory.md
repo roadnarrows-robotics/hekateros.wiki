@@ -43,7 +43,7 @@ any previous setpoint.
 ![SP](https://github.com/roadnarrows-robotics/hekateros/wiki/images/eq_sp.png)
 
 Term | Description
----- | ----
+:---- | :----
 _p_<sub>goal</sub>    | Joint goal position (radians).
 _v_<sub>goal</sub>    | Joint goal velocity (radians/second).
 
@@ -55,7 +55,7 @@ is the control variable of the PID.
 ![PID](https://github.com/roadnarrows-robotics/hekateros/wiki/images/eq_pid.png)
 
 Term | Description
----- | :----
+:---- | :----
 K<sub>_p_</sub> | Proportional gain.
 K<sub>_i_</sub> | Integral gain.
 K<sub>_d_</sub> | Derivative gain.
@@ -72,7 +72,7 @@ velocity from the current joint velocity.
 ![PID](https://github.com/roadnarrows-robotics/hekateros/wiki/images/eq_delta_v_max.png)
 
 Term | Description
----- | ----
+:---- | :----
 _v<sub>cur</sub>_ | Joint current velocity (radians/second).
 &Delta;_v<sub>max</sub>_ | Delta maximum velocity from current velocity.
 _v_ | Output from PID (radians/second).
@@ -88,7 +88,7 @@ value written to the servo.
 ![PID](https://github.com/roadnarrows-robotics/hekateros/wiki/images/eq_sp_vel.png)
 
 Term | Description
----- | ----
+:---- | :----
 SP<sub>_v_</sub> | Velocity setpoint (radians/second).
 _v<sub>tgt</sub>_ | Joint target velocity on this execution cycle (radians/second).
 
