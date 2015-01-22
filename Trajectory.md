@@ -30,10 +30,10 @@ software and MoveIt!.
 The joint PID is described by a set of equations described below. A new 
 setpoint can be specified, asynchronously, any time by the upper
 controlling software (e.g. follow trajectory action server).
-The joint PIDs are executed every execution cycle and values writtend to the
-effected joint servos.
-See [PID Tuning](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#pid) for PID tuning paramters and
-[Execution](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#kinematic_hz) for real-time execution descriptions.
+The joint PIDs are executed every execution cycle with converted values written
+to the effected joint servos.
+See [PID](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#pid) and
+[Execution](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#kinematic_hz) for more details on real-time tuning.
 
 #### Eq.1) Joint PID Setpoint
 When a new goal position and velocity are specified for a joint, the
@@ -62,7 +62,7 @@ K<sub>_d_</sub> | Derivative gain.
 _e_ | Error  = SP<sub>_p_</sub> - PV 
 PV  | Process Variable = current joint position (radians).
 _t_ | Time or instantaneous time (the present)
-&tau; | Variable of integration; takes on values from time 0 to the present _t_.
+&#964; | Variable of integration; takes on values from time 0 to the present _t_.
 CV | Control Variable = joint velocity (radians/second).
 
 #### Eq.3) Limit Maximum Delta V
