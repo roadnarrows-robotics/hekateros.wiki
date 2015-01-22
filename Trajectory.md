@@ -30,10 +30,12 @@ software and MoveIt!.
 The joint PID is described by a set of equations described below. A new 
 setpoint can be specified, asynchronously, any time by the upper
 controlling software (e.g. follow trajectory action server).
-The joint PIDs are executed every execution cycle with converted values written
-to the effected joint servos.
-See [PID](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#pid) and
-[Execution](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#kinematic_hz) for more details on real-time tuning.
+The joint PIDs are executed every execution cycle with PID converted output
+written to the effected joint servos.
+See the [PID](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#pid)
+and
+[Execution](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#kinematic_hz)
+tuning parameters for more details.
 
 #### Eq.1) Joint PID Setpoint
 When a new goal position and velocity are specified for a joint, the
@@ -48,9 +50,10 @@ _p_<sub>goal</sub>    | Joint goal position (radians).
 _v_<sub>goal</sub>    | Joint goal velocity (radians/second).
 
 #### Eq.2) Joint PID
-The joint's PID is executed every cycle. The output of the PID is the
-control variable. Joint velocity causes joint movement and, so, velocity
-is the control variable of the PID.
+The joint's PID is executed every cycle. The output of the PID is called the
+control variable. The (modified) control variable is used as the new input into
+the joint kinematics.
+Because joint velocity causes joint movement, velocity is the control variable.
 
 ![PID](https://github.com/roadnarrows-robotics/hekateros/wiki/images/eq_pid.png)
 
