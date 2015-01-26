@@ -7,9 +7,10 @@ A waypoint is a set of vectors specifying joint position, velocity, and,
 optionally, acceleration, and load (torque).
 
 ## MoveIt!
-MoveIt! is one of the signature corner pieces of ROS. It provides visualizers
-of the virtual robot situated in virtual environments, along with a rich set of
-inverse kinematics plug-ins. 
+MoveIt! is one of the signature corner pieces of ROS.
+It provides a rich set of inverse kinematics plug-ins, along with 
+visualizers to display and control the virtual robot situated in virtual
+environments.
 
 When MoveIt! generates a trajectory, it produces a dense set of waypoints.
 Each waypoint is a tuple of joint position and velocity vectors.
@@ -28,7 +29,7 @@ software and MoveIt!.
 
 ### Joint PID
 The joint PID is described by a set of equations described below. A new 
-setpoint can be specified, asynchronously, any time by the upper
+setpoint can be specified, asynchronously, at any time by the upper
 controlling software (e.g. the follow trajectory action server).
 The joint PIDs are executed every execution cycle with PID converted output
 written to the effected joint servos.
@@ -42,7 +43,7 @@ wiki page for parameter tweaks of real-time performance.
 
 #### Eq.1) Joint PID Setpoint
 When a new goal position and velocity are specified for a joint, the
-joint PID's setpoint (SP) along with salient joint state value are set.
+joint PID setpoint (SP) along with salient joint state values are set.
 The PID is unwound of any residual errors from any previous setpoint.
 
 ![SP](https://github.com/roadnarrows-robotics/hekateros/wiki/images/eq_sp.png)
@@ -59,8 +60,8 @@ reading the current servo encoder position, converting to joint position (PV)
 and calculating the target joint velocity (CV). The CV is groomed and converted
 to a target servo speed value
 _s_ &#8712; [_-speed<sub>abs</sub>_, _speed<sub>abs</sub>_],
-where 0 is stop. Finally, all joints with updated _s_'s are written synchonously
-to the effected joint servos.
+where 0 is stop. Finally, all joints with updated _s_'s are written
+synchronously to the effected joint servos.
 
 ![PID](https://github.com/roadnarrows-robotics/hekateros/wiki/images/eq_pid.png)
 
@@ -152,4 +153,8 @@ defined by the distance metric:
 
 ![dist](https://github.com/roadnarrows-robotics/hekateros/wiki/images/eq_wp_dist.png)
 
-Both _epsilon_ and the _norm_ are defined in [Tuning](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning).
+Both the _epsilon_ and the _norm_ parameters are defined in
+[Trajectory](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#trajectory)
+section of the
+[Tuning](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning).
+wiki page.
