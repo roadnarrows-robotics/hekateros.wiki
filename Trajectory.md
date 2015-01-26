@@ -29,18 +29,21 @@ software and MoveIt!.
 ### Joint PID
 The joint PID is described by a set of equations described below. A new 
 setpoint can be specified, asynchronously, any time by the upper
-controlling software (e.g. follow trajectory action server).
+controlling software (e.g. the follow trajectory action server).
 The joint PIDs are executed every execution cycle with PID converted output
 written to the effected joint servos.
-See the [PID](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#pid)
+See the
+[Thread Execution](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#kinematic_hz)
 and
-[Execution](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#kinematic_hz)
-tuning parameters for more details.
+[Joint PID](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#pid)
+sections of the 
+[Tuning](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning)
+wiki page for parameter tweaks of real-time performance.
 
 #### Eq.1) Joint PID Setpoint
 When a new goal position and velocity are specified for a joint, the
-joint PID's setpoint (SP) is set. The PID is unwound of any residual errors from
-any previous setpoint.
+joint PID's setpoint (SP) along with salient joint state value are set.
+The PID is unwound of any residual errors from any previous setpoint.
 
 ![SP](https://github.com/roadnarrows-robotics/hekateros/wiki/images/eq_sp.png)
 
@@ -50,10 +53,14 @@ _p_<sub>goal</sub>    | Joint goal position (radians).
 _v_<sub>goal</sub>    | Joint goal velocity (radians/second).
 
 #### Eq.2) Joint PID
-The joint's PID is executed every cycle. The output of the PID is called the
-control variable. The (modified) control variable is used as the new input into
-the joint kinematics.
-Because joint velocity causes joint movement, velocity is the control variable.
+The joint's PID is executed every kinodynamic thread cycle.
+The control of a Hekateros joint position is done by
+reading the current servo encoder position, converting to joint position (PV)
+and calculating the target joint velocity (CV). The CV is groomed and converted
+to a target servo speed value
+_s_ &#8712; [_-speed<sub>abs</sub>_, _speed<sub>abs</sub>_],
+where 0 is stop. Finally, all joints with updated _s_'s are written synchonously
+to the effected joint servos.
 
 ![PID](https://github.com/roadnarrows-robotics/hekateros/wiki/images/eq_pid.png)
 
