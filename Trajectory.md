@@ -153,8 +153,8 @@ defined by the distance norm:
 
 ![dist](https://github.com/roadnarrows-robotics/hekateros/wiki/images/eq_wp_dist.png)
 
-Both the _epsilon_ and the _norm_ parameters are defined in
+Both the _epsilon_ and the _norm_ parameters are defined in the
 [Trajectory](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#trajectory)
-the section of the
+section of the
 [Tuning](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning).
 wiki page.
