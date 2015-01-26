@@ -148,13 +148,13 @@ v<sub>i,j</sub> specifying the velocity of joint j in radians/second.
 ![V](https://github.com/roadnarrows-robotics/hekateros/wiki/images/eq_vel_i_vec.png)
 
 The rule to deterimine if the current position **P<sub>cur</sub>** of the
-Hekateros is sufficiently close is the target waypoint _i_ is 
-defined by the distance metric:
+Hekateros is sufficiently close to the target waypoint _i_ is 
+defined by the distance norm:
 
 ![dist](https://github.com/roadnarrows-robotics/hekateros/wiki/images/eq_wp_dist.png)
 
 Both the _epsilon_ and the _norm_ parameters are defined in
 [Trajectory](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning#trajectory)
-section of the
+the section of the
 [Tuning](https://github.com/roadnarrows-robotics/hekateros/wiki/Tuning).
 wiki page.
