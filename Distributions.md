@@ -45,30 +45,60 @@ depiction of Zeus holding a lightning bolt or of Poseidon holding a trident.
 The item remains missing. I chose to embelish with a lightning bolt.
 
 ## Idas
-The little finger.
-The pinky.
-The virtual mic on a hand phone.
-The characteristic devilish pose used by Dr. Evil and Mini-Me. 
-January.
+<table>
+<tr>
+  <td rowspan="2">
+  <img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusIdas256.png" alt="Idas" title="the little finger" />
+  </td>
+  <td>Hekateros &le; 1.3</td>
+</tr>
+<tr>
+  <td>
+  * The little finger.
+  * The pinky.
+  * The virtual mic on a hand phone.
+  * The characteristic devilish pose used by Dr. Evil and Mini-Me. 
+  * January.
+  </td>
+</tr>
+</table>
 
 ### Prerequisites
 <table>
-<tr>
-  <td rowspan="6">
-  <img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusIdas256.png" alt="Idas" title="the little finger" />
-  </td>
-  <td>Branch</td><td>idas</td>
-</tr>
-<tr><td>ROS</td><td>groovy</td></tr>
-<tr><td>Host</td><td>Ubuntu 12.04 64-bit</td></tr>
-<tr><td>Target</td><td>Linaro OMAP Arm 32-bit</td></tr>
-<tr><td>RN Key Packages</td>
+<th>
+  <td>System</td><td>Version</td>
+</th>
+<tr><td>Hekateros Host</td><td>Ubuntu 12.04 64-bit</td></tr>
+<tr><td>Hekateros Target</td><td>Linaro OMAP Arm 32-bit</td></tr>
+<tr><td>ROS.org</td><td>groovy</td></tr>
+<tr><td>ROS Industrial</td>
   <td>
-  <ul>
-    <li>rnr-peripherals-dev 1.2.3+</li>
-    <li>rnr-dynamixel-dev 2.3.0+</li>
-    <li>rnr-hekateros-dev 3.1.0+</li>
-  </ul>
+    <table>
+    <tr><td>industrial_core</td><td>branch groovy-devel</td></tr>
+    </table>
+  </td>
+</tr>
+<tr><td>RoadNarrows ROS packages</td>
+  <td>
+    <table>
+      <tr><td>hekateros</td><td>branch idas-1.1.0</td></tr>
+      <tr><td>peripherals</td><td>branch idas-1.1.0</td></tr>
+    </table>
+  </td>
+</tr>
+<tr><td>RoadNarrows SDK Packages</td>
+  <td>
+    <table>
+      <tr><td>rnr-botsense-dev</td><td>3.0.4</td></tr>
+      <tr><td>rnr-dynamixel-dev</td><td>2.8.0</td></tr>
+      <tr><td>rnr-gpio-dev</td><td>1.2.0</td></tr>
+      <tr><td>rnr-hekateros-dev</td><td>3.2.0</td></tr>
+      <tr><td>rnr-i2c-dev</td><td>1.2.2</td></tr>
+      <tr><td>rnr-librnr-dev</td><td>1.13.0</td></tr>
+      <tr><td>rnr-libserial-dev</td><td>1.13.0</td></tr>
+      <tr><td>rnr-netmsgs-dev</td><td>1.1.2</td></tr>
+      <tr><td>rnr-peripherals-dev</td><td>1.2.3</td></tr>
+    </table>
   </td>
 </tr>
 </table>
@@ -89,6 +119,15 @@ the focus of development for this distribution. Features:
 * GStreamer camera support.
 
 ## Jasius
+<table>
+<tr>
+  <td rowspan="2">
+  <img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusJasius256.png" alt="Jasius" title="the ring finger" />
+  </td>
+  <td>Hekateros &ge; 2.0</td>
+</tr>
+<tr>
+  <td>
 The next distribution release. Planned features:
 * ROS Indigo
 * Ubuntu 14.04 64-bit host support.
@@ -98,3 +137,6 @@ The next distribution release. Planned features:
 * End effector SDK.
 * ROS Bridge.
 * Several TBD applications.
+  </td>
+</tr>
+</table>
