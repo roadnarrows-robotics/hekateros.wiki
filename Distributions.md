@@ -48,7 +48,7 @@ The item remains missing. I chose to embelish with a lightning bolt.
 <table>
 <tr>
   <td rowspan="2">
-  <img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusIdas256.png" alt="Idas" title="the little finger" />
+  <img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusIdas256.png" alt="Idas" dth="256px" height="256px" title="the little finger" />
   </td>
   <td>Hekateros &le; 1.3</td>
 </tr>
@@ -124,7 +124,7 @@ the focus of development for this distribution. Features:
 <table>
 <tr>
   <td rowspan="2">
-  <img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusJasius256.png" alt="Jasius" title="the ring finger" />
+  <img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusJasius256.png" width="256px" height="256px" alt="Jasius" title="the ring finger" />
   </td>
   <td>Hekateros &ge; 2.0</td>
 </tr>
