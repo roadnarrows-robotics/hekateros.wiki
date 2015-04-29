@@ -1,24 +1,14 @@
 # Hekateros Distributions
 <img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusAllFive256.png" alt="Artemisius Zeus" title="Artemisius Zeus"/>
-
-<table>
-<tr>
-<td style="width:260px;">
-<img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusAllFive256.png" alt="Artemisius Zeus" title="Artemisius Zeus"/>
-</td>
-<td>
 Hekateros distributions are managed by the <em>git</em> branch facilities on
 github.com.
-<br><br>
+
 After a target distribution is feature complete and stable,
 a release branch is created. Thereafter, only bug fixes will be applied
 to the branch until end-of-life. 
-<br><br>
+
 The <em><b>master</b></em> branch has major development activity and can be
 quite unstable. Using this branch is highly discouraged.
-</td>
-</tr>
-</table>
 
 ## Contents
 * [**Mythology**](https://github.com/roadnarrows-robotics/hekateros/wiki/Distributions#greek-mythology-theme)
@@ -45,7 +35,7 @@ It is unclear whether the statue was a
 depiction of Zeus holding a lightning bolt or of Poseidon holding a trident.
 The item remains missing. I chose to embelish with a lightning bolt.
 
-## Idas
+## &#10687; Idas
 <table>
 <tr>
   <td rowspan="2" style="width:260px;">
@@ -118,7 +108,7 @@ the focus of development for this distribution. Features:
 * Basic MoveIt! support.
 * GStreamer camera support.
 
-## Jasius
+## &#10687; Jasius
 <table>
 <tr>
   <td rowspan="2" style="width:260px;">
