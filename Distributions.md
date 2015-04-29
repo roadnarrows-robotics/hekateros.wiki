@@ -48,12 +48,15 @@ The item remains missing. I chose to embelish with a lightning bolt.
 <table>
 <tr>
   <td rowspan="2">
-  <img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusIdas256.png" alt="Idas" dth="256px" height="256px" title="the little finger" />
+  <img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusIdas256.png" alt="Idas" width="256px" height="256px" title="the little finger" />
   </td>
   <td>Hekateros &le; 1.3</td>
 </tr>
 <tr>
   <td>
+Idas is the first official software release of Hekateros.
+It provides basic robotic functionality under ROS.
+    <p>aka:</p>
     <ul>
       <li>The little finger.</li>
       <li>The pinky.</li>
@@ -67,27 +70,17 @@ The item remains missing. I chose to embelish with a lightning bolt.
 
 ### Prerequisites
 <table>
-<tr>
-  <th>System</th><th>Version</th>
+<tr style="text-align:left">
+  <th>System</th><th>Component</th><th>Branch/Version</th>
 </tr>
-<tr><td>Hekateros Host</td><td>Ubuntu 12.04 64-bit</td></tr>
-<tr><td>Hekateros Target</td><td>Linaro OMAP Arm 32-bit</td></tr>
-<tr><td>ROS.org</td><td>groovy</td></tr>
-<tr><td>ROS Industrial</td>
-  <td>
-    <table>
-    <tr><td>industrial_core</td><td>branch groovy-devel</td></tr>
-    </table>
-  </td>
-</tr>
-<tr><td>RoadNarrows ROS packages</td>
-  <td>
-    <table>
-      <tr><td>hekateros</td><td>branch idas-1.1.0</td></tr>
-      <tr><td>peripherals</td><td>branch idas-1.1.0</td></tr>
-    </table>
-  </td>
-</tr>
+<tr><td>Hekateros Host</td><td>OS</td><td>Ubuntu 12.04 64-bit</td></tr>
+<tr><td>Hekateros Target</td><td>OS</td>Linaro 3.5.0 OMAP Arm 32-bit</td></tr>
+<tr><td>ROS.org</td><td>ros-groovy-PACKAGE<td>groovy</td></tr>
+<tr><td>ROS Industrial</td><td>industrial_core</td>
+      <td>branch groovy-devel</td></tr>
+<tr><td rowspan="2">RoadNarrows ROS packages</td>
+  <td>hekateros</td><td>branch idas-1.1.0</td></tr>
+<tr><td></td><td>peripherals</td><td>branch idas-1.1.0</td></tr>
 <tr><td>RoadNarrows SDK Packages</td>
   <td>
     <table>
