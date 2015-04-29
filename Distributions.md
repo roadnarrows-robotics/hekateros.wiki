@@ -54,20 +54,22 @@ The item remains missing. I chose to embelish with a lightning bolt.
 </tr>
 <tr>
   <td>
-  * The little finger.
-  * The pinky.
-  * The virtual mic on a hand phone.
-  * The characteristic devilish pose used by Dr. Evil and Mini-Me. 
-  * January.
+    <ul>
+      <li>The little finger.</li>
+      <li>The pinky.</li>
+      <li>The virtual mic on a hand phone.</li>
+      <li>The characteristic devilish pose used by Dr. Evil and Mini-Me. </li>
+      <li>January.</li>
+    </ul>
   </td>
 </tr>
 </table>
 
 ### Prerequisites
 <table>
-<th>
-  <td>System</td><td>Version</td>
-</th>
+<tr>
+  <th>System</th><th>Version</th>
+</tr>
 <tr><td>Hekateros Host</td><td>Ubuntu 12.04 64-bit</td></tr>
 <tr><td>Hekateros Target</td><td>Linaro OMAP Arm 32-bit</td></tr>
 <tr><td>ROS.org</td><td>groovy</td></tr>
@@ -89,15 +91,15 @@ The item remains missing. I chose to embelish with a lightning bolt.
 <tr><td>RoadNarrows SDK Packages</td>
   <td>
     <table>
-      <tr><td>rnr-botsense-dev</td><td>3.0.4</td></tr>
-      <tr><td>rnr-dynamixel-dev</td><td>2.8.0</td></tr>
-      <tr><td>rnr-gpio-dev</td><td>1.2.0</td></tr>
-      <tr><td>rnr-hekateros-dev</td><td>3.2.0</td></tr>
-      <tr><td>rnr-i2c-dev</td><td>1.2.2</td></tr>
-      <tr><td>rnr-librnr-dev</td><td>1.13.0</td></tr>
-      <tr><td>rnr-libserial-dev</td><td>1.13.0</td></tr>
-      <tr><td>rnr-netmsgs-dev</td><td>1.1.2</td></tr>
-      <tr><td>rnr-peripherals-dev</td><td>1.2.3</td></tr>
+      <tr><td>rnr-botsense-dev</td><td>&ge; 3.0.4</td></tr>
+      <tr><td>rnr-dynamixel-dev</td><td>&ge; 2.8.0</td></tr>
+      <tr><td>rnr-gpio-dev</td><td>&ge; 1.2.0</td></tr>
+      <tr><td>rnr-hekateros-dev</td><td>&ge; 3.2.0</td></tr>
+      <tr><td>rnr-i2c-dev</td><td>&ge; 1.2.2</td></tr>
+      <tr><td>rnr-librnr-dev</td><td>&ge; 1.13.0</td></tr>
+      <tr><td>rnr-libserial-dev</td><td>&ge; 1.13.0</td></tr>
+      <tr><td>rnr-netmsgs-dev</td><td>&ge; 1.1.2</td></tr>
+      <tr><td>rnr-peripherals-dev</td><td>&ge; 1.2.3</td></tr>
     </table>
   </td>
 </tr>
@@ -129,14 +131,16 @@ the focus of development for this distribution. Features:
 <tr>
   <td>
 The next distribution release. Planned features:
-* ROS Indigo
-* Ubuntu 14.04 64-bit host support.
-* New Arm multi-core target processor.
-* Faster real-time performance.
-* Integrated vision processing.
-* End effector SDK.
-* ROS Bridge.
-* Several TBD applications.
+<ul>
+  <li>ROS Indigo</li>
+  <li>Ubuntu 14.04 64-bit host support.</li>
+  <li>New Arm multi-core target processor.</li>
+  <li>Faster real-time performance.</li>
+  <li>Integrated vision processing.</li>
+  <li>End effector SDK.</li>
+  <li>ROS Bridge.</li>
+  <li>Several TBD applications.</li>
+</ul>
   </td>
 </tr>
 </table>
