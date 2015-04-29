@@ -39,19 +39,21 @@ The item remains missing. I chose to embelish with a lightning bolt.
 ## &#10687; Idas
 <img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusIdas256.png" alt="Idas" title="the little finger" />
 
-Hekateros &le; 1.3
+**Hekateros &le; 1.3**
 
 Idas is the first official software release of Hekateros.
 It provides basic robotic functionality under ROS.
 
-AKA:
-<ul>
-  <li>The little finger.</li>
-  <li>The pinky.</li>
-  <li>The virtual mic on a hand phone.</li>
-  <li>The characteristic devilish pose used by Dr. Evil and Mini-Me. </li>
-  <li>January.</li>
-</ul>
+A.K.A:
+The little finger
+&#183;
+The pinky
+&#183;
+The virtual mic on a hand phone
+&#183;
+The characteristic devilish pose used by Dr. Evil and Mini-Me
+&#183;
+January
 
 ### Prerequisites
 <table>
@@ -70,21 +72,16 @@ AKA:
 <tr><td rowspan="2">Hekateros ROS</td>
   <td>hekateros</td><td>branch idas-1.1.0</td></tr>
 <tr><td>peripherals</td><td>branch idas-1.1.0</td></tr>
-<tr><td>RoadNarrows SDK Packages</td>
-  <td>
-    <table>
-      <tr><td>rnr-botsense-dev</td><td>&ge; 3.0.4</td></tr>
-      <tr><td>rnr-dynamixel-dev</td><td>&ge; 2.8.0</td></tr>
-      <tr><td>rnr-gpio-dev</td><td>&ge; 1.2.0</td></tr>
-      <tr><td>rnr-hekateros-dev</td><td>&ge; 3.2.0</td></tr>
-      <tr><td>rnr-i2c-dev</td><td>&ge; 1.2.2</td></tr>
-      <tr><td>rnr-librnr-dev</td><td>&ge; 1.13.0</td></tr>
-      <tr><td>rnr-libserial-dev</td><td>&ge; 1.13.0</td></tr>
-      <tr><td>rnr-netmsgs-dev</td><td>&ge; 1.1.2</td></tr>
-      <tr><td>rnr-peripherals-dev</td><td>&ge; 1.2.3</td></tr>
-    </table>
-  </td>
-</tr>
+<tr rowspan="9"><td>RoadNarrows SDK Packages</td>
+  <td>rnr-botsense-dev</td><td>&ge; 3.0.4</td></tr>
+<tr><td>rnr-dynamixel-dev</td><td>&ge; 2.8.0</td></tr>
+<tr><td>rnr-gpio-dev</td><td>&ge; 1.2.0</td></tr>
+<tr><td>rnr-hekateros-dev</td><td>&ge; 3.2.0</td></tr>
+<tr><td>rnr-i2c-dev</td><td>&ge; 1.2.2</td></tr>
+<tr><td>rnr-librnr-dev</td><td>&ge; 1.13.0</td></tr>
+<tr><td>rnr-libserial-dev</td><td>&ge; 1.13.0</td></tr>
+<tr><td>rnr-netmsgs-dev</td><td>&ge; 1.1.2</td></tr>
+<tr><td>rnr-peripherals-dev</td><td>&ge; 1.2.3</td></tr>
 </table>
 
 ### Description
@@ -103,15 +100,10 @@ the focus of development for this distribution. Features:
 * GStreamer camera support.
 
 ## &#10687; Jasius
-<table>
-<tr>
-  <td rowspan="2" style="width:260px;">
-  <img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusJasius256.png" alt="Jasius" title="the ring finger" />
-  </td>
-  <td>Hekateros &ge; 2.0</td>
-</tr>
-<tr>
-  <td>
+<img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusJasius256.png" alt="Jasius" title="the ring finger" />
+
+**Hekateros &ge; 2.0**
+
 The next distribution release. Planned features:
 <ul>
   <li>ROS Indigo</li>
@@ -123,6 +115,3 @@ The next distribution release. Planned features:
   <li>ROS Bridge.</li>
   <li>Several TBD applications.</li>
 </ul>
-  </td>
-</tr>
-</table>
