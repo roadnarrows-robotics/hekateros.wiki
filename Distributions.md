@@ -1,5 +1,6 @@
 # Hekateros Distributions
 <img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusAllFive256.png" alt="Artemisius Zeus" title="Artemisius Zeus"/>
+
 Hekateros distributions are managed by the <em>git</em> branch facilities on
 github.com.
 
@@ -10,12 +11,12 @@ to the branch until end-of-life.
 The <em><b>master</b></em> branch has major development activity and can be
 quite unstable. Using this branch is highly discouraged.
 
-## Contents
+### Contents
 * [**Mythology**](https://github.com/roadnarrows-robotics/hekateros/wiki/Distributions#greek-mythology-theme)
-* [**Idas**](https://github.com/roadnarrows-robotics/hekateros/wiki/Distributions#idas)
-* [**Jasius**](https://github.com/roadnarrows-robotics/hekateros/wiki/Distributions#jasius)
+* [**Idas**](https://github.com/roadnarrows-robotics/hekateros/wiki/Distributions#-idas)
+* [**Jasius**](https://github.com/roadnarrows-robotics/hekateros/wiki/Distributions#-jasius)
 
-## Greek Mythology Theme
+### Greek Mythology Theme
 The Hekateros robotic manipulator is named after the ancient god of the same
 name in Greek mythology.
 In that mythology, Hekateros was the daimon, or spirit, of the
@@ -36,28 +37,21 @@ depiction of Zeus holding a lightning bolt or of Poseidon holding a trident.
 The item remains missing. I chose to embelish with a lightning bolt.
 
 ## &#10687; Idas
-<table>
-<tr>
-  <td rowspan="2" style="width:260px;">
-  <img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusIdas256.png" alt="Idas" title="the little finger" />
-  </td>
-  <td>Hekateros &le; 1.3</td>
-</tr>
-<tr>
-  <td>
+<img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusIdas256.png" alt="Idas" title="the little finger" />
+
+Hekateros &le; 1.3
+
 Idas is the first official software release of Hekateros.
 It provides basic robotic functionality under ROS.
-    <p>aka:</p>
-    <ul>
-      <li>The little finger.</li>
-      <li>The pinky.</li>
-      <li>The virtual mic on a hand phone.</li>
-      <li>The characteristic devilish pose used by Dr. Evil and Mini-Me. </li>
-      <li>January.</li>
-    </ul>
-  </td>
-</tr>
-</table>
+
+AKA:
+<ul>
+  <li>The little finger.</li>
+  <li>The pinky.</li>
+  <li>The virtual mic on a hand phone.</li>
+  <li>The characteristic devilish pose used by Dr. Evil and Mini-Me. </li>
+  <li>January.</li>
+</ul>
 
 ### Prerequisites
 <table>
