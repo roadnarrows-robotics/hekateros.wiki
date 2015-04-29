@@ -2,8 +2,8 @@
 
 <table>
 <tr>
-<td>
-<img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusAllFive256.png" alt="test" />
+<td style="width:260px;">
+<img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusAllFive256.png" alt="Artemisius Zeus" title="Artemisius Zeus"/>
 </td>
 <td>
 Hekateros distributions are managed by the <em>git</em> branch facilities on
@@ -47,8 +47,8 @@ The item remains missing. I chose to embelish with a lightning bolt.
 ## Idas
 <table>
 <tr>
-  <td rowspan="2">
-  <img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusIdas256.png" alt="Idas" width="256px" height="256px" title="the little finger" />
+  <td rowspan="2" style="width:260px;">
+  <img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusIdas256.png" alt="Idas" title="the little finger" />
   </td>
   <td>Hekateros &le; 1.3</td>
 </tr>
@@ -73,14 +73,18 @@ It provides basic robotic functionality under ROS.
 <tr style="text-align:left">
   <th>System</th><th>Component</th><th>Branch/Version</th>
 </tr>
-<tr><td>Hekateros Host</td><td>OS</td><td>Ubuntu 12.04 64-bit</td></tr>
-<tr><td>Hekateros Target</td><td>OS</td>Linaro 3.5.0 OMAP Arm 32-bit</td></tr>
+<tr>
+  <td>Hekateros Host</td><td>OS</td><td>Ubuntu 12.04 64-bit</td>
+</tr>
+<tr>
+  <td>Hekateros Target</td><td>OS</td><td>Linaro 3.5.0 OMAP Arm 32-bit</td>
+</tr>
 <tr><td>ROS.org</td><td>ros-groovy-PACKAGE<td>groovy</td></tr>
 <tr><td>ROS Industrial</td><td>industrial_core</td>
       <td>branch groovy-devel</td></tr>
-<tr><td rowspan="2">RoadNarrows ROS packages</td>
+<tr><td rowspan="2">Hekateros ROS</td>
   <td>hekateros</td><td>branch idas-1.1.0</td></tr>
-<tr><td></td><td>peripherals</td><td>branch idas-1.1.0</td></tr>
+<tr><td>peripherals</td><td>branch idas-1.1.0</td></tr>
 <tr><td>RoadNarrows SDK Packages</td>
   <td>
     <table>
@@ -116,8 +120,8 @@ the focus of development for this distribution. Features:
 ## Jasius
 <table>
 <tr>
-  <td rowspan="2">
-  <img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusJasius256.png" width="256px" height="256px" alt="Jasius" title="the ring finger" />
+  <td rowspan="2" style="width:260px;">
+  <img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusJasius256.png" alt="Jasius" title="the ring finger" />
   </td>
   <td>Hekateros &ge; 2.0</td>
 </tr>
