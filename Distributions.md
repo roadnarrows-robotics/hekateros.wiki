@@ -39,7 +39,7 @@ The item remains missing. I chose to embelish with a lightning bolt.
 ## &#10687; Idas
 <img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusIdas256.png" alt="Idas" title="the little finger" />
 
-**Hekateros &le; 1.3**
+### Hekateros &le; 1.3
 
 Idas is the first official software release of Hekateros.
 It provides basic robotic functionality under ROS.
@@ -102,7 +102,7 @@ the focus of development for this distribution. Features:
 ## &#10687; Jasius
 <img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusJasius256.png" alt="Jasius" title="the ring finger" />
 
-**Hekateros &ge; 2.0**
+### Hekateros &ge; 2.0
 
 The next distribution release. Planned features:
 <ul>

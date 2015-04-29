@@ -38,8 +38,8 @@ then clone from the GitHub repository. For Idas distribution:
 cd /opt/hekateros_ros/src
 rm -fr peripherals
 rm -fr hekateros
-git clone https://github.com/roadnarrows-robotics/peripherals --branch idas
-git clone https://github.com/roadnarrows-robotics/hekateros --branch idas
+git clone https://github.com/roadnarrows-robotics/peripherals --branch idas-1.1.0
+git clone https://github.com/roadnarrows-robotics/hekateros --branch idas-1.1.0
 ``` 
 See 
 [**Distribution Releases**](https://github.com/roadnarrows-robotics/hekateros/wiki/Distributions) for available release branches.

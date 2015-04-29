@@ -76,6 +76,7 @@ Also install the python-imaging libraries for GUI support.
 sudo apt-get install python-imaging python-imaging-tk
 ```
 
+<!---
 The next two sub-steps will be automated in the future. But for now require manual execution.
 
 Download and install the dynamic linker configuration file and update the system cache.
@@ -88,6 +89,7 @@ Download and install the rnr-config.cmake file. This file informs RoadNarrows RO
 ```bash
 sudo wget -P /usr/local/lib/cmake/rnr http://roadnarrows.com/distro/extras/rnr-config.cmake
 ```
+-->
 
 Finally - You are ready to install the Hekateros ROS packages!!!
 
@@ -107,8 +109,8 @@ catkin_init_workspace
 
 Clone the required ROS packages inside the catkin_rnr/src directory
 ``` bash
-git clone http://github.com/roadnarrows-robotics/hekateros --branch idas
-git clone http://github.com/roadnarrows-robotics/peripherals --branch idas
+git clone http://github.com/roadnarrows-robotics/hekateros --branch idas-1.1.0
+git clone http://github.com/roadnarrows-robotics/peripherals --branch idas-1.1.0
 git clone https://github.com/ros-industrial/industrial_core --branch groovy-devel
 ```
 
