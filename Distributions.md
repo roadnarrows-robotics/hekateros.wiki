@@ -72,7 +72,7 @@ January
 <tr><td rowspan="2">Hekateros ROS</td>
   <td>hekateros</td><td>branch idas-1.1.0</td></tr>
 <tr><td>peripherals</td><td>branch idas-1.1.0</td></tr>
-<tr rowspan="9"><td>RoadNarrows SDK Packages</td>
+<tr><td rowspan="9">RoadNarrows SDK Packages</td>
   <td>rnr-botsense-dev</td><td>&ge; 3.0.4</td></tr>
 <tr><td>rnr-dynamixel-dev</td><td>&ge; 2.8.0</td></tr>
 <tr><td>rnr-gpio-dev</td><td>&ge; 1.2.0</td></tr>
