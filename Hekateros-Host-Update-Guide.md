@@ -6,7 +6,7 @@ RoadNarrows maintains a debian package repository for their core software librar
 
 Update the required RoadNarrows packages
 ``` bash
-sudo apt-get install rnr-hekateros-dev rnr-peripherals-dev
+sudo apt-get upgrade rnr-hekateros-dev rnr-peripherals-dev
 ```
 
 ### &#9654; Step Two: Installing the Hekateros ROS packages
@@ -33,8 +33,8 @@ then clone from the GitHub repository. For Idas distribution:
 cd /opt/hekateros_ros/src
 rm -fr peripherals
 rm -fr hekateros
-git clone https://github.com/roadnarrows-robotics/peripherals --branch idas
-git clone https://github.com/roadnarrows-robotics/hekateros --branch idas
+git clone https://github.com/roadnarrows-robotics/peripherals --branch idas-1.1.0
+git clone https://github.com/roadnarrows-robotics/hekateros --branch idas-1.1.0
 ``` 
 See 
 [**Distribution Releases**](https://github.com/roadnarrows-robotics/hekateros/wiki/Distributions) for available release branches.
