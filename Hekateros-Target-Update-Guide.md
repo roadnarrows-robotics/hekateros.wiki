@@ -1,9 +1,6 @@
 ### Prerequisites
 * All commands below execute on target via a terminal window connected to the Hekateros console port or by an ssh window.
 * Software upgrade requires Hekateros to have network connectivity and DNS services.
-<!---
-* The software installation procedures must have completed. (Preloaded for Heketeros v1.3+) (For those few arms with versions v1.1 or v1.2, see [**Target Installation**](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Target-Installation-Guide).)
--->
 
 ### &#9654; Step One: Stop All Hekateros Services
 ```bash

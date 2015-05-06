@@ -39,7 +39,7 @@ The item remains missing. I chose to embelish with a lightning bolt.
 ## &#10687; Idas
 <img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusIdas256.png" alt="Idas" title="the little finger" />
 
-### Hekateros &le; 1.3
+### Hekateros &lt; 2.0
 
 Idas is the first official software release of Hekateros.
 It provides basic robotic functionality under ROS.
