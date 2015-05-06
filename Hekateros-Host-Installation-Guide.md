@@ -12,7 +12,10 @@ The Hekateros ROS packages are supported under Ubuntu Linux 12.04 (64 bit). Effe
 **Instructions for installing Ubuntu 12.04 (Long Term Support LTS) 64-Bit can be found here:**
   * [http://www.ubuntu.com/download/desktop](http://www.ubuntu.com/download/desktop) - (be sure to install the 64 bit version!)
 
-### &#9654; Step Two: Install ROS (Groovy or newer)
+### &#9654; Step Two: Install ROS
+**&#8658; Note:**
+For Hekateros versions &le; 2.0, ROS Groovy must be installed.
+
 **Instructions for installing ROS on you new Ubuntu System can be found here:**
   * [http://www.ros.org/wiki/groovy/Installation/Ubuntu](http://www.ros.org/wiki/groovy/Installation/Ubuntu)
 
@@ -96,7 +99,8 @@ Finally - You are ready to install the Hekateros ROS packages!!!
 ### &#9654; Step Four: Installing the Hekateros ROS packages
 We recommend overlaying the Hekateros ROS packages on your existing ROS installation using a catkin workspace (see [Catkin Tutorials](http://www.ros.org/wiki/catkin/Tutorials/)).
 
-Create a directory for your catkin workspace (for example in your home directory)
+Create a directory for your catkin workspace (for example in your home
+directory)
 ``` bash
 mkdir -p ~/catkin_rnr/src
 ```
@@ -145,20 +149,50 @@ fi
 unset ros_base ros_ws
 ```
 
-### &#9654; Step Five: Perform an Installation Sanity Check
-At this point, the Hekateros ROS packages should be installed, and your system should be configured. To verify, please run the hekateros_control sanity_check_installation script.
+### &#9654; Step Five: Optional Packages
+#### GStreamer
+Hekateros End Effector camera (EECam) default video access uses GStreamer.
+GStreamer is a library for constructing mult-media compones, including video
+streaming across a network.
+(See [GStreamer](http://gstreamer.freedesktop.org/).)
 
+Install the GStreamer requisites:
+```bash
+sudo apt-get install libgstreamer0.10-dev
+sudo apt-get install libgstreamer-plugins-base0.10-dev
+sudo apt-get install gstreamer0.10-tools
+sudo apt-get install gstreamer-dbus-media-service
+sudo apt-get install gstreamer0.10-ffmpeg
+sudo apt-get install gstreamer0.10-plugins-base
+sudo apt-get install gstreamer0.10-plugins-good
+```
+
+### &#9654; Step Six: Perform an Installation Sanity Check
+At this point, the Hekateros ROS packages should be installed, and your system
+should be configured. To verify, please run the hekateros_control sanity check
+procedures.
+
+#### Verify Basic ROS 
 Start the ROS master in a separate window:
 ``` bash
 roscore
 ```
 
-Now run the following script. A graphical interface should pop-up. It will not connect to the Hekateros, so no state information is displayed.
+Now run the following node. A graphical user interface should pop-up.
+It will not connect to a real Hekateros, so no state information is displayed.
+But the GUI should be displayed after connected with ``roscore`` services.
 ```bash
 rosrun hekateros_control hek_panel
 ```
 
-For any ROS node to run, the ROS master must be running. Each Hekateros is its own ROS master. The environmental variable ROS_MASTER_URI points to desired ROS master. Note the Hekateros is assumed to be connected to the LAN/WAN and has host name hekateros.
+Now kill (CTRL-C) both ``roscore`` and ``hek_panel``.
+
+#### Verify ROS Connectivity With Hekateros
+For any ROS node to run, the ROS master must be running.
+Each Hekateros is its own ROS master. The environmental variable
+**ROS_MASTER_URI** points to desired ROS master.
+Note the Hekateros is assumed to be connected to the LAN/WAN and has host name
+hekateros.
 ``` bash
 export ROS_MASTER_URI="http://hekateros:11311"
 ```

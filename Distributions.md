@@ -13,8 +13,8 @@ quite unstable. Using this branch is highly discouraged.
 
 ### Contents
 * [**Mythology**](https://github.com/roadnarrows-robotics/hekateros/wiki/Distributions#greek-mythology-theme)
-* [**Idas**](https://github.com/roadnarrows-robotics/hekateros/wiki/Distributions#-idas)
-* [**Jasius**](https://github.com/roadnarrows-robotics/hekateros/wiki/Distributions#-jasius)
+* [**Idas (latest)**](https://github.com/roadnarrows-robotics/hekateros/wiki/Distributions#-idas)
+* [**Jasius (in development)**](https://github.com/roadnarrows-robotics/hekateros/wiki/Distributions#-jasius)
 
 ### Greek Mythology Theme
 The Hekateros robotic manipulator is named after the ancient god of the same
