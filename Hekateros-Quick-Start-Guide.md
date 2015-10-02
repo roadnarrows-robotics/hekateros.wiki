@@ -20,15 +20,15 @@
 ### Authors
 Robin Knight, Maurice Woods & Daniel Packard
 <br>RoadNarrows LLC
-<br>1151 Eagle Drive, #140
-<br>Loveland, Colorado USA 80537
+<br>3550 Frontier Ave Unit A2
+<br>Boulder, CO 80301
 ### Editors
 Kim Wheeler, Daniel Packard, & Collin Horvat
 <br>RoadNarrows LLC
 ### Trademark Acknowledgements
 Hekateros is a trademark of RoadNarrows LLC.
 ### Legal Notice
-The authors of this document have used their best efforts in preparing and validating the accuracy contained within. The authors and RoadNarrows Intelligent Systems make no warranty of any kind, expressed or implied, with regard to this documents accuracy. The authors and RoadNarrows LLC are not liable nor take any responsibility for any errors found in the document.
+The authors of this document have used their best efforts in preparing and validating the accuracy contained within. The authors and RoadNarrows LLC make no warranty of any kind, expressed or implied, with regard to this documents accuracy. The authors and RoadNarrows LLC are not liable nor take any responsibility for any errors found in the document.
 RoadNarrows LLC reserves the right to make changes to this document at any time and without notice.
 
 ***
@@ -391,8 +391,7 @@ Going through this process will work around a DNS server (or lack thereof). Inst
 
 ***
 ## Support Links
-Hekateros support is backed by RoadNarrows and its community of roboticists who are ready and willing to help with any questions or  issues that may arise while you explore the manipulator.
-Support can be found from several places, starting at the yet-to-be-identified Hekateros support page, hopefully on github.
+Hekateros support is primarily on this github repository. 
 
-RoadNarrows support is currently by email:
+For direct email support contact us:
 support@roadnarrows.com
