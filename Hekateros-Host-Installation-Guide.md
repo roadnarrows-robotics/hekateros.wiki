@@ -54,7 +54,32 @@ echo "source /opt/ros/groovy/setup.bash" >> ~/.bashrc
 ### &#9654; Step Three: Install RoadNarrows System SDK Dependencies
 RoadNarrows maintains a debian package repository for their core software libraries. 
 
-Add the RoadNarrows GPG public key using "apt-key add"
+#### &#9654; New
+
+The RoadNarrows repos have moved!
+```bash
+wget -O - http://distro.roadnarrows.com/distro.roadnarrows.key | sudo apt-key add -
+```
+
+Add the RoadNarrows repository to your list of apt-get sources
+
+##### Stable
+
+``` bash
+sudo sh -c "echo 'deb [arch=amd64] http://distro.roadnarrows.com/repo-stable trusty main' > /etc/apt/sources.list.d/rnr.sources.list" 
+```
+
+##### Unstable
+
+``` bash
+sudo sh -c "echo 'deb [arch=amd64] http://distro.roadnarrows.com/repo trusty unstable' > /etc/apt/sources.list.d/rnr.sources.list" 
+```
+
+#### &#9654; Legacy
+
+The RoadNarrows legacy repos. Only use for RoadNarrows robots with 
+gumstix overo processors and Ubuntu 12.04 hosts.
+
 ```bash
 wget -O - http://roadnarrows.com/packages.roadnarrows.key | sudo apt-key add -
 ```
