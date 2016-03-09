@@ -89,6 +89,8 @@ Add the RoadNarrows repository to your list of apt-get sources
 sudo sh -c "echo 'deb [arch=amd64] http://roadnarrows.com/distro/apt precise main' > /etc/apt/sources.list.d/rnr.sources.list" 
 ```
 
+#### &#9654; Apt Update and Install
+
 Update the apt cache
 ``` bash
 sudo apt-get update
