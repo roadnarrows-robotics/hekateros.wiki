@@ -8,11 +8,11 @@ The Hekateros ROS packages are supported under Ubuntu Linux 12.04 (64 bit). Effe
 * [Setup Git](https://help.github.com/articles/set-up-git)
 * [linuxcommand.org](http://www.linuxcommand.org/)
 
-### &#9654; Step One: Install Ubuntu 12.04 (64-Bit)
+### &#9654; Step 1: Install Ubuntu 12.04 (64-Bit)
 **Instructions for installing Ubuntu 12.04 (Long Term Support LTS) 64-Bit can be found here:**
   * [http://www.ubuntu.com/download/desktop](http://www.ubuntu.com/download/desktop) - (be sure to install the 64 bit version!)
 
-### &#9654; Step Two: Install ROS
+### &#9654; Step 2: Install ROS
 **&#8658; Note:**
 For Hekateros versions &le; 2.0, ROS Groovy must be installed.
 
@@ -51,10 +51,10 @@ echo "source /opt/ros/groovy/setup.bash" >> ~/.bashrc
 ```
 **Before moving on, please follow some of the [ROS Tutorials](http://www.ros.org/wiki/ROS/Tutorials).**
 
-### &#9654; Step Three: Install RoadNarrows System SDK Dependencies
+### &#9654; Step 3: Install RoadNarrows System SDK Dependencies
 RoadNarrows maintains a debian package repository for their core software libraries. 
 
-#### &#9654; New
+#### &#9654; Official Repositories
 
 The RoadNarrows repos have moved!
 ```bash
@@ -75,7 +75,7 @@ sudo sh -c "echo 'deb [arch=amd64] http://distro.roadnarrows.com/repo-stable tru
 sudo sh -c "echo 'deb [arch=amd64] http://distro.roadnarrows.com/repo trusty unstable' > /etc/apt/sources.list.d/rnr.sources.list" 
 ```
 
-#### &#9654; Legacy
+#### &#9654; Legacy Repositories
 
 The RoadNarrows legacy repos. Only use for RoadNarrows robots with 
 gumstix overo processors and Ubuntu 12.04 hosts.
@@ -123,7 +123,7 @@ sudo wget -P /usr/local/lib/cmake/rnr http://roadnarrows.com/distro/extras/rnr-c
 
 Finally - You are ready to install the Hekateros ROS packages!!!
 
-### &#9654; Step Four: Installing the Hekateros ROS packages
+### &#9654; Step 4: Installing the Hekateros ROS packages
 We recommend overlaying the Hekateros ROS packages on your existing ROS installation using a catkin workspace (see [Catkin Tutorials](http://www.ros.org/wiki/catkin/Tutorials/)).
 
 Create a directory for your catkin workspace (for example in your home
@@ -176,7 +176,7 @@ fi
 unset ros_base ros_ws
 ```
 
-### &#9654; Step Five: Optional Packages
+### &#9654; Step 5: Optional Packages
 #### GStreamer
 Hekateros End Effector camera (EECam) default video access uses GStreamer.
 GStreamer is a library for constructing mult-media compones, including video
@@ -194,7 +194,7 @@ sudo apt-get install gstreamer0.10-plugins-base
 sudo apt-get install gstreamer0.10-plugins-good
 ```
 
-### &#9654; Step Six: Perform an Installation Sanity Check
+### &#9654; Step 6: Perform an Installation Sanity Check
 At this point, the Hekateros ROS packages should be installed, and your system
 should be configured. To verify, please run the hekateros_control sanity check
 procedures.
