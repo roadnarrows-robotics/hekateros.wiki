@@ -1,0 +1,59 @@
+## Overview
+The Hekateros target platform is shipped pre-packaged with the requisite
+software and configuration. So the following steps are only needed if:
+
+* Your Hekateros hardware is verion 2.0+
+* And your apt repository source list and keys applied to the old RoadNarrows
+repos 
+
+### Official Repositories
+
+#### &#9654; 1. Setup your keys
+```bash
+wget -O - http://distro.roadnarrows.com/distro.roadnarrows.key | sudo apt-key add -
+```
+
+#### &#9654; 2. Setup your sources.list
+
+##### 2.a Stable repository
+
+``` bash
+sudo sh -c "echo 'deb [arch=armhf] http://distro.roadnarrows.com/repo-stable trusty main' > /etc/apt/sources.list.d/rnr.sources.list" 
+```
+
+##### 2.b Unstable repository
+
+``` bash
+sudo sh -c "echo 'deb [arch=armhf] http://distro.roadnarrows.com/repo trusty unstable' > /etc/apt/sources.list.d/rnr.sources.list" 
+```
+
+### Legacy Repositories
+
+The RoadNarrows legacy repos. Only use for RoadNarrows robots with 
+gumstix overo processors and Ubuntu 12.04 hosts.
+
+#### &#9654; 1. Setup your keys
+```bash
+wget -O - http://roadnarrows.com/packages.roadnarrows.key | sudo apt-key add -
+```
+
+#### &#9654; 2. Setup your sources.list
+Add the RoadNarrows repository to your list of apt-get sources
+``` bash
+sudo sh -c "echo 'deb [arch=amd64] http://roadnarrows.com/distro/apt precise main' > /etc/apt/sources.list.d/rnr.sources.list" 
+```
+
+### Update System
+
+#### &#9654; 3. Apt Update
+
+Update the apt cache
+``` bash
+sudo apt-get update
+```
+
+#### &#9654; 4. Apt Install RNR SDK
+Install the required RoadNarrows packages
+``` bash
+sudo apt-get install rnr-hekateros-dev rnr-peripherals-dev
+```
