@@ -5,6 +5,12 @@ software and configuration. So the following steps are only needed if:
 * Your Hekateros hardware is verion 2.0+
 * And your apt repository source list and keys applied to the old RoadNarrows
 repos 
+* Or your apt repository source list and keys is skrogged
+
+### Prerequisites
+* All commands below execute on target via a HDMI monitor, USB keyboard,
+and USB mouse connected to the Hekateros or by an ssh window.
+* Software upgrade requires Hekateros to have network connectivity and DNS services.
 
 ### Official Repositories
 
@@ -15,13 +21,13 @@ wget -O - http://distro.roadnarrows.com/distro.roadnarrows.key | sudo apt-key ad
 
 #### &#9654; Step 2. Setup your sources.list
 
-##### 2.a Stable repository
+##### 2.A Stable repository
 
 ``` bash
 sudo sh -c "echo 'deb [arch=armhf] http://distro.roadnarrows.com/repo-stable trusty main' > /etc/apt/sources.list.d/rnr.sources.list" 
 ```
 
-##### 2.b Unstable repository
+##### 2.B Unstable repository
 
 ``` bash
 sudo sh -c "echo 'deb [arch=armhf] http://distro.roadnarrows.com/repo trusty unstable' > /etc/apt/sources.list.d/rnr.sources.list" 

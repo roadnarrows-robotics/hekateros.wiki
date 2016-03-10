@@ -1,14 +1,15 @@
 ### Prerequisites
-* All commands below execute on target via a terminal window connected to the Hekateros console port or by an ssh window.
+* All commands below execute on target via a HDMI monitor, USB keyboard,
+and USB mouse connected to the Hekateros or by an ssh window.
 * Software upgrade requires Hekateros to have network connectivity and DNS services.
 
-### &#9654; Step One: Stop All Hekateros Services
+### &#9654; Step 1: Stop All Hekateros Services
 ```bash
 sudo hek_service stop
 ```
 The red Alarm LED and the blue Status LED should begin to flash, indicating no robotic services.
 
-### &#9654; Step Two: Update RoadNarrows System SDK Dependencies
+### &#9654; Step 2: Update RoadNarrows System SDK Dependencies
 RoadNarrows maintains a debian package repository for their core software libraries. 
 
 Resynchronize the package index files from their sources.
@@ -23,7 +24,7 @@ Upgrade to the latest RoadNarrows packages.
 sudo apt-get upgrade rnr-hekateros-dev rnr-peripherals-dev
 ```
 
-### &#9654; Step Three: Update the Hekateros ROS packages
+### &#9654; Step 3: Update the Hekateros ROS packages
 Do either substep 3.A or 3.B then 3.C.
 
 #### &#10143; 3.A Same Distribution
@@ -58,7 +59,7 @@ rm -fr build/ devel/  # clean any state
 catkin_make
 ```
 
-### &#9654; Step Four: Restart All Hekateros Services
+### &#9654; Step 4: Restart All Hekateros Services
 ```bash
 sudo hek_service start
 ```
