@@ -27,7 +27,7 @@ wget -O - http://distro.roadnarrows.com/distro.roadnarrows.key | sudo apt-key ad
 sudo sh -c "echo 'deb [arch=armhf] http://distro.roadnarrows.com/repo-stable trusty main' > /etc/apt/sources.list.d/rnr.sources.list" 
 ```
 
-##### 2.B Unstable repository
+##### 2.B Unstable repository (Not Recommended)
 
 ``` bash
 sudo sh -c "echo 'deb [arch=armhf] http://distro.roadnarrows.com/repo trusty unstable' > /etc/apt/sources.list.d/rnr.sources.list" 
