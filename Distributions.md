@@ -12,7 +12,7 @@ The <em><b>master</b></em> branch has major development activity and can be
 quite unstable. Using this branch is highly discouraged.
 
 ##### Contents
-* [**List**](https://github.com/roadnarrows-robotics/hekateros/wiki/Distributions#-list-of-distributions)
+* [**List of Distributions**](https://github.com/roadnarrows-robotics/hekateros/wiki/Distributions#list-of-distributions)
 * [**Jasius (in development)**](https://github.com/roadnarrows-robotics/hekateros/wiki/Distributions#-jasius)
 * [**Idas (released)**](https://github.com/roadnarrows-robotics/hekateros/wiki/Distributions#-idas)
 * [**Mythology**](https://github.com/roadnarrows-robotics/hekateros/wiki/Distributions#greek-mythology-theme)
@@ -20,9 +20,9 @@ quite unstable. Using this branch is highly discouraged.
 ---
 
 ## List of Distributions
-**Distro** | **Release Date** | **EOL Date** | **Logo**
-  ------   |   ------------   |   --------   |   ----
-Epimedes | June 2016 | June 2018 | <img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusEpimedes128.png" alt="Epimedes" title="the middle finger" />
+**Distro** | **Release Date** | **EOL Date** | **Distro Logo**
+  ------   |   ------------   |   --------   |   -----------
+Epimedes | June 2016 | June 2018 | ![Epimedes][logo_epimedes_sm]
 Jasius | April 2016 | December 2016 | <img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusJasius128.png" alt="Jasius" title="the ring finger" />
 Idas | April 2015 | December 2015 | <img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusIdas128.png" alt="Idas" title="the little finger" />
 
@@ -44,7 +44,7 @@ The next distribution release. Planned features:
 </ul>
 
 ## &#10687; Idas
-**Logo** | **A.K.A.** 
+**Idas** | **A.K.A.** 
   ----   |   -----
 ![Idas][logo_idas] | The little finger &#183; The pinky &#183; The virtual mic on a hand phone &#183; The characteristic devilish pose used by Dr. Evil and Mini-Me<br> &#183; January
 
@@ -119,3 +119,8 @@ depiction of Zeus holding a lightning bolt or of Poseidon holding a trident.
 The item remains missing. I chose to embelish with a lightning bolt.
 
 [logo_idas]: https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusIdas256.png
+[logo_jasius]: https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusJasius256.png
+[logo_epimedes]: https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusEpimedes256.png
+[logo_idas_sm]: https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusIdas128.png
+[logo_jasius_sm]: https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusJasius128.png
+[logo_epimedes_sm]: https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusEpimedes128.png
