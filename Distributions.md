@@ -14,6 +14,8 @@ quite unstable. Using this branch is highly discouraged.
 ##### Contents
 * [**List of Distributions**](https://github.com/roadnarrows-robotics/hekateros/wiki/Distributions#list-of-distributions)
 * [**Mythology**](https://github.com/roadnarrows-robotics/hekateros/wiki/Distributions#greek-mythology-theme)
+* [**Jasius**](https://github.com/roadnarrows-robotics/hekateros/wiki/distro-jasius)
+* [**Idas**](https://github.com/roadnarrows-robotics/hekateros/wiki/distro-idas)
 
 ---
 
