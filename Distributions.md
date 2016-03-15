@@ -19,27 +19,10 @@ quite unstable. Using this branch is highly discouraged.
 
 ## List of Distributions
 **Distro Logo** | **Distro** | **Status** | **Release Date** | **EOL Date**
-  ------   |   ------------   |   --------   |   -----------
+  -----------   |   ------   |   ------   |   ------------   |   --------
 ![Epimedes][logo_epimedes_sm] | Epimedes | Planned | June 2016 | June 2018 |
 ![Jasius][logo_jasius_sm] | [Jasius](https://github.com/roadnarrows-robotics/hekateros/wiki/distro-jasius) | In Development | April 2016 | December 2016 |
 ![idas][logo_idas_sm] | [Idas](https://github.com/roadnarrows-robotics/hekateros/wiki/distro-idas) | End-of-Life | April 2015 | December 2015 |
-
-## &#10687; Jasius
-<img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusJasius256.png" alt="Jasius" title="the ring finger" />
-
-### Hekateros &ge; 2.0
-
-The next distribution release. Planned features:
-<ul>
-  <li>ROS Indigo</li>
-  <li>Ubuntu 14.04 64-bit host support.</li>
-  <li>New Arm multi-core target processor.</li>
-  <li>Faster real-time performance.</li>
-  <li>Integrated vision processing.</li>
-  <li>End effector SDK.</li>
-  <li>ROS Bridge.</li>
-  <li>Several TBD applications.</li>
-</ul>
 
 ## Greek Mythology Theme
 The Hekateros robotic manipulator is named after the ancient god of the same
