@@ -12,55 +12,56 @@ The <em><b>master</b></em> branch has major development activity and can be
 quite unstable. Using this branch is highly discouraged.
 
 ##### Contents
+* [**List**](https://github.com/roadnarrows-robotics/hekateros/wiki/Distributions#-list-of-distributions)
 * [**Jasius (in development)**](https://github.com/roadnarrows-robotics/hekateros/wiki/Distributions#-jasius)
 * [**Idas (released)**](https://github.com/roadnarrows-robotics/hekateros/wiki/Distributions#-idas)
-* [**Mythology Naming Convention**](https://github.com/roadnarrows-robotics/hekateros/wiki/Distributions#greek-mythology-theme)
+* [**Mythology**](https://github.com/roadnarrows-robotics/hekateros/wiki/Distributions#greek-mythology-theme)
 
 ---
 
 ## List of Distributions
-**Distro** | **Release Date** | **Icon** | **EOL Data**
-  ------   |   ------------   |   ----   |   --------
-Epimedes | June, 2016 | <img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusEpimedes128.png" alt="Epimedes" title="the middle finger" /> | June 2018
+**Distro** | **Release Date** | **EOL Date** | **Logo**
+  ------   |   ------------   |   --------   |   ----
+Epimedes | June 2016 | June 2018 | <img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusEpimedes128.png" alt="Epimedes" title="the middle finger" />
+Jasius | April 2016 | December 2016 | <img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusJasius128.png" alt="Jasius" title="the ring finger" />
+Idas | April 2015 | December 2015 | <img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusIdas128.png" alt="Idas" title="the little finger" />
 
-## Greek Mythology Theme
-The Hekateros robotic manipulator is named after the ancient god of the same
-name in Greek mythology.
-In that mythology, Hekateros was the daimon, or spirit, of the
-hekateris - a rustic dance of quickly moving hands.
-As his myth story evovled, he perhaps became associated with the
-dexterity of hands in skills other than dance.
-He had ten children, five sons called the Dactys or Fingers and 
-five daughters called the Hekaterides or Moving Hands.
+## &#10687; Jasius
+<img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusJasius256.png" alt="Jasius" title="the ring finger" />
 
-In the spirit of the hekateris, the first five distributions will be named after
-the Dactyls, starting from the little finger and ending with the thumb.
+### Hekateros &ge; 2.0
 
-The iconic distribution images seen on this page have been graphically altered
-from a photo taken of the Artemision Bronze (ca. 480–300 BCE) of ancient
-Greece.
-It is unclear whether the statue was a
-depiction of Zeus holding a lightning bolt or of Poseidon holding a trident.
-The item remains missing. I chose to embelish with a lightning bolt.
+The next distribution release. Planned features:
+<ul>
+  <li>ROS Indigo</li>
+  <li>Ubuntu 14.04 64-bit host support.</li>
+  <li>New Arm multi-core target processor.</li>
+  <li>Faster real-time performance.</li>
+  <li>Integrated vision processing.</li>
+  <li>End effector SDK.</li>
+  <li>ROS Bridge.</li>
+  <li>Several TBD applications.</li>
+</ul>
 
 ## &#10687; Idas
-<img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusIdas256.png" alt="Idas" title="the little finger" />
+**Logo** | **A.K.A.** 
+  ----   |   -----
+<img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusIdas256.png" alt="Idas" title="the little finger" /> |
+The little finger<br>
+&#183;
+The pinky<br>
+&#183;
+The virtual mic on a hand phone<br>
+&#183;
+The characteristic devilish pose used by Dr. Evil and Mini-Me<br>
+&#183;
+January
 
 ## Hekateros &lt; 2.0
 
 Idas is the first official software release of Hekateros.
 It provides basic robotic functionality under ROS.
 
-A.K.A:
-The little finger
-&#183;
-The pinky
-&#183;
-The virtual mic on a hand phone
-&#183;
-The characteristic devilish pose used by Dr. Evil and Mini-Me
-&#183;
-January
 
 ### Prerequisites
 <table>
@@ -106,19 +107,22 @@ the focus of development for this distribution. Features:
 * Basic MoveIt! support.
 * GStreamer camera support.
 
-## &#10687; Jasius
-<img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusJasius256.png" alt="Jasius" title="the ring finger" />
+## Greek Mythology Theme
+The Hekateros robotic manipulator is named after the ancient god of the same
+name in Greek mythology.
+In that mythology, Hekateros was the daimon, or spirit, of the
+hekateris - a rustic dance of quickly moving hands.
+As his myth story evovled, he perhaps became associated with the
+dexterity of hands in skills other than dance.
+He had ten children, five sons called the Dactys or Fingers and 
+five daughters called the Hekaterides or Moving Hands.
 
-### Hekateros &ge; 2.0
+In the spirit of the hekateris, the first five distributions will be named after
+the Dactyls, starting from the little finger and ending with the thumb.
 
-The next distribution release. Planned features:
-<ul>
-  <li>ROS Indigo</li>
-  <li>Ubuntu 14.04 64-bit host support.</li>
-  <li>New Arm multi-core target processor.</li>
-  <li>Faster real-time performance.</li>
-  <li>Integrated vision processing.</li>
-  <li>End effector SDK.</li>
-  <li>ROS Bridge.</li>
-  <li>Several TBD applications.</li>
-</ul>
+The iconic distribution images seen on this page have been graphically altered
+from a photo taken of the Artemision Bronze (ca. 480–300 BCE) of ancient
+Greece.
+It is unclear whether the statue was a
+depiction of Zeus holding a lightning bolt or of Poseidon holding a trident.
+The item remains missing. I chose to embelish with a lightning bolt.
