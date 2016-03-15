@@ -13,18 +13,16 @@ quite unstable. Using this branch is highly discouraged.
 
 ##### Contents
 * [**List of Distributions**](https://github.com/roadnarrows-robotics/hekateros/wiki/Distributions#list-of-distributions)
-* [**Jasius (in development)**](https://github.com/roadnarrows-robotics/hekateros/wiki/distro-jasius)
-* [**Idas (released)**](https://github.com/roadnarrows-robotics/hekateros/wiki/distro-idas)
 * [**Mythology**](https://github.com/roadnarrows-robotics/hekateros/wiki/Distributions#greek-mythology-theme)
 
 ---
 
 ## List of Distributions
-**Distro** | **Release Date** | **EOL Date** | **Distro Logo**
+**Distro Logo** | **Distro** | **Status** | **Release Date** | **EOL Date**
   ------   |   ------------   |   --------   |   -----------
-Epimedes | June 2016 | June 2018 | ![Epimedes][logo_epimedes_sm]
-[Jasius](https://github.com/roadnarrows-robotics/hekateros/wiki/distro-jasius) | April 2016 | December 2016 | ![Jasius][logo_jasius_sm]
-[Idas](https://github.com/roadnarrows-robotics/hekateros/wiki/distro-idas) | April 2015 | December 2015 | ![idas][logo_idas_sm]
+![Epimedes][logo_epimedes_sm] | Epimedes | Planned | June 2016 | June 2018 |
+![Jasius][logo_jasius_sm] | [Jasius](https://github.com/roadnarrows-robotics/hekateros/wiki/distro-jasius) | In Development | April 2016 | December 2016 |
+![idas][logo_idas_sm] | [Idas](https://github.com/roadnarrows-robotics/hekateros/wiki/distro-idas) | End-of-Life | April 2015 | December 2015 |
 
 ## &#10687; Jasius
 <img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusJasius256.png" alt="Jasius" title="the ring finger" />
