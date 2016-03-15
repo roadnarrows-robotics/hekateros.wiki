@@ -46,16 +46,7 @@ The next distribution release. Planned features:
 ## &#10687; Idas
 **Logo** | **A.K.A.** 
   ----   |   -----
-<img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusIdas256.png" alt="Idas" title="the little finger" /> |
-The little finger<br>
-&#183;
-The pinky<br>
-&#183;
-The virtual mic on a hand phone<br>
-&#183;
-The characteristic devilish pose used by Dr. Evil and Mini-Me<br>
-&#183;
-January
+![Idas][logo_idas] | The little finger &#183; The pinky &#183; The virtual mic on a hand phone &#183; The characteristic devilish pose used by Dr. Evil and Mini-Me<br> &#183; January
 
 ## Hekateros &lt; 2.0
 
@@ -126,3 +117,5 @@ Greece.
 It is unclear whether the statue was a
 depiction of Zeus holding a lightning bolt or of Poseidon holding a trident.
 The item remains missing. I chose to embelish with a lightning bolt.
+
+[logo_idas]: https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusIdas256.png
