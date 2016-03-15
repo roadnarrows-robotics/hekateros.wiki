@@ -1,7 +1,7 @@
 # Overview
 Hekateros software installation and update guides.
 
-### Contents
+#### Contents
 * [**Target Installation Guide**](https://github.com/roadnarrows-robotics/hekateros/wiki/Target-Installation-Guide)
 * [**Target Update Guide**](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Target-Update-Guide)
 * [**Host Installation Guide**](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Host-Installation-Guide)
@@ -9,16 +9,26 @@ Hekateros software installation and update guides.
 
 ## Background
 There are two sets of software specifically developed by RoadNarrows Robotics
-for Hekateros. Both must be kept in sync.
+for Hekateros. Moreover, since the Hekateros works optimally in a networked 
+environment, RoadNarrows Robotics supports two targets. All must be kept in
+sync for proper operation.
 
-#### RoadNarrows System SDK Packages
-The RoadNarrows System Software Development Kits are development packages
+### Recap
+* Hekateros Embedded Robot Target
+ + RoadNarrows SDK Packages
+ + RoadNarrows ROS Packages
+* Hekateros Host Client Target
+ + RoadNarrows ROS Packages
+
+#### RoadNarrows SDK Packages
+The RoadNarrows Software Development Kits are development packages
 comprising of binaries, headers, and configuration files.
 For the Hekateros, the SDKs provided the real-time robotic framework.
 For designers, the SDKs provide a standardize way to develop applications.
 The interfaces are open and are documented on line at
-[RoadNarrows Distro](http://roadnarrows.com/distro).
+[TBD](http://roadnarrows.com).
 Depending on the SDK, the source may or may not be open.
+The SDK packages are independent of ROS.
 The SDKs are updated via the <em>'apt-get'</em> Linux mechanism.
 
 #### RoadNarrows ROS Packages
@@ -28,10 +38,10 @@ These packages are updated via the <em>'git pull'</em> and
 <em>'catkin_make'</em> mechanisms.
 
 #### The Division of Labor
-The Hekateros software spans both the Hekateros embedded target and the
+The Hekateros software spans both the Hekateros embedded robot and the
 networked client Linux host platforms. Hekateros works optimally when the
-target functions are allocated to the real-time control of the arm, while the
+target functions are allocated to the real-time control of the robot, while the
 hosts provide user interfaces and high-level functions such as motion planning
-and vision processing. To recap:
-* Hekateros Embedded Target
+and vision processing. The targets:
+* Hekateros Embedded Robot
 * Hekateros Networked Host Clients(s)
