@@ -1,9 +1,9 @@
 # Overview
 Hekateros software installation and update guides.
 
-#### Contents
-* [**Target Installation Guide**](https://github.com/roadnarrows-robotics/hekateros/wiki/Target-Installation-Guide)
-* [**Target Update Guide**](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Target-Update-Guide)
+##### Contents
+* [**Robot Installation Guide**](https://github.com/roadnarrows-robotics/hekateros/wiki/Target-Installation-Guide)
+* [**Robot Update Guide**](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Target-Update-Guide)
 * [**Host Installation Guide**](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Host-Installation-Guide)
 * [**Host Update Guide**](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Host-Update-Guide)
 
@@ -13,25 +13,24 @@ for Hekateros. Moreover, since the Hekateros works optimally in a networked
 environment, RoadNarrows Robotics supports two targets. All must be kept in
 sync for proper operation.
 
-### Recap
-* Hekateros Embedded Robot Target
- + RoadNarrows SDK Packages
- + RoadNarrows ROS Packages
-* Hekateros Host Client Target
- + RoadNarrows ROS Packages
+### Software Matrix
+**Target** | **Software**
+  ------   |  -----------
+Hekateros Embedded Robot | RoadNarrows SDK Packages <br> RoadNarrows ROS Packages
+Hekateros Host Client | RoadNarrows ROS Packages
 
-#### RoadNarrows SDK Packages
+### RoadNarrows SDK Packages
 The RoadNarrows Software Development Kits are development packages
 comprising of binaries, headers, and configuration files.
-For the Hekateros, the SDKs provided the real-time robotic framework.
+For the Hekateros, the SDKs provided the real-time robotic framework and
+are independent of ROS.
 For designers, the SDKs provide a standardize way to develop applications.
 The interfaces are open and are documented on line at
 [TBD](http://roadnarrows.com).
 Depending on the SDK, the source may or may not be open.
-The SDK packages are independent of ROS.
 The SDKs are updated via the <em>'apt-get'</em> Linux mechanism.
 
-#### RoadNarrows ROS Packages
+### RoadNarrows ROS Packages
 The RoadNarrows Robot Operating System packages are open-source software
 specifically designed to make the Hekateros ROS compliant.
 These packages are updated via the <em>'git pull'</em> and
