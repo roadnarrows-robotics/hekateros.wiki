@@ -2,7 +2,7 @@
 
 ![Idas][logo_idas]
 
-The little finger &#183; <br>The pinky &#183; The virtual mic on a hand phone &#183; The characteristic devilish pose used by Dr. Evil and Mini-Me<br> &#183; January
+The little finger &#183; The pinky &#183; The virtual mic on a hand phone &#183; The characteristic devilish pose used by Dr. Evil and Mini-Me<br> &#183; January
 
 ## Status
 End-of-Life
