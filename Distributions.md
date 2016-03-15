@@ -20,7 +20,7 @@ quite unstable. Using this branch is highly discouraged.
 
 ## List of Distributions
 **Distro** | **Release Date** | **Icon** | **EOL Data**
-  ------       ------------       ----       --------
+  ------   |   ------------   |   ----   |   --------
 Epimedes | June, 2016 | <img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusEpimedes128.png" alt="Epimedes" title="the middle finger" /> | June 2018
 
 ## Greek Mythology Theme
