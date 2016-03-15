@@ -1,7 +1,7 @@
 # Hekateros Distributions
 <img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusAllFive256.png" alt="Artemisius Zeus" title="Artemisius Zeus"/>
 
-Hekateros distributions are managed by the <em>git</em> branch facilities on
+Hekateros ROS distributions are managed by the <em>git</em> branch facilities on
 github.com.
 
 After a target distribution is feature complete and stable,
@@ -11,12 +11,19 @@ to the branch until end-of-life.
 The <em><b>master</b></em> branch has major development activity and can be
 quite unstable. Using this branch is highly discouraged.
 
-### Contents
-* [**Mythology**](https://github.com/roadnarrows-robotics/hekateros/wiki/Distributions#greek-mythology-theme)
-* [**Idas (latest)**](https://github.com/roadnarrows-robotics/hekateros/wiki/Distributions#-idas)
+##### Contents
 * [**Jasius (in development)**](https://github.com/roadnarrows-robotics/hekateros/wiki/Distributions#-jasius)
+* [**Idas (released)**](https://github.com/roadnarrows-robotics/hekateros/wiki/Distributions#-idas)
+* [**Mythology Naming Convention**](https://github.com/roadnarrows-robotics/hekateros/wiki/Distributions#greek-mythology-theme)
 
-### Greek Mythology Theme
+---
+
+## List of Distributions
+**Distro** | **Release Date** | **Icon** | **EOL Data**
+  ------       ------------       ----       --------
+Epimedes | June, 2016 | <img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusEpimedes128.png" alt="Epimedes" title="the middle finger" /> | June 2018
+
+## Greek Mythology Theme
 The Hekateros robotic manipulator is named after the ancient god of the same
 name in Greek mythology.
 In that mythology, Hekateros was the daimon, or spirit, of the
@@ -39,7 +46,7 @@ The item remains missing. I chose to embelish with a lightning bolt.
 ## &#10687; Idas
 <img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusIdas256.png" alt="Idas" title="the little finger" />
 
-### Hekateros &lt; 2.0
+## Hekateros &lt; 2.0
 
 Idas is the first official software release of Hekateros.
 It provides basic robotic functionality under ROS.
