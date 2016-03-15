@@ -2,10 +2,10 @@
 Hekateros software installation and update guides.
 
 ##### Contents
-* [**Robot Installation Guide**](https://github.com/roadnarrows-robotics/hekateros/wiki/Target-Installation-Guide)
-* [**Robot Update Guide**](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Target-Update-Guide)
-* [**Host Installation Guide**](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Host-Installation-Guide)
-* [**Host Update Guide**](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Host-Update-Guide)
+* [**Robot Installation**](https://github.com/roadnarrows-robotics/hekateros/wiki/Target-Installation-Guide)
+* [**Robot Update**](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Target-Update-Guide)
+* [**Host Installation**](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Host-Installation-Guide)
+* [**Host Update**](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Host-Update-Guide)
 
 ---
 

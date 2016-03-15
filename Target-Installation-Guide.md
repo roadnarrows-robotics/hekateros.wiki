@@ -1,64 +1,92 @@
-## Overview
+# Robot Installation
+
 The Hekateros target platform is shipped pre-packaged with the requisite
 software and configuration. So the following steps are only needed if:
 
-* Your Hekateros hardware is verion 2.0+
-* And your apt repository source list and keys applied to the old RoadNarrows
-repos 
-* Or your apt repository source list and keys is skrogged
+A and (B or C)
+
+A. Your Hekateros hardware is verion 2.0+.
+B. Your apt repository source list and keys applied to the old RoadNarrows repository.
+C. Your apt repository source list and keys is skrogged
+
+##### Contents
+* [**Official Repository**](https://github.com/roadnarrows-robotics/hekateros/wiki/#official_repository)
+* [**Legacy Repository**](https://github.com/roadnarrows-robotics/hekateros/wiki/#legacy_repository)
+
+---
+
+## Official Repository
 
 ### Prerequisites
-* All commands below execute on target via a HDMI monitor, USB keyboard,
-and USB mouse connected to the Hekateros or by an ssh window.
+* Hekateros 2.x hardware version.
 * Software upgrade requires Hekateros to have network connectivity and DNS services.
 
-### Official Repositories
+All commands below execute on target via a HDMI monitor, USB keyboard,
+and USB mouse connected to the Hekateros or by an ssh window.
 
-#### &#9654; Step 1. Setup your keys
+### &#9654; Step 1. Setup your keys
 ```bash
 wget -O - http://distro.roadnarrows.com/distro.roadnarrows.key | sudo apt-key add -
 ```
 
-#### &#9654; Step 2. Setup your sources.list
+### &#9654; Step 2. Setup your sources.list
 
-##### 2.A Stable repository
+#### 2.A Stable repository
 
 ``` bash
 sudo sh -c "echo 'deb [arch=armhf] http://distro.roadnarrows.com/repo-stable trusty main' > /etc/apt/sources.list.d/rnr.sources.list" 
 ```
 
-##### 2.B Unstable repository (Not Recommended)
+#### 2.B Unstable repository (Not Recommended)
 
 ``` bash
 sudo sh -c "echo 'deb [arch=armhf] http://distro.roadnarrows.com/repo trusty unstable' > /etc/apt/sources.list.d/rnr.sources.list" 
 ```
 
-### Legacy Repositories
-
-The RoadNarrows legacy repos. Only use for RoadNarrows robots with 
-gumstix overo processors and Ubuntu 12.04 hosts.
-
-#### &#9654; Step 1. Setup your keys
-```bash
-wget -O - http://roadnarrows.com/packages.roadnarrows.key | sudo apt-key add -
-```
-
-#### &#9654; Step 2. Setup your sources.list
-Add the RoadNarrows repository to your list of apt-get sources
-``` bash
-sudo sh -c "echo 'deb [arch=amd64] http://roadnarrows.com/distro/apt precise main' > /etc/apt/sources.list.d/rnr.sources.list" 
-```
-
-### Update System
-
-#### &#9654; Step 3. Apt Update
+### &#9654; Step 3. Apt Update
 
 Update the apt cache
 ``` bash
 sudo apt-get update
 ```
 
-#### &#9654; Step 4. Apt Install RNR SDKs
+### &#9654; Step 4. Apt Install RNR SDKs
+Install the required RoadNarrows packages
+``` bash
+sudo apt-get install rnr-hekateros-dev rnr-peripherals-dev
+```
+
+## Legacy Repositories
+
+### Prerequisites
+* Hekateros 1.x hardware version.
+* Software upgrade requires Hekateros to have network connectivity and DNS services.
+
+The RoadNarrows legacy repos. Only use for RoadNarrows robots with 
+gumstix overo processors and Ubuntu 12.04 hosts.
+
+All commands below execute on target via the USB console port
+or by an ssh window.
+
+### &#9654; Step 1. Setup your keys
+```bash
+wget -O - http://roadnarrows.com/packages.roadnarrows.key | sudo apt-key add -
+```
+
+### &#9654; Step 2. Setup your sources.list
+Add the RoadNarrows repository to your list of apt-get sources
+``` bash
+sudo sh -c "echo 'deb [arch=amd64] http://roadnarrows.com/distro/apt precise main' > /etc/apt/sources.list.d/rnr.sources.list" 
+```
+
+### &#9654; Step 3. Apt Update
+
+Update the apt cache
+``` bash
+sudo apt-get update
+```
+
+### &#9654; Step 4. Apt Install RNR SDKs
 Install the required RoadNarrows packages
 ``` bash
 sudo apt-get install rnr-hekateros-dev rnr-peripherals-dev
