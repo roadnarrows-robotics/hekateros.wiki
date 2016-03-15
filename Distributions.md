@@ -23,8 +23,8 @@ quite unstable. Using this branch is highly discouraged.
 **Distro** | **Release Date** | **EOL Date** | **Distro Logo**
   ------   |   ------------   |   --------   |   -----------
 Epimedes | June 2016 | June 2018 | ![Epimedes][logo_epimedes_sm]
-Jasius | April 2016 | December 2016 | <img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusJasius128.png" alt="Jasius" title="the ring finger" />
-Idas | April 2015 | December 2015 | <img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusIdas128.png" alt="Idas" title="the little finger" />
+Jasius | April 2016 | December 2016 | ![Jasius][logo_jasius_sm]
+Idas | April 2015 | December 2015 | ![idas][logo_idas_sm]
 
 ## &#10687; Jasius
 <img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusJasius256.png" alt="Jasius" title="the ring finger" />
@@ -43,18 +43,28 @@ The next distribution release. Planned features:
   <li>Several TBD applications.</li>
 </ul>
 
-## &#10687; Idas
+# Hekateros Idas Distribution
 **Idas** | **A.K.A.** 
   ----   |   -----
-![Idas][logo_idas] | The little finger &#183; The pinky &#183; The virtual mic on a hand phone &#183; The characteristic devilish pose used by Dr. Evil and Mini-Me<br> &#183; January
+![Idas][logo_idas] | The little finger &#183; <br>The pinky &#183; The virtual mic on a hand phone &#183; The characteristic devilish pose used by Dr. Evil and Mini-Me<br> &#183; January
 
-## Hekateros &lt; 2.0
+## Status
+End-of-Life
+
+## Brief
 
 Idas is the first official software release of Hekateros.
 It provides basic robotic functionality under ROS.
 
 
 ### Prerequisites
+**System** | **Component** | **Branch/Version**
+  ------   |   ---------   |   --------------
+Hekateros Robot | Hardware | 1.x (gumstix overo version)
+Hekateros Robot | OS | Linaro 3.5.0 OMAP Arm 32-bit
+Hekateros Host | OS | Ubuntu 12.04 LTS (Precise) 64-bit </td>
+ROS.org | ros-groovy-PACKAGE | groovy
+
 <table>
 <tr style="text-align:left">
   <th>System</th><th>Component</th><th>Branch/Version</th>
