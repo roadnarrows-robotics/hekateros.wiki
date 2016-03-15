@@ -1,13 +1,13 @@
 # Hekateros Idas Distribution
 
 ![Idas][logo_idas]
+
 The little finger &#183; <br>The pinky &#183; The virtual mic on a hand phone &#183; The characteristic devilish pose used by Dr. Evil and Mini-Me<br> &#183; January
 
 ## Status
 End-of-Life
 
 ## Brief
-
 Idas is the first official software release of Hekateros.
 It provides basic robotic functionality under ROS.
 
@@ -20,23 +20,12 @@ Hekateros Host | OS | Ubuntu 12.04 LTS (Precise) 64-bit </td>
 ROS.org | ros-groovy-PACKAGE | groovy
 ROS Industrial | industrial_core | branch groovy-devel
 RoadNarrows Hekateros ROS | hekateros<br>peripherals | branch idas-1.1.0<br>branch idas-1.1.0
-
-
-<tr><td rowspan="9">RoadNarrows SDK Packages</td>
-  <td>rnr-botsense-dev</td><td>&ge; 3.0.4</td></tr>
-<tr><td>rnr-dynamixel-dev</td><td>&ge; 2.8.0</td></tr>
-<tr><td>rnr-gpio-dev</td><td>&ge; 1.2.0</td></tr>
-<tr><td>rnr-hekateros-dev</td><td>&ge; 3.2.0</td></tr>
-<tr><td>rnr-i2c-dev</td><td>&ge; 1.2.2</td></tr>
-<tr><td>rnr-librnr-dev</td><td>&ge; 1.13.0</td></tr>
-<tr><td>rnr-libserial-dev</td><td>&ge; 1.13.0</td></tr>
-<tr><td>rnr-netmsgs-dev</td><td>&ge; 1.1.2</td></tr>
-<tr><td>rnr-peripherals-dev</td><td>&ge; 1.2.3</td></tr>
-</table>
+RoadNarrows SDK Packages | rnr-hekateros-dev<br>rnr-peripherals-dev | &ge; 3.2.0<br>&ge; 1.2.3
 
 ### Description
 Idas is the very first Hekateros distribution. Basic robotic functionality was
 the focus of development for this distribution. Features:
+
 * Base line, real-time embedded software. 
 * GitHub repositories.
 * ROS catkin package structure.
