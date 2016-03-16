@@ -14,8 +14,8 @@ quite unstable. Using this branch is highly discouraged.
 ##### Contents
 * [**List of Distributions**](https://github.com/roadnarrows-robotics/hekateros/wiki/Distributions#list-of-distributions)
 * [**Mythology**](https://github.com/roadnarrows-robotics/hekateros/wiki/Distributions#greek-mythology-theme)
-* [**Jasius**](https://github.com/roadnarrows-robotics/hekateros/wiki/distro-jasius)
-* [**Idas**](https://github.com/roadnarrows-robotics/hekateros/wiki/distro-idas)
+* [**Jasius**](https://github.com/roadnarrows-robotics/hekateros/wiki/distro_jasius)
+* [**Idas**](https://github.com/roadnarrows-robotics/hekateros/wiki/distro_idas)
 
 ---
 
@@ -23,8 +23,8 @@ quite unstable. Using this branch is highly discouraged.
 **Distro Logo** | **Distro** | **Status** | **Release Date** | **EOL Date**
   -----------   |   ------   |   ------   |   ------------   |   --------
 ![Epimedes][logo_epimedes_sm] | Epimedes | Planned | June 2016 | June 2018 |
-![Jasius][logo_jasius_sm] | [Jasius](https://github.com/roadnarrows-robotics/hekateros/wiki/distro-jasius) | In Development | April 2016 | December 2016 |
-![idas][logo_idas_sm] | [Idas](https://github.com/roadnarrows-robotics/hekateros/wiki/distro-idas) | End-of-Life | April 2015 | December 2015 |
+![Jasius][logo_jasius_sm] | [Jasius](https://github.com/roadnarrows-robotics/hekateros/wiki/distro_jasius) | In Development | April 2016 | December 2016 |
+![idas][logo_idas_sm] | [Idas](https://github.com/roadnarrows-robotics/hekateros/wiki/distro_idas) | End-of-Life | April 2015 | December 2015 |
 
 ## Greek Mythology Theme
 The Hekateros robotic manipulator is named after the ancient god of the same
