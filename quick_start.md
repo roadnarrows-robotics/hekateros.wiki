@@ -1,4 +1,4 @@
-![Banner](qs_banner_left)
+![Banner][qs_banner_left]
 
 # Hekateros Quick Start Guide
 
@@ -10,7 +10,7 @@ of your newly received Hekateros.
 **&#8658; Note:** For legacy Hekateros hardware version 1.x, see the [**Legacy Quick Start Guide**](https://github.com/roadnarrows-robotics/hekateros/wiki/legacy_quick_start)
 
 ## Package Contents
-![Contents](qs_pkgcontents)
+![Contents][qs_pkgcontents]
 
 1. Hekateros Robot
 2. Mounting Bolts and Mounting pattern
@@ -39,7 +39,7 @@ Robot is ready to use when lights switch to clockwise circling pattern. Enjoy!
 ## Port Layouts
 
 ### Equipment Deck
-![Equipment Deck](qs_eqpdeck)
+![Equipment Deck][qs_eqpdeck]
 
 1. Dynamixel port
 2. 2x USB 2.0
@@ -47,7 +47,7 @@ Robot is ready to use when lights switch to clockwise circling pattern. Enjoy!
 4. HDMI
 
 ### Base
-![Base Ports](qs_baseports)
+![Base Ports][qs_baseports]
 
 1. Dynamixel port
 2. Power switch
@@ -57,7 +57,7 @@ Robot is ready to use when lights switch to clockwise circling pattern. Enjoy!
 6. Fuse Reset
 
 ## Warnings and Cautions
-![Warnings](qs_warnings)
+![Warnings][qs_warnings]
 
 ## Legal Information
 <b>Hekateros is proudly made in the United States of America.</b>
