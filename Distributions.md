@@ -1,5 +1,5 @@
 # Hekateros Distributions
-<img src="https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusAllFive256.png" alt="Artemisius Zeus" title="Artemisius Zeus"/>
+![Zeus][logo_all_five]
 
 Hekateros ROS distributions are managed by the <em>git</em> branch facilities on
 github.com.
@@ -44,6 +44,7 @@ It is unclear whether the statue was a
 depiction of Zeus holding a lightning bolt or of Poseidon holding a trident.
 The item remains missing. I chose to embelish with a lightning bolt.
 
+[logo_all_five]: https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusAllFive256.png
 [logo_idas]: https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusIdas256.png
 [logo_jasius]: https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusJasius256.png
 [logo_epimedes]: https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusEpimedes256.png

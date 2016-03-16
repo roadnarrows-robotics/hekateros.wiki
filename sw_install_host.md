@@ -10,8 +10,8 @@ host machine.
 
 The Hekateros ROS packages are supported under 64-bit Ubuntu Linux. Effective
 use of the Hekateros software requires a working knowledge of Linux and the
-BASH command line. If you're new to Linux, git/github, or the BASH command line
-- visit these pages first to get your bearings: 
+BASH command line. If you're new to Linux, git/github, or the BASH command line,
+visit these pages first to get your bearings: 
 
 * [Setup Git](https://help.github.com/articles/set-up-git)
 * [linuxcommand.org](http://www.linuxcommand.org/)
@@ -70,7 +70,7 @@ echo "source /opt/ros/indigo/setup.bash" >> ~/.bashrc
 RoadNarrows maintains a debian package repository for their core software
 libraries. 
 
-#### &#9654; Official Repositories
+#### &#9654; Step 3.A: Official Repositories
 
 <b>The RoadNarrows repos have moved!</b>
 
@@ -92,7 +92,7 @@ sudo sh -c "echo 'deb [arch=amd64] http://distro.roadnarrows.com/repo-stable tru
 sudo sh -c "echo 'deb [arch=amd64] http://distro.roadnarrows.com/repo trusty unstable' > /etc/apt/sources.list.d/rnr.sources.list" 
 ```
 
-#### &#9654; Legacy Repositories
+#### &#9654; Step 3.B: Legacy Repositories
 
 The RoadNarrows legacy repos. Only use for RoadNarrows robots with 
 gumstix overo processors and Ubuntu 12.04 hosts.

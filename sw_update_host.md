@@ -5,7 +5,7 @@
 ## Prerequisites
 * Software upgrade requires Hekateros to have network connectivity and DNS services.
 
-## &#9654; Step One: Update RoadNarrows System SDK Dependencies
+### &#9654; Step One: Update RoadNarrows System SDK Dependencies
 RoadNarrows maintains a debian package repository for their core software
 applications, libraries, and interface files.
 libraries.
