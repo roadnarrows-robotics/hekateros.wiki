@@ -1,12 +1,16 @@
-# Robot Installation
+# Robot Software Installation
 
-The Hekateros target platform is shipped pre-packaged with the requisite
+**Target: Hekateros Embedded Robot**
+
+The Hekateros platform is shipped pre-packaged with the requisite
 software and configuration. So the following steps are only needed if:
 
-A and (B or C)
+A and (B or C) is TRUE
 
-A. Your Hekateros hardware is verion 2.0+.
+A. Your Hekateros hardware is version 2.0+.
+
 B. Your apt repository source list and keys applied to the old RoadNarrows repository.
+
 C. Your apt repository source list and keys is skrogged
 
 ##### Contents
@@ -16,13 +20,13 @@ C. Your apt repository source list and keys is skrogged
 ---
 
 ## Official Repository
+All commands below execute on target via a HDMI monitor, USB keyboard,
+and USB mouse connected to the Hekateros or by an ssh window.
+
 
 ### Prerequisites
 * Hekateros 2.x hardware version.
 * Software upgrade requires Hekateros to have network connectivity and DNS services.
-
-All commands below execute on target via a HDMI monitor, USB keyboard,
-and USB mouse connected to the Hekateros or by an ssh window.
 
 ### &#9654; Step 1. Setup your keys
 ```bash
@@ -56,7 +60,11 @@ Install the required RoadNarrows packages
 sudo apt-get install rnr-hekateros-dev rnr-peripherals-dev
 ```
 
+---
+
 ## Legacy Repositories
+All commands below execute on target via the USB console port
+or by an ssh window.
 
 ### Prerequisites
 * Hekateros 1.x hardware version.
@@ -64,9 +72,6 @@ sudo apt-get install rnr-hekateros-dev rnr-peripherals-dev
 
 The RoadNarrows legacy repos. Only use for RoadNarrows robots with 
 gumstix overo processors and Ubuntu 12.04 hosts.
-
-All commands below execute on target via the USB console port
-or by an ssh window.
 
 ### &#9654; Step 1. Setup your keys
 ```bash
