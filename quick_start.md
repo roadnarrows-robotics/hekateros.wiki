@@ -2,14 +2,14 @@
 
 # Hekateros Quick Start Guide
 
-<b>Version 2.1</b>
+#### Version 2.1
 
 The Quick Start guide provides information to quickly check out the operation
 of your newly received Hekateros.
 
-**&#8658; Note:** For legacy Hekateros hardware version 1.x, see [**Legacy**](https://github.com/roadnarrows-robotics/hekateros/wiki/legacy_quick_start)
+**&#8658; Note:** For legacy Hekateros hardware version 1.x, see the [**Legacy Quick Start Guide**](https://github.com/roadnarrows-robotics/hekateros/wiki/legacy_quick_start)
 
-## Contents
+## Package Contents
 ![Contents](qs_pkgcontents)
 
 1. Hekateros Robot
@@ -78,9 +78,9 @@ export administration regulations. Diversion contrary to US law is
 prohibited.</b>
 
 
-[qs_banner_left]: https://github.com/roadnarrows-robotics/hekateros/wiki/images/HekaterosBannerLeft.jpg
-[qs_banner_right]: https://github.com/roadnarrows-robotics/hekateros/wiki/images/HekaterosBannerRight.jpg
+[qs_banner_left]: https://github.com/roadnarrows-robotics/hekateros/wiki/images/HekaterosBannerLeft.png
+[qs_banner_right]: https://github.com/roadnarrows-robotics/hekateros/wiki/images/HekaterosBannerRight.png
 [qs_pkgcontents]: https://github.com/roadnarrows-robotics/hekateros/wiki/images/quickstart/pkgcontents.jpg
 [qs_eqpdeck]: https://github.com/roadnarrows-robotics/hekateros/wiki/images/quickstart/eqpdeck.jpg
 [qs_baseports]: https://github.com/roadnarrows-robotics/hekateros/wiki/images/quickstart/baseports.jpg
-[qs_warnings]: https://github.com/roadnarrows-robotics/hekateros/wiki/images/WarningLabelsAndIcons.jpg
+[qs_warnings]: https://github.com/roadnarrows-robotics/hekateros/wiki/images/WarningLabelsAndIcons.png
