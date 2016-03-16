@@ -1,4 +1,4 @@
-![Banner][qs_banner_left]
+![Banner][qs_banner_right]
 
 # Hekateros Quick Start Guide
 
@@ -8,6 +8,8 @@ The Quick Start guide provides information to quickly check out the operation
 of your newly received Hekateros.
 
 **&#8658; Note:** For legacy Hekateros hardware version 1.x, see the [**Legacy Quick Start Guide**](https://github.com/roadnarrows-robotics/hekateros/wiki/legacy_quick_start)
+
+![Banner][qs_banner_left]
 
 ## Package Contents
 ![Contents][qs_pkgcontents]
