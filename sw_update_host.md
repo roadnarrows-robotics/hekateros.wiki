@@ -1,8 +1,19 @@
-## Prerequisites
-* The software installation procedures must have completed. (See [Host Installation Guide](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Host-Installation-Guide))
+# Host Software Updates
 
-### &#9654; Step One: Update RoadNarrows System SDK Dependencies
-RoadNarrows maintains a debian package repository for their core software libraries. Depending on you Ubuntu configuration, the RoadNarrows System SDK packages may be semi-automatically upgraded.
+**Target: Hekateros Networked Host**
+
+## Prerequisites
+* Software upgrade requires Hekateros to have network connectivity and DNS services.
+
+## &#9654; Step One: Update RoadNarrows System SDK Dependencies
+RoadNarrows maintains a debian package repository for their core software
+applications, libraries, and interface files.
+libraries.
+Depending on you Ubuntu configuration, the RoadNarrows System SDK
+packages may be semi-automatically upgraded.
+``` bash
+sudo apt-get update
+```
 
 Update the required RoadNarrows packages
 ``` bash
@@ -18,9 +29,9 @@ The host distribution branch must match the target distribution.
 #### &#10143; 3.A Same Distribution
 Update to latest sources.
 ``` bash
-cd /opt/hekateros_ros/src/peripherals
+cd /opt/rnr_ros/src/peripherals
 git pull
-cd /opt/hekateros_ros/src/hekateros
+cd /opt/rnr_ros/src/hekateros
 git pull
 ```
 
@@ -28,13 +39,13 @@ git pull
 Use `git status` to see which branch a source package is cloned from.
 
 The best way to move to a new branch is to delete the old source packages,
-then clone from the GitHub repository. For Idas distribution:
+then clone from the GitHub repository. For the Jasius distribution:
 ``` bash
-cd /opt/hekateros_ros/src
+cd /opt/rnr_ros/src
 rm -fr peripherals
 rm -fr hekateros
-git clone https://github.com/roadnarrows-robotics/peripherals --branch idas-1.1.0
-git clone https://github.com/roadnarrows-robotics/hekateros --branch idas-1.1.0
+git clone https://github.com/roadnarrows-robotics/peripherals
+git clone https://github.com/roadnarrows-robotics/hekateros --branch jasius-1.0.0
 ``` 
 See 
 [**Distribution Releases**](https://github.com/roadnarrows-robotics/hekateros/wiki/Distributions) for available release branches.
@@ -42,7 +53,7 @@ See
 #### &#10143; 3.C Build
 Build the Hekateros ROS packages:
 ``` bash
-cd /opt/hekateros_ros
+cd /opt/rnr_ros
 rm -fr build/ devel/  # clean any state
 catkin_make
 ```

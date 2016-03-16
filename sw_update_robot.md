@@ -1,4 +1,8 @@
-### Prerequisites
+# Robot Software Updates
+
+**Target: Hekateros Embedded Robot**
+
+## Prerequisites
 * All commands below execute on target via a HDMI monitor, USB keyboard,
 and USB mouse connected to the Hekateros or by an ssh window.
 * Software upgrade requires Hekateros to have network connectivity and DNS services.
@@ -7,10 +11,12 @@ and USB mouse connected to the Hekateros or by an ssh window.
 ```bash
 sudo hek_service stop
 ```
-The red Alarm LED and the blue Status LED should begin to flash, indicating no robotic services.
+The red Alarm LED and the blue Status LED should begin to flash, indicating no
+robotic services.
 
 ### &#9654; Step 2: Update RoadNarrows System SDK Dependencies
-RoadNarrows maintains a debian package repository for their core software libraries. 
+RoadNarrows maintains a debian package repository for their core software
+applications, libraries, and interface files.
 
 Resynchronize the package index files from their sources.
 This substep only needs to be performed if the update is not automatically 
@@ -30,23 +36,22 @@ Do either substep 3.A or 3.B then 3.C.
 #### &#10143; 3.A Same Distribution
 Update to latest sources.
 ``` bash
-cd /opt/hekateros_ros/src/peripherals
+cd /opt/rnr_ros/src/peripherals
 git pull
-cd /opt/hekateros_ros/src/hekateros
+cd /opt/rnr_ros/src/hekateros
 git pull
 ```
 
 #### &#10143; 3.B New Distribution
 Use `git status` to see which branch a source package is cloned from.
 
-The best way to move to a new branch is to delete the old source packages,
-then clone from the GitHub repository. For Idas distribution:
+The best way to move to a new branch is to delete and/or move the old source packages, then clone from the GitHub repository. For Jasius distribution:
 ``` bash
-cd /opt/hekateros_ros/src
+cd /opt/rnr_ros/src
 rm -fr peripherals
 rm -fr hekateros
-git clone https://github.com/roadnarrows-robotics/peripherals --branch idas-1.1.0
-git clone https://github.com/roadnarrows-robotics/hekateros --branch idas-1.1.0
+git clone https://github.com/roadnarrows-robotics/peripherals
+git clone https://github.com/roadnarrows-robotics/hekateros --branch jasius-1.0.0
 ``` 
 See 
 [**Distribution Releases**](https://github.com/roadnarrows-robotics/hekateros/wiki/Distributions) for available release branches.
@@ -54,7 +59,7 @@ See
 #### &#10143; 3.C Build
 Build the Hekateros ROS packages:
 ``` bash
-cd /opt/hekateros_ros
+cd /opt/rnr_ros
 rm -fr build/ devel/  # clean any state
 catkin_make
 ```
