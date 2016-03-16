@@ -1,6 +1,4 @@
-# ![RNLogo](https://github.com/roadnarrows-robotics/hekateros/wiki/images/RNLogo48.png) Hekateros Wiki ![HekLogo](https://github.com/roadnarrows-robotics/hekateros/wiki/images/icons/icon_hek_logo.png)
-
-RoadNarrows Robotics Hekateros Wiki 
+# ![RNLogo](https://github.com/roadnarrows-robotics/hekateros/wiki/images/RNLogo48.png) RoadNarrows Hekateros Wiki ![HekLogo](https://github.com/roadnarrows-robotics/hekateros/wiki/images/icons/icon_hek_logo.png)
 
 ![5dof](http://roadnarrows.com/distro/_res/images/hekateros/5DOF.gif)
 

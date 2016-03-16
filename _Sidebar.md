@@ -2,7 +2,7 @@
 * [**Home**](https://github.com/roadnarrows-robotics/hekateros/wiki)
 * [**Quick Start Guide**](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Quick-Start-Guide)
 * [**Distributions**](https://github.com/roadnarrows-robotics/hekateros/wiki/Distributions)
-* [**Installation**](https://github.com/roadnarrows-robotics/hekateros/wiki/Hekateros-Installation-Guide)
+* [**Installation**](https://github.com/roadnarrows-robotics/hekateros/wiki/Installation)
 * [**Console**](https://github.com/roadnarrows-robotics/hekateros/wiki/USB-Console)
 * [**Network**](https://github.com/roadnarrows-robotics/hekateros/wiki/Network)
 * [**Calibration**](https://github.com/roadnarrows-robotics/hekateros/wiki/Calibration)
