@@ -19,8 +19,8 @@ It provides basic robotic functionality under ROS.
 **System** | **Component** | **Branch/Version**
   ------   |   ---------   |   --------------
 Hekateros Robot | Hardware | 1.x (gumstix overo version)
-Hekateros Robot | OS | Linaro 3.5.0 OMAP Arm 32-bit
-Hekateros Host | OS | Ubuntu 12.04 LTS (Precise) 64-bit </td>
+Hekateros Robot | OS | Linaro 3.5.0 OMAP Arm 32-bit armhf
+Hekateros Host | OS | Ubuntu 12.04 LTS (Precise) 64-bit amd64</td>
 ROS.org | ros-groovy-PACKAGE | groovy
 ROS Industrial | industrial_core | branch groovy-devel
 RoadNarrows Hekateros ROS | hekateros<br>peripherals | branch idas-1.1.0<br>branch idas-1.1.0
