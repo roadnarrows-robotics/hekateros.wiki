@@ -29,9 +29,9 @@ The Hekateros robotic manipulator is named after the ancient god of the same
 name in Greek mythology.
 In that mythology, Hekateros was the daimon, or spirit, of the
 hekateris - a rustic dance of quickly moving hands.
-As his myth story evovled, he perhaps became associated with the
+As his myth story evolved, he perhaps became associated with the
 dexterity of hands in skills other than dance.
-He had ten children, five sons called the Dactys or Fingers and 
+He had ten children, five sons called the Dactyls or Fingers and 
 five daughters called the Hekaterides or Moving Hands.
 
 In the spirit of the hekateris, the first five distributions will be named after
@@ -42,7 +42,7 @@ from a photo taken of the Artemision Bronze (ca. 480–300 BCE) of ancient
 Greece.
 It is unclear whether the statue was a
 depiction of Zeus holding a lightning bolt or of Poseidon holding a trident.
-The item remains missing. I chose to embelish with a lightning bolt.
+The item remains missing. I chose to embellish with a lightning bolt.
 
 [logo_all_five]: https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusAllFive256.png
 [logo_idas]: https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusIdas256.png
