@@ -23,8 +23,8 @@ Hekateros Robot | OS | Linaro 3.5.0 OMAP Arm 32-bit armhf
 Hekateros Host | OS | Ubuntu 12.04 LTS (Precise) 64-bit amd64</td>
 ROS.org | ros-groovy-PACKAGE | groovy
 ROS Industrial | industrial_core | branch groovy-devel
-RoadNarrows Hekateros ROS | hekateros<br>peripherals | branch idas-1.1.0<br>branch idas-1.1.0
-RoadNarrows SDK Packages | rnr-hekateros-dev<br>rnr-peripherals-dev | &ge; 3.2.0<br>&ge; 1.2.3
+RoadNarrows ROS | peripherals | branch master
+RoadNarrows SDKs | rnr-hekateros-dev<br>rnr-peripherals-dev | &ge; 3.2.0<br>&ge; 1.2.3
 
 ## Clone
 ```

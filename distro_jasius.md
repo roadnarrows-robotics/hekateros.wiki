@@ -22,8 +22,8 @@ Hekateros Host | OS | Ubuntu 14.04 LTS (Trusty) 64-bit amd64</td>
 ROS.org | ros-groovy-PACKAGE | indigo
 ROS Industrial | industrial_core | branch indigo-devel
 ROS Third Party | usb_cam | branch develop
-RoadNarrows Hekateros ROS | hekateros<br>peripherals | branch master<br>branch master
-RoadNarrows SDK Packages | rnr-hekateros-dev<br>rnr-peripherals-dev | &ge; 3.3.2<br>&ge; 1.3.0
+RoadNarrows ROS | peripherals | branch master
+RoadNarrows SDKs | rnr-hekateros-dev<br>rnr-peripherals-dev | &ge; 3.3.2<br>&ge; 1.3.0
 
 ## Clone
 ```
