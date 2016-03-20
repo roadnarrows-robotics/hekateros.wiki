@@ -44,6 +44,7 @@ It is unclear whether the statue was a
 depiction of Zeus holding a lightning bolt or of Poseidon holding a trident.
 The item remains missing. I chose to embellish with a lightning bolt.
 
+<!-- images -->
 [logo_all_five]: https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusAllFive256.png
 [logo_idas]: https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusIdas256.png
 [logo_jasius]: https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusJasius256.png

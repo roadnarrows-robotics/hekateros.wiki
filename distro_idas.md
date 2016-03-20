@@ -26,7 +26,12 @@ ROS Industrial | industrial_core | branch groovy-devel
 RoadNarrows Hekateros ROS | hekateros<br>peripherals | branch idas-1.1.0<br>branch idas-1.1.0
 RoadNarrows SDK Packages | rnr-hekateros-dev<br>rnr-peripherals-dev | &ge; 3.2.0<br>&ge; 1.2.3
 
-### Description
+## Clone
+```
+git clone https://github.com/roadnarrows-robotics/hekateros --branch idas-1.1.0
+```
+
+## Description
 Idas is the very first Hekateros distribution. Basic robotic functionality was
 the focus of development for this distribution. Features:
 
@@ -42,5 +47,6 @@ the focus of development for this distribution. Features:
 * Basic MoveIt! support.
 * GStreamer camera support.
 
+<!-- images -->
 [logo_idas]: https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusIdas256.png
 [logo_idas_sm]: https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusIdas128.png

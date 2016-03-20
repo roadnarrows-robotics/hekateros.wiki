@@ -51,7 +51,7 @@ cd /opt/rnr_ros/src
 rm -fr peripherals
 rm -fr hekateros
 git clone https://github.com/roadnarrows-robotics/peripherals
-git clone https://github.com/roadnarrows-robotics/hekateros --branch jasius-1.0.0
+git clone https://github.com/roadnarrows-robotics/hekateros --branch jasius
 ``` 
 See 
 [**Distribution Releases**](https://github.com/roadnarrows-robotics/hekateros/wiki/Distributions) for available release branches.

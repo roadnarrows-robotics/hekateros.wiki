@@ -25,8 +25,14 @@ ROS Third Party | usb_cam | branch develop
 RoadNarrows Hekateros ROS | hekateros<br>peripherals | branch master<br>branch master
 RoadNarrows SDK Packages | rnr-hekateros-dev<br>rnr-peripherals-dev | &ge; 3.3.2<br>&ge; 1.3.0
 
-### Description
+## Clone
+```
+git clone https://github.com/roadnarrows-robotics/hekateros --branch jasius
+```
+
+## Description
 
 
+<!-- images -->
 [logo_jasius]: https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusJasius256.png
 [logo_jasius_sm]: https://github.com/roadnarrows-robotics/hekateros/wiki/images/ArtemisionZeusJasius128.png

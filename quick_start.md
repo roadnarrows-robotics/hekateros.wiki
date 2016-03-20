@@ -2,7 +2,7 @@
 
 # Hekateros Quick Start Guide
 
-#### Version 2.1
+#### Version 2.0
 
 The Quick Start guide provides information to quickly check out the operation
 of your newly received Hekateros.
