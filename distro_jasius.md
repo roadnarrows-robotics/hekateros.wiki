@@ -26,6 +26,7 @@ RoadNarrows ROS | peripherals | branch master
 RoadNarrows SDKs | rnr-hekateros-dev<br>rnr-peripherals-dev | &ge; 3.3.2<br>&ge; 1.3.0
 
 ## Clone
+<b>Note:</b> Use master branch until the jasius branch is released.
 ```
 git clone https://github.com/roadnarrows-robotics/hekateros --branch jasius
 ```
