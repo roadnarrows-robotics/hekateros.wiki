@@ -6,12 +6,11 @@
 * Software upgrade requires Hekateros to have network connectivity and
 DNS services.
 
-### &#9654; Step One: Update RoadNarrows System SDK Dependencies
+### &#9654; Step One: Update RoadNarrows SDK Dependencies
 RoadNarrows maintains a debian package repository for their core software
 applications, libraries, and interface files.
-libraries.
-Depending on you Ubuntu configuration, the RoadNarrows System SDK
-packages may be semi-automatically upgraded.
+Depending on you Ubuntu configuration, the RoadNarrows SDKs
+may be semi-automatically upgraded.
 ``` bash
 sudo apt-get update
 ```
@@ -21,7 +20,7 @@ Update the required RoadNarrows packages
 sudo apt-get upgrade rnr-hekateros-dev rnr-peripherals-dev
 ```
 
-### &#9654; Step Two: Installing the Hekateros ROS packages
+### &#9654; Step Two: Update Hekateros ROS
 Do either substep 3.A or 3.B then 3.C.
 
 **&#8658; Note:**
