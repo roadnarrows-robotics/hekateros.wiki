@@ -11,15 +11,16 @@ Hekateros software installation and update guides.
 
 ## Background
 There are two sets of software specifically developed by RoadNarrows Robotics
-for Hekateros. Moreover, since the Hekateros works optimally in a networked 
+for Hekateros - RoadNarrows SDK and ROS packages.
+Moreover, since the Hekateros works optimally in a networked 
 environment, RoadNarrows Robotics supports two targets. All must be kept in
 sync for proper operation.
 
 ### Software Matrix
 **Target** | **Software**
   ------   |  -----------
-Hekateros Embedded Robot | RoadNarrows SDK Packages <br> RoadNarrows ROS Packages
-Hekateros Networked Host | RoadNarrows ROS Packages
+Hekateros Embedded Robot | RoadNarrows SDK Packages<br>RoadNarrows ROS Packages
+Hekateros Networked Host | RoadNarrows SDK Packages<br>RoadNarrows ROS Packages
 
 ### RoadNarrows SDK Packages
 The RoadNarrows Software Development Kits are development packages

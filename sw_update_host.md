@@ -3,7 +3,8 @@
 **Target: Hekateros Networked Host**
 
 ## Prerequisites
-* Software upgrade requires Hekateros to have network connectivity and DNS services.
+* Software upgrade requires Hekateros to have network connectivity and
+DNS services.
 
 ### &#9654; Step One: Update RoadNarrows System SDK Dependencies
 RoadNarrows maintains a debian package repository for their core software
@@ -42,9 +43,7 @@ The best way to move to a new branch is to delete the old source packages,
 then clone from the GitHub repository. For the Jasius distribution:
 ``` bash
 cd /opt/rnr_ros/src
-rm -fr peripherals
 rm -fr hekateros
-git clone https://github.com/roadnarrows-robotics/peripherals
 git clone https://github.com/roadnarrows-robotics/hekateros --branch jasius
 ``` 
 See 

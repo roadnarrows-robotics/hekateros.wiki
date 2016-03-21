@@ -16,8 +16,8 @@ visit these pages first to get your bearings:
 * [Setup Git](https://help.github.com/articles/set-up-git)
 * [linuxcommand.org](http://www.linuxcommand.org/)
 
-**&#8658; Note:** Per each Hekateros host target, the following (subset) installation
-instructions must be performed once.</b>
+**&#8658; Note:** Per each Hekateros host target, the following (subset) of
+installation instructions must be performed once.</b>
 
 **&#8658; Note:** For the end-of-life Hekateros hardware versions 1.x, only Ubuntu 12.04 is supported.
 
@@ -106,7 +106,7 @@ Add the RoadNarrows repository to your list of apt-get sources
 sudo sh -c "echo 'deb [arch=amd64] http://roadnarrows.com/distro/apt precise main' > /etc/apt/sources.list.d/rnr.sources.list" 
 ```
 
-#### &#9654; Apt Update and Install
+#### Apt Update and Install
 
 Update the apt cache
 ``` bash
@@ -145,9 +145,11 @@ These branches should match the branches on the target Hekateros robot.
 
 For the unstable master branch:
 ``` bash
-git clone http://github.com/roadnarrows-robotics/hekateros
-git clone http://github.com/roadnarrows-robotics/peripherals
+git clone https://github.com/roadnarrows-robotics/hekateros
+git clone https://github.com/roadnarrows-robotics/peripherals
 git clone https://github.com/ros-industrial/industrial_core --branch indigo-devel
+git clone https://github.com/bosch-ros-pkg/usb_cam
+
 ```
 
 Build the Hekateros ROS packages:

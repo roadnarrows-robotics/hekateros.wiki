@@ -3,9 +3,10 @@
 **Target: Hekateros Embedded Robot**
 
 ## Prerequisites
-* All commands below execute on target via a HDMI monitor, USB keyboard,
-and USB mouse connected to the Hekateros or by an ssh window.
-* Software upgrade requires Hekateros to have network connectivity and DNS services.
+* All commands below execute via a direct connection (HDMI monitor,
+USB keyboard, and USB mouse) or via an ssh window.
+* Software upgrade requires Hekateros to have network connectivity and DNS
+services.
 
 ### &#9654; Step 1: Stop All Hekateros Services
 ```bash
@@ -48,9 +49,7 @@ Use `git status` to see which branch a source package is cloned from.
 The best way to move to a new branch is to delete and/or move the old source packages, then clone from the GitHub repository. For Jasius distribution:
 ``` bash
 cd /opt/rnr_ros/src
-rm -fr peripherals
 rm -fr hekateros
-git clone https://github.com/roadnarrows-robotics/peripherals
 git clone https://github.com/roadnarrows-robotics/hekateros --branch jasius
 ``` 
 See 
