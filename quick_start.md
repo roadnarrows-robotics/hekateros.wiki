@@ -1,13 +1,19 @@
-![Banner][qs_banner_right]
-
 # Hekateros Quick Start Guide
+&#8962; [**Home**](https://github.com/roadnarrows-robotics/hekateros/wiki)<br>
+&#167; [**Package Contents**](https://github.com/roadnarrows-robotics/hekateros/wiki/quick_start#package-contents)<br>
+&#167; [**Port Layouts**](https://github.com/roadnarrows-robotics/hekateros/wiki/quick_start#port-layouts)<br>
+&#167; [**Instructions**](https://github.com/roadnarrows-robotics/hekateros/wiki/quick_start#standalone-mode-quick-start-instructions)<br>
+&#167; [**Warnings**](https://github.com/roadnarrows-robotics/hekateros/wiki/quick_start#warnings)<br>
+&#167; [**Legal**](https://github.com/roadnarrows-robotics/hekateros/wiki/quick_start#legal-information)<br>
+
+![Banner][qs_banner_right]
 
 #### Version 2.0
 
 The Quick Start guide provides information to quickly check out the operation
 of your newly received Hekateros.
 
-**&#8658; Note:** For legacy Hekateros hardware version 1.x, see the [**Legacy Quick Start Guide**](https://github.com/roadnarrows-robotics/hekateros/wiki/legacy_quick_start)
+**&#8658; Note:** For legacy Hekateros hardware versions 1.x, see the [**Legacy Quick Start Guide**](https://github.com/roadnarrows-robotics/hekateros/wiki/legacy_quick_start)
 
 ![Banner][qs_banner_left]
 
@@ -24,19 +30,6 @@ of your newly received Hekateros.
 <em>Remove Hekateros from packaging carefully. The top layer of foam may be temporarily removed first to allow easier access to the robot. Two people are recommended to safely remove Hekateros.</em>
 
 <em>Mount Hekateros securely to working surface before use.</em>
-
-## Standalone Mode Quick Start Instructions
-* Plug in Hekateros Power Supply. Plug Xbox 360 USB Dongle into any USB port on
-robot. Keyboard, mouse, and monitor are not necessary.
-* Turn ON power switch at robot base. Base light should blink blue. Equipment
-Deck light should blink red. Wait until blue light is solid and 
-red light is off. Restart Hekateros if this takes longer than 60 seconds.
-* Turn ON Xbox controller by pressing and holding center Xbox button.
-Controller is ready when controller lights make 'Figure 8' pattern.
-Put robot in fully vertical 'zero position'. Clear working area of obstructions.
-* Press 'Start' button on controller. Top right light should begin flashing.
-* Press 'Y' button to calibrate. Robot will move to execute calibration.
-Robot is ready to use when lights switch to clockwise circling pattern. Enjoy!
 
 ## Port Layouts
 
@@ -57,6 +50,19 @@ Robot is ready to use when lights switch to clockwise circling pattern. Enjoy!
 4. Ethernet
 5. 12V Power In
 6. Fuse Reset
+
+## Standalone Mode Quick Start Instructions
+* Plug in Hekateros Power Supply. Plug Xbox 360 USB Dongle into any USB port on
+robot. Keyboard, mouse, and monitor are not necessary.
+* Turn ON power switch at robot base. Base light should blink blue. Equipment
+Deck light should blink red. Wait until blue light is solid and 
+red light is off. Restart Hekateros if this takes longer than 60 seconds.
+* Turn ON Xbox controller by pressing and holding center Xbox button.
+Controller is ready when controller lights make 'Figure 8' pattern.
+Put robot in fully vertical 'zero position'. Clear working area of obstructions.
+* Press 'Start' button on controller. Top right light should begin flashing.
+* Press 'Y' button to calibrate. Robot will move to execute calibration.
+Robot is ready to use when lights switch to clockwise circling pattern. Enjoy!
 
 ## Warnings and Cautions
 ![Warnings][qs_warnings]
