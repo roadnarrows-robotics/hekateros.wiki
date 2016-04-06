@@ -6,7 +6,7 @@
 * Software upgrade requires Hekateros to have network connectivity and
 DNS services.
 
-### &#9654; Step One: Update RoadNarrows SDK Dependencies
+### &#9654; 1. Update RoadNarrows SDK Dependencies
 RoadNarrows maintains a debian package repository for their core software
 applications, libraries, and interface files.
 Depending on you Ubuntu configuration, the RoadNarrows SDKs
@@ -20,13 +20,13 @@ Update the required RoadNarrows packages
 sudo apt-get upgrade rnr-hekateros-dev rnr-peripherals-dev
 ```
 
-### &#9654; Step Two: Update Hekateros ROS
-Do either substep 3.A or 3.B then 3.C.
+### &#9654; 2. Update Hekateros ROS
+Do either substep 2.A or 2.B then 2.C.
 
 **&#8658; Note:**
 The host distribution branch must match the target distribution.
 
-#### &#10143; 3.A Same Distribution
+#### &#10143; 2.1 Same Distribution
 Update to latest sources.
 ``` bash
 cd /opt/rnr_ros/src/peripherals
@@ -35,7 +35,7 @@ cd /opt/rnr_ros/src/hekateros
 git pull
 ```
 
-#### &#10143; 3.B New Distribution
+#### &#10143; 2.2 New Distribution
 Use `git status` to see which branch a source package is cloned from.
 
 The best way to move to a new branch is to delete the old source packages,
@@ -48,7 +48,7 @@ git clone https://github.com/roadnarrows-robotics/hekateros --branch jasius
 See 
 [**Distribution Releases**](https://github.com/roadnarrows-robotics/hekateros/wiki/Distributions) for available release branches.
 
-#### &#10143; 3.C Build
+#### &#10143; 2.3 Build
 Build the Hekateros ROS packages:
 ``` bash
 cd /opt/rnr_ros

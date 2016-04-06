@@ -25,11 +25,11 @@ installation instructions must be performed once.</b>
 * Computer with x86_64 (amd64) compatible processors.
 * Installation requires host to have network connectivity and DNS services.
 
-## &#9654; Step 1: Install Ubuntu
+## &#9654; 1. Install Ubuntu
 **Instructions for installing Ubuntu 14.04 Trusy (Long Term Support LTS) 64-Bit can be found here:**
   * [Ubuntu](http://www.ubuntu.com/download/desktop) - (be sure to install the 64-bit version!)
 
-## &#9654; Step 2: Install ROS
+## &#9654; 2. Install ROS
 
 **Instructions for installing ROS on you new Ubuntu System can be found here:**
   * [ROS-Indigo](http://wiki.ros.org/indigo/Installation/Ubuntu)
@@ -66,11 +66,11 @@ echo "source /opt/ros/indigo/setup.bash" >> ~/.bashrc
 ```
 **Before moving on, please follow some of the [ROS Tutorials](http://www.ros.org/wiki/ROS/Tutorials).**
 
-### &#9654; Step 3: Install RoadNarrows System SDK Dependencies
+### &#9654; 3. Install RoadNarrows System SDK Dependencies
 RoadNarrows maintains a debian package repository for their core software
 libraries. 
 
-#### &#9654; Step 3.A: Official Repositories
+#### &#9654; 3.1 Official Repositories
 
 <b>The RoadNarrows repos have moved!</b>
 
@@ -80,19 +80,19 @@ wget -O - http://distro.roadnarrows.com/distro.roadnarrows.key | sudo apt-key ad
 
 Add the RoadNarrows repository to your list of apt-get sources
 
-##### Stable
+##### 3.1.1 Stable
 
 ``` bash
 sudo sh -c "echo 'deb [arch=amd64] http://distro.roadnarrows.com/repo-stable trusty main' > /etc/apt/sources.list.d/rnr.sources.list" 
 ```
 
-##### Unstable
+##### 3.1.2 Unstable
 
 ``` bash
 sudo sh -c "echo 'deb [arch=amd64] http://distro.roadnarrows.com/repo trusty unstable' > /etc/apt/sources.list.d/rnr.sources.list" 
 ```
 
-#### &#9654; Step 3.B: Legacy Repositories
+#### &#9654; 3.2: Legacy Repositories
 
 The RoadNarrows legacy repos. Only use for RoadNarrows robots with 
 gumstix overo processors and Ubuntu 12.04 hosts.
@@ -125,7 +125,7 @@ sudo apt-get install python-imaging python-imaging-tk
 
 Finally - You are ready to install the Hekateros ROS packages!!!
 
-### &#9654; Step 4: Installing the Hekateros ROS packages
+### &#9654; 4. Installing the Hekateros ROS packages
 We recommend overlaying the Hekateros ROS packages on your existing ROS installation using a catkin workspace (see [Catkin Tutorials](http://www.ros.org/wiki/catkin/Tutorials/)).
 
 Create a directory for your catkin workspace (for example in your home
@@ -185,7 +185,7 @@ fi
 unset ros_base ros_ws
 ```
 
-### &#9654; Step 5: Optional Packages
+### &#9654; 5. Optional Packages
 #### GStreamer
 Hekateros End Effector camera (EECam) default video access uses GStreamer.
 GStreamer is a library for constructing mult-media compones, including video
@@ -197,7 +197,7 @@ Install the GStreamer requisites:
 sudo apt-get install gstreamer1.0
 ```
 
-### &#9654; Step 6: Perform an Installation Sanity Check
+### &#9654; 6. Perform an Installation Sanity Check
 At this point, the Hekateros ROS packages should be installed, and your system
 should be configured. To verify, please run the hekateros_control sanity check
 procedures.
