@@ -1,4 +1,8 @@
 # Hekateros Distributions
+&#8962; [**Home**](https://github.com/roadnarrows-robotics/hekateros/wiki)<br>
+&#167; [**List of Distributions**](https://github.com/roadnarrows-robotics/hekateros/wiki/Distributions#list-of-distributions)<br>
+&#167; [**Mythology**](https://github.com/roadnarrows-robotics/hekateros/wiki/Distributions#greek-mythology-theme)<br>
+
 ![Zeus][logo_all_five]
 
 Hekateros ROS distributions are managed by the <em>git</em> branch facilities on
@@ -10,12 +14,6 @@ to the branch until end-of-life.
 
 The <em><b>master</b></em> branch has major development activity and can be
 quite unstable. Using this branch is highly discouraged.
-
-##### Contents
-* [**List of Distributions**](https://github.com/roadnarrows-robotics/hekateros/wiki/Distributions#list-of-distributions)
-* [**Mythology**](https://github.com/roadnarrows-robotics/hekateros/wiki/Distributions#greek-mythology-theme)
-
----
 
 ## List of Distributions
 **Distro Logo** | **Distro** | **Status** | **Release Date** | **EOL Date**

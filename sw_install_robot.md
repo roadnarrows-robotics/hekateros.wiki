@@ -1,30 +1,16 @@
 # Robot Software Installation
+&#167; [**Official Repository**](https://github.com/roadnarrows-robotics/hekateros/wiki/#official_repository)
+&#167 [**Legacy Repository**](https://github.com/roadnarrows-robotics/hekateros/wiki/#legacy_repository)
 
 **Target: Hekateros Embedded Robot**
 
 The Hekateros platform is shipped pre-packaged with the requisite
-software and configuration. So the following steps are only needed if:
-
-A and (B or C) is TRUE
-
-A. Your Hekateros hardware is version 2.0+.
-
-B. Your apt repository source list and keys applied to the old RoadNarrows repository.
-
-C. Your apt repository source list and keys is skrogged
-
-##### Contents
-* [**Official Repository**](https://github.com/roadnarrows-robotics/hekateros/wiki/#official_repository)
-* [**Legacy Repository**](https://github.com/roadnarrows-robotics/hekateros/wiki/#legacy_repository)
-
----
-
-## Official Repository
-All commands below execute on target via a HDMI monitor, USB keyboard,
-and USB mouse connected to the Hekateros or by an ssh window.
-
+software and configuration so these installation steps are typically not needed.
+However, we are dealing with software...
 
 ### Prerequisites
+* All commands below execute on target via a HDMI monitor, USB keyboard,
+and USB mouse connected to the Hekateros or by an ssh window.
 * Hekateros 2.x hardware version.
 * Software upgrade requires Hekateros to have network connectivity and DNS services.
 
@@ -62,7 +48,7 @@ sudo apt-get install rnr-hekateros-dev rnr-peripherals-dev
 
 ---
 
-## Legacy Repositories
+## Legacy Repository
 All commands below execute on target via the USB console port
 or by an ssh window.
 

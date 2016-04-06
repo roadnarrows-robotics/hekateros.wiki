@@ -3,7 +3,7 @@
 &#167; [**Package Contents**](https://github.com/roadnarrows-robotics/hekateros/wiki/quick_start#package-contents)<br>
 &#167; [**Port Layouts**](https://github.com/roadnarrows-robotics/hekateros/wiki/quick_start#port-layouts)<br>
 &#167; [**Instructions**](https://github.com/roadnarrows-robotics/hekateros/wiki/quick_start#standalone-mode-quick-start-instructions)<br>
-&#167; [**Warnings**](https://github.com/roadnarrows-robotics/hekateros/wiki/quick_start#warnings)<br>
+&#167; [**Warnings**](https://github.com/roadnarrows-robotics/hekateros/wiki/quick_start#warnings-and-cautions)<br>
 &#167; [**Legal**](https://github.com/roadnarrows-robotics/hekateros/wiki/quick_start#legal-information)<br>
 
 ![Banner][qs_banner_right]
