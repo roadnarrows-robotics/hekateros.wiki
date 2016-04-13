@@ -2,7 +2,7 @@
 
 ## 2016.03.09
 ### Issue: Xbox360 hot plug-in failure
-##### Problem
+##### Behavior
 Sometimes the xbox_360 daemon process misses the event of an Xbox360 being
 plugged into a powered on, operational robot.
 ##### Solution
