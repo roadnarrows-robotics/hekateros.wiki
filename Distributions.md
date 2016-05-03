@@ -18,8 +18,8 @@ quite unstable. Using this branch is highly discouraged.
 ## List of Distributions
 **Distro Logo** | **Distro** | **Status** | **Release Date** | **EOL Date**
   -----------   |   ------   |   ------   |   ------------   |   --------
-![Epimedes][logo_epimedes_sm] | **Epimedes** | Planned | June 2016 | June 2018 |
-![Jasius][logo_jasius_sm] | [**Jasius**](https://github.com/roadnarrows-robotics/hekateros/wiki/distro_jasius) | In Development | April 2016 | December 2016 |
+![Epimedes][logo_epimedes_sm] | [**Epimedes**](https://github.com/roadnarrows-robotics/hekateros/wiki/distro_epimedes) | In Development | June 2016 | June 2018 |
+![Jasius][logo_jasius_sm] | [**Jasius**](https://github.com/roadnarrows-robotics/hekateros/wiki/distro_jasius) | Released | April 2016 | December 2016 |
 ![idas][logo_idas_sm] | [**Idas**](https://github.com/roadnarrows-robotics/hekateros/wiki/distro_idas) | End-of-Life | April 2015 | December 2015 |
 
 ## Greek Mythology Theme

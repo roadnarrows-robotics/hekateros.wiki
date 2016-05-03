@@ -4,7 +4,7 @@
 
 The ring finger &#183;
 Digitus quartus &#183;
-February
+March
 
 ## Status
 In Development (expected stable, official branch release 2016.04.01)
@@ -19,14 +19,13 @@ performance odroid xu4 8-core arm processor with faster peripherals.
 Hekateros Robot | Hardware | 2.x (odroid xu4)
 Hekateros Robot | OS | Ubuntu 14.04 LTS (Trusty) 32-bit armhf</td>
 Hekateros Host | OS | Ubuntu 14.04 LTS (Trusty) 64-bit amd64</td>
-ROS.org | ros-groovy-PACKAGE | indigo
+ROS.org | ros-indigo-PACKAGE | indigo
 ROS Industrial | industrial_core | branch indigo-devel
 ROS Third Party | usb_cam | branch develop
-RoadNarrows ROS | peripherals | branch master
-RoadNarrows SDKs | rnr-hekateros-dev<br>rnr-peripherals-dev | &ge; 3.3.2<br>&ge; 1.3.0
+RoadNarrows ROS | peripherals<br>hekateros | branch master<br>branch jasius
+RoadNarrows SDKs | rnr-hekateros-dev<br>rnr-peripherals-dev | &ge; 3.3.4<br>&ge; 1.3.2
 
 ## Clone
-<b>Note:</b> Use master branch until the jasius branch is released.
 ```
 git clone https://github.com/roadnarrows-robotics/hekateros --branch jasius
 ```
