@@ -1,4 +1,6 @@
 # Hekateros Epimedes Distribution
+&#8962; [**Home**](https://github.com/roadnarrows-robotics/hekateros/wiki)<br>
+&#8678; [**Back**](https://github.com/roadnarrows-robotics/hekateros/wiki/Distribution)<br>
 
 ![Epimedes][logo_epimedes]
 

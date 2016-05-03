@@ -1,4 +1,6 @@
 # Hekateros Jasius Distribution
+&#8962; [**Home**](https://github.com/roadnarrows-robotics/hekateros/wiki)<br>
+&#8678; [**Back**](https://github.com/roadnarrows-robotics/hekateros/wiki/Distribution)<br>
 
 ![Jasius][logo_jasius]
 
@@ -7,7 +9,7 @@ Digitus quartus &#183;
 March
 
 ## Status
-In Development (expected stable, official branch release 2016.04.01)
+Released
 
 ## Brief
 The Jasius distrubution is the major release to support the much higher

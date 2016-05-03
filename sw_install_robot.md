@@ -1,6 +1,6 @@
 # Robot Software Installation
-&#167; [**Official Repository**](https://github.com/roadnarrows-robotics/hekateros/wiki/#official_repository)
-&#167 [**Legacy Repository**](https://github.com/roadnarrows-robotics/hekateros/wiki/#legacy_repository)
+&#167; [**Official Repository**](https://github.com/roadnarrows-robotics/hekateros/wiki/#official_repository)<br>
+&#167; [**Legacy Repository**](https://github.com/roadnarrows-robotics/hekateros/wiki/#legacy_repository)
 
 **Target: Hekateros Embedded Robot**
 
